@@ -171,7 +171,7 @@ class GS_WPFORMDB
 	public function gsc_save_wpforms_submission( $fields, $entry, $form_data, $entry_id ) {
 
     /* @since 4.2.4 WPForms Lite only; Pro entries are copied by wpgs_sync_wpforms_entries_incremental(). */
-    if ( ! function_exists( 'wpforms' ) || wpforms()->is_pro() ) {
+    if ( ! function_exists( 'wpforms' ) || gscwpff_wpforms_is_pro() ) {
         return false;
     }
 

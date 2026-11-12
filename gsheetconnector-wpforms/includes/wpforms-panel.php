@@ -1826,7 +1826,7 @@ class WPGS_FormBuilder
     </div>';
     $result .= "</div>";
 		// Get the earliest and latest dates from the wpforms_entries table
-    if (wpforms()->is_pro()) {
+    if (gscwpff_wpforms_is_pro()) {
     	global $wpdb;
 
     	$entry_date_range_cache_key = 'gscwpff_entry_date_range';

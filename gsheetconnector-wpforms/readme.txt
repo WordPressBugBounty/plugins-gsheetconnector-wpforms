@@ -5,7 +5,7 @@ Tags: WPForms, WPForms Google Sheets, Google Sheets Integration, WPForms Google 
 Requires at least: 5.6
 Tested up to: 7.1
 Requires PHP: 7.4 
-Stable tag: 4.2.4
+Stable tag: 4.2.5
 License: GPLv2 or later
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
 
@@ -288,6 +288,9 @@ Enable **Debug Log** and **System Status** in the plugin settings to see detaile
 
 
 == Changelog ==
+
+= 4.2.5 (12-11-2026) =
+* Fixed: Fatal error "Call to undefined method WPForms\WPForms::is_pro()" on form submission with WPForms older than 1.7.3.
 
 = 4.2.4 (02-11-2026) =
 * Added: Google tokens and service account JSON are encrypted at rest.

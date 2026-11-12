@@ -2,7 +2,7 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: WPForms GSheetConnector\n"
-"POT-Creation-Date: 2026-11-02 18:20+0530\n"
+"POT-Creation-Date: 2026-11-12 14:20+0530\n"
 "PO-Revision-Date: 2023-10-10 16:59+0530\n"
 "Last-Translator: \n"
 "Language-Team: \n"
@@ -20,47 +20,47 @@ msgstr ""
 "X-Poedit-SearchPath-0: .\n"
 "X-Poedit-SearchPathExcluded-0: *.min.js\n"
 
-#: gsheetconnector-wpforms.php:557
+#: gsheetconnector-wpforms.php:574
 msgid "WPForms Google Sheet Connector Add-on requires WPForms "
 msgstr ""
 
-#: gsheetconnector-wpforms.php:558
+#: gsheetconnector-wpforms.php:575
 msgid " plugin to be installed and activated."
 msgstr ""
 
-#: gsheetconnector-wpforms.php:578 gsheetconnector-wpforms.php:579
+#: gsheetconnector-wpforms.php:595 gsheetconnector-wpforms.php:596
 #: includes/pages/wpforms-gs-settings.php:377
 msgid "Google Sheet"
 msgstr ""
 
 #. Plugin Name of the plugin/theme
-#: gsheetconnector-wpforms.php:606 includes/pages/wpforms-gs-settings.php:334
+#: gsheetconnector-wpforms.php:623 includes/pages/wpforms-gs-settings.php:334
 msgid "GSheetConnector For WPForms"
 msgstr ""
 
-#: gsheetconnector-wpforms.php:643 gsheetconnector-wpforms.php:654
+#: gsheetconnector-wpforms.php:660 gsheetconnector-wpforms.php:671
 #: includes/pages/wpforms-gs-settings.php:30
 #: includes/pages/wpforms-gs-settings.php:427
 msgid "Settings"
 msgstr ""
 
-#: gsheetconnector-wpforms.php:645
+#: gsheetconnector-wpforms.php:662
 msgid "Upgrade to PRO"
 msgstr ""
 
-#: gsheetconnector-wpforms.php:677
+#: gsheetconnector-wpforms.php:694
 msgid "View Documentation"
 msgstr ""
 
-#: gsheetconnector-wpforms.php:678 includes/pages/admin-footer.php:138
+#: gsheetconnector-wpforms.php:695 includes/pages/admin-footer.php:138
 msgid "Docs"
 msgstr ""
 
-#: gsheetconnector-wpforms.php:680
+#: gsheetconnector-wpforms.php:697
 msgid "Get Support"
 msgstr ""
 
-#: gsheetconnector-wpforms.php:681 includes/pages/admin-footer.php:158
+#: gsheetconnector-wpforms.php:698 includes/pages/admin-footer.php:158
 msgid "Support"
 msgstr ""
 

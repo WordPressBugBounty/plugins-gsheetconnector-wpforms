@@ -8,7 +8,7 @@
  * Requires PHP:      7.4
  * Author:            GSheetConnector
  * Author URI:        https://www.gsheetconnector.com/
- * Version:           4.2.4
+ * Version:           4.2.5
  * Text Domain:       gsheetconnector-wpforms
  * License:           GPLv2
  * License URI:       http://www.gnu.org/licenses/gpl-2.0.html
@@ -25,8 +25,8 @@ if (! defined('ABSPATH')) {
 // SECTION 1: CONSTANTS & BOOTSTRAP
 // ============================================================
 
-define('WPFORMS_GOOGLESHEET_VERSION',      '4.2.4');
-define('WPFORMS_GOOGLESHEET_DB_VERSION',   '4.2.4');
+define('WPFORMS_GOOGLESHEET_VERSION',      '4.2.5');
+define('WPFORMS_GOOGLESHEET_DB_VERSION',   '4.2.5');
 define('WPFORMS_GOOGLESHEET_ROOT',         dirname(__FILE__));
 define('WPFORMS_GOOGLESHEET_URL',          plugins_url('/', __FILE__));
 define('WPFORMS_GOOGLESHEET_BASE_FILE',    basename(dirname(__FILE__)) . '/gsheetconnector-wpforms.php');
@@ -35,6 +35,23 @@ define('WPFORMS_GOOGLESHEET_PATH',         plugin_dir_path(__FILE__));
 define('WPFORMS_GOOGLESHEET_PRODUCT_NAME', 'Wpforms Google Sheet Connector');
 define('WPFORMS_GOOGLESHEET_API_URL',      'https://oauth.gsheetconnector.com/api-cred.php');
 define('WPFORMS_GOOGLESHEET_CURRENT_THEME', get_stylesheet_directory());
+
+/**
+ * Whether WPForms Pro is running. wpforms()->is_pro() exists only since WPForms 1.7.3;
+ * older versions expose the $pro property instead.
+ *
+ * @since 4.2.5
+ */
+function gscwpff_wpforms_is_pro() {
+	if (! function_exists('wpforms')) {
+		return false;
+	}
+	$wpforms = wpforms();
+	if (method_exists($wpforms, 'is_pro')) {
+		return (bool) $wpforms->is_pro();
+	}
+	return ! empty($wpforms->pro);
+}
 
 // 4.2.4: WordPress < 6.8 does not load plugin.php before plugins (front-end fatal otherwise).
 if (! function_exists('is_plugin_active')) {

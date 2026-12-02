@@ -1,61 +1,59 @@
-<?php 
+<?php
 if (!defined('ABSPATH')) {
-  exit;
+    exit;
 }
 
 
 
 
-	$wpforms_is_authenticated = false;
+$wpforms_is_authenticated = false;
 
-	$wpforms_authenticated         = get_option('wpform_gs_token'); // Auto
-	$wpforms_authenticatedManual   = get_option('gs_wpforms_token_manual'); // Manual
-	$wpforms_authenticatedService  = get_option('gs_wpformspro_service_account_json'); // Service JSON
-	$wpforms_per                   = get_option('wpform_gs_verify');
-    $wpforms_per_manual            = get_option('wpform_gs_verify');
-	$wpforms_per_msg               = __('invalid', 'gsheetconnector-wpforms');
-	$wpforms_show_setting          = 0;
+$wpforms_authenticated         = get_option('wpform_gs_token'); // Auto
+$wpforms_authenticatedManual   = get_option('gs_wpforms_token_manual'); // Manual
+$wpforms_authenticatedService  = get_option('gs_wpformspro_service_account_json'); // Service JSON
+$wpforms_per                   = get_option('wpform_gs_verify');
+$wpforms_per_manual            = get_option('wpform_gs_verify');
+$wpforms_per_msg               = 'invalid';
+$wpforms_show_setting          = 0;
 
-	$wpforms_auth_method           = get_option('gs_wpforms_manual_setting'); // NEW
-	$wpforms_selected_method       = '';
-	$wpforms_email_account         = '';
+$wpforms_auth_method           = get_option('gs_wpforms_manual_setting'); // NEW
+$wpforms_selected_method       = '';
+$wpforms_email_account         = '';
 
 
 
-	// echo$wpforms_authenticatedManual;
-	if ($wpforms_auth_method === '0' && !empty($wpforms_authenticated) && $wpforms_per !== $wpforms_per_msg) {
-		
-        include_once( WPFORMS_GOOGLESHEET_ROOT . '/lib/google-sheets.php');
-        $wpforms_google_sheet = new WPFGSC_googlesheet();
-        $wpforms_email_account = $wpforms_google_sheet->gsheet_print_google_account_email();
-        if (!empty($wpforms_email_account)) {
-            $wpforms_selected_method = esc_html__('Use Existing Client/Secret Key (Auto Google API Configuration)', 'gsheetconnector-wpforms');
-            $wpforms_is_authenticated = true;
-        } else {
-            $wpforms_selected_method = esc_html__('Auth Required', 'gsheetconnector-wpforms');
-        }
-	
-	}elseif ($wpforms_auth_method === '2' && !empty($wpforms_authenticatedService)) {
-		
-		$wpforms_authenticated_Service  = json_decode($wpforms_authenticatedService, true);
-		if (json_last_error() === JSON_ERROR_NONE && isset($wpforms_authenticated_Service['client_email'])) {
-			$wpforms_gs_client_email  = sanitize_email($wpforms_authenticated_Service['client_email']);
-		}
+// echo$wpforms_authenticatedManual;
+if ($wpforms_auth_method === '0' && !empty($wpforms_authenticated) && $wpforms_per == 'valid') {
 
-		$wpforms_email_account  = !empty($wpforms_gs_client_email) ? esc_html($wpforms_gs_client_email) : 'Not Connected';
+    include_once(WPFORMS_GOOGLESHEET_ROOT . '/lib/google-sheets.php');
+    $wpforms_google_sheet = new WPFGSC_googlesheet();
+    $wpforms_email_account = $wpforms_google_sheet->gsheet_print_google_account_email();
+    if (!empty($wpforms_email_account)) {
+        $wpforms_selected_method = 'Use Existing Client/Secret Key (Auto Google API Configuration)';
+        $wpforms_is_authenticated = true;
+    } else {
+        $wpforms_selected_method = 'Auth Required';
+    }
+} elseif ($wpforms_auth_method === '2' && !empty($wpforms_authenticatedService)) {
 
-         if (!empty($wpforms_email_account)) {
-            $wpforms_selected_method = esc_html__('Service Account (Recommended)', 'gsheetconnector-wpforms');
-            $wpforms_is_authenticated = true;
-        } else {
-            $wpforms_selected_method = esc_html__('Auth Required', 'gsheetconnector-wpforms');
-        }
-	} else {
-		$wpforms_selected_method = esc_html__('Auth Required', 'gsheetconnector-wpforms');
-	}
+    $wpforms_authenticated_Service  = json_decode($wpforms_authenticatedService, true);
+    if (json_last_error() === JSON_ERROR_NONE && isset($wpforms_authenticated_Service['client_email'])) {
+        $wpforms_gs_client_email  = sanitize_email($wpforms_authenticated_Service['client_email']);
+    }
+
+    $wpforms_email_account  = !empty($wpforms_gs_client_email) ? esc_html($wpforms_gs_client_email) : 'Not Connected';
+
+    if (!empty($wpforms_email_account)) {
+        $wpforms_selected_method = 'Service Account (Recommended)';
+        $wpforms_is_authenticated = true;
+    } else {
+        $wpforms_selected_method = 'Auth Required';
+    }
+} else {
+    $wpforms_selected_method = 'Auth Required';
+}
 
 ?>
-
 <div class="wrap w-100 m-0">
     <div class="inner-wrap  w-100 bg-white p-40">
         <div class="gsc-dashboard">
@@ -74,80 +72,150 @@ if (!defined('ABSPATH')) {
                                 </p>
                             </div>
 
-                             <?php
-                                 if (!empty($wpforms_email_account)){
-                                    /** Connected Email box start   */ ?>
-                                     <div class="gscwpfp-integration-box">
-                                        <div class="gsc-google-auth-card mt-30 mb-30">
-                                            <div>
-                                                <div class="heading mt-0 mb-30">
-                                                    <?php echo esc_html__('Google Account Connection', 'gsheetconnector-wpforms'); ?>
-                                                    <span class="badge"><?php echo esc_html($wpforms_selected_method); ?></span>
+                            <?php
+                            if (!empty($wpforms_email_account)) {
+                                /** Connected Email box start   */ ?>
+                                <div class="gscwpfp-integration-box">
+                                    <div class="gsc-google-auth-card mt-30 mb-30">
+                                        <div>
+                                            <div class="heading mt-0 mb-30">
+                                                <?php echo esc_html__('Google Account Connection', 'gsheetconnector-wpforms'); ?>
+                                                <span class="badge"><?php echo esc_html($wpforms_selected_method); ?></span>
+                                            </div>
+                                        </div>
+
+                                        <div class="d-flex flex-wrap gap-20 justify-between align-center">
+                                            <div class="gsc-google-auth-left d-flex flex-wrap align-center gap-15">
+                                                <div class="gsc-google-icon">G</div>
+                                                <div class="connected-account">
+                                                    <div class="gsc-connected-left d-flex">
+                                                        <span class="gsc-connected-label">
+                                                            <?php echo esc_html__('Connected Email Account', 'gsheetconnector-wpforms'); ?>
+                                                        </span>
+                                                        <span class="connected-account-manual gsc-connected-email">
+                                                            <?php echo esc_html($wpforms_email_account); ?>
+                                                        </span>
+                                                    </div>
                                                 </div>
                                             </div>
 
-                                            <div class="d-flex flex-wrap gap-20 justify-between align-center">
-                                                <div class="gsc-google-auth-left d-flex flex-wrap align-center gap-15">
-                                                    <div class="gsc-google-icon">G</div>
-                                                    <div class="connected-account">
-                                                        <div class="gsc-connected-left d-flex">
-                                                            <span class="gsc-connected-label">
-                                                                <?php echo esc_html__('Connected Email Account', 'gsheetconnector-wpforms'); ?>
-                                                            </span>
-                                                            <span class="connected-account-manual gsc-connected-email">
-                                                                <?php echo esc_html($wpforms_email_account); ?>
-                                                            </span>
-                                                        </div>
-                                                    </div>
-                                                </div>
+                                            <div class="gsc-google-auth-right">
+                                                <div class="gsc-connected-pill">
+                                                    <span class="dot"></span>
+                                                    <?php
+                                                    echo esc_html__('Connected', 'gsheetconnector-wpforms');
 
-                                                <div class="gsc-google-auth-right">
-                                                    <div class="gsc-connected-pill">
-                                                        <span class="dot"></span>
-                                                        <?php
-                                                        echo esc_html__('Connected', 'gsheetconnector-wpforms');
-
-                                                        ?>
-                                                    </div>
+                                                    ?>
                                                 </div>
                                             </div>
                                         </div>
                                     </div>
+                                </div>
 
-                                    <div class="wpformdb-feed-table-wrap">
-                                        <table class="widget-table" id="wpformdb-feed-table" data-page="1">
-                                            <thead>
+                                <div class="wpformdb-feed-table-wrap">
+                                    <table class="widget-table" id="wpformdb-feed-table" data-page="1">
+                                        <?php
+                                        global $wpdb;
+
+                                        // phpcs:ignore WordPress.DB.DirectDatabaseQuery.NoCaching
+                                        $wpformdb_feed_sheet_list = $wpdb->get_results( // phpcs:ignore WordPress.DB.DirectDatabaseQuery.NoCaching, WordPress.DB.DirectDatabaseQuery.DirectQuery
+                                            "SELECT p.ID, p.post_title, p.post_content, pm.meta_value
+                                                FROM {$wpdb->prefix}posts AS p
+                                                LEFT JOIN {$wpdb->prefix}postmeta AS pm
+                                                    ON p.ID = pm.post_id AND pm.meta_key = 'wpform_gs_settings'
+                                                WHERE p.post_type = 'wpforms'
+                                                AND p.post_status = 'publish'
+                                                ORDER BY p.ID"
+                                        );
+                                        
+                                        $wpformdb_all_feeds = array();
+                                        if (!empty($wpformdb_feed_sheet_list)) {
+                                            foreach ($wpformdb_feed_sheet_list as $row) {// phpcs:ignore WordPress.NamingConventions.PrefixAllGlobals.NonPrefixedVariableFound
+
+                                                $post_content = maybe_unserialize($row->post_content);// phpcs:ignore WordPress.NamingConventions.PrefixAllGlobals.NonPrefixedVariableFound
+                                                $get_post_content_array = json_decode($post_content, true);// phpcs:ignore WordPress.NamingConventions.PrefixAllGlobals.NonPrefixedVariableFound
+
+                                                $get_feed_array = isset($get_post_content_array['settings']['wpgs_spreadsheets'])// phpcs:ignore WordPress.NamingConventions.PrefixAllGlobals.NonPrefixedVariableFound
+                                                    ? $get_post_content_array['settings']['wpgs_spreadsheets']
+                                                    : [];
+
+                                                if (empty($get_feed_array)) {
+                                                    continue; // skip forms with no feeds set up
+                                                }
+                                                foreach ($get_feed_array as $value) {// phpcs:ignore WordPress.NamingConventions.PrefixAllGlobals.NonPrefixedVariableFound
+                                                    $wpformdb_all_feeds[] = array(
+                                                        'form_id'    => $row->ID,
+                                                        'form_title' => !empty($row->post_title) ? $row->post_title : '',
+                                                        'feed_name'  => isset($value['name']) ? $value['name'] : '',
+                                                        'sheet_name' => isset($value['gs_sheet_manuals_sheet_name']) ? $value['gs_sheet_manuals_sheet_name'] : '',
+                                                        'sheet_id'   => isset($value['gs_sheet_manuals_sheet_id'])   ? $value['gs_sheet_manuals_sheet_id']   : '',
+                                                        'tab_id'     => isset($value['gs_sheet_manuals_sheet_tab_id'])     ? $value['gs_sheet_manuals_sheet_tab_id']     : '',
+                                                        'tab_name'   => isset($value['gs_sheet_manuals_sheet_tab_name'])   ? $value['gs_sheet_manuals_sheet_tab_name']   : '',
+                                                    );
+                                                }
+                                            }
+                                        }
+                                        ?>
+                                        <thead>
+                                            <tr>
+                                                <th><?php echo esc_html__('Form Name', 'gsheetconnector-wpforms'); ?></th>
+                                                <th><?php echo esc_html__('Feed Name', 'gsheetconnector-wpforms'); ?></th>
+                                                <th><?php echo esc_html__('Sheet Name', 'gsheetconnector-wpforms'); ?></th>
+                                            </tr>
+                                        </thead>
+                                        <tbody id="wpformdb-feed-table-body">
+                                            <?php if (!empty($wpformdb_all_feeds)) {
+                                                foreach ($wpformdb_all_feeds as $feed) {// phpcs:ignore WordPress.NamingConventions.PrefixAllGlobals.NonPrefixedVariableFound
+                                            ?>
+                                                    <tr>
+                                                        <td><?php echo esc_html($feed['form_title']); ?></td>
+                                                        <td>
+                                                            <a href="<?php echo esc_url(admin_url('admin.php?page=wpforms-builder&view=settings&form_id=' . urlencode($feed['form_id']) . '&section=wf_googlesheets')); ?>" target="_blank">
+                                                                <?php echo esc_html($feed['feed_name']); ?>
+                                                            </a>
+                                                        </td>
+                                                        <td>
+                                                            <?php if (!empty($feed['sheet_id'])) { ?>
+                                                                <a href="<?php echo esc_url('https://docs.google.com/spreadsheets/d/' . rawurlencode($feed['sheet_id']) . '/edit#gid=' . rawurlencode($feed['tab_id'])); ?>" target="_blank">
+                                                                    <?php echo esc_html($feed['sheet_name']); ?><?php echo !empty($feed['tab_name']) ? ' — ' . esc_html($feed['tab_name']) : ''; ?>
+                                                                </a>
+                                                            <?php } else { ?>
+                                                                <span class="gscdf-not-connected"><?php echo esc_html__('Not connected', 'gsheetconnector-wpforms'); ?></span>
+                                                            <?php } ?>
+                                                        </td>
+                                                    </tr>
+                                                <?php
+                                                }
+                                            } else {
+                                                ?>
                                                 <tr>
-                                                    <th><?php echo esc_html__('Form Name', 'gsheetconnector-wpforms'); ?></th>
-                                                    <th><?php echo esc_html__('Feed Name', 'gsheetconnector-wpforms'); ?></th>
-                                                    <th><?php echo esc_html__('Sheet Name', 'gsheetconnector-wpforms'); ?></th>
-                                                </tr>
-                                            </thead>
-                                            <tbody id="wpformdb-feed-table-body">
-                                                <tr class="wpformdb-feed-loading-row">
-                                                    <td colspan="3">
-                                                        <span class="wpformdb-loader"></span>
-                                                        <span class="wpformdb-loader-text"><?php echo esc_html__('Loading feeds...', 'gsheetconnector-wpforms'); ?></span>
+                                                    <td colspan="3" class="wpformprodb-feed-empty-cell">
+                                                        <div class="wpformprodb-feed-empty text-center">
+                                                            <div class="heading">
+                                                                <?php echo esc_html__('No Form Feeds Created Yet', 'gsheetconnector-wpforms'); ?>
+                                                            </div>
+                                                            <p> <?php echo esc_html__('Connect your form to Google Sheets to automatically sync submissions in real time. Create a feed to start sending data to your spreadsheet.', 'gsheetconnector-wpforms'); ?></p>
+                                                            <a class="btn btn-primary link-hover-white"
+                                                                href="<?php echo esc_url(admin_url('admin.php?page=wpforms-overview')); ?>" target="_blank">
+                                                                <?php echo esc_html__('Create Feed', 'gsheetconnector-wpforms'); ?>
+                                                            </a>
+                                                        </div>
                                                     </td>
                                                 </tr>
-                                            </tbody>
-                                        </table>
-
-                                        <div class="wpformdb-pagination d-flex justify-center gap-10 " id="wpformdb-pagination-wrap">
-                                            <!-- page links injected via AJAX -->
-                                        </div>
-
-                                        <input type="hidden" id="wpformdb-ajax-nonce-pagination" value="<?php echo esc_attr(wp_create_nonce('wpformdb-pagination-nonce')); ?>" />
-                                    </div>
-                                <?php 
-                                    /** Connected Email box end   */ 
-                                }else{  ?>
+                                            <?php
+                                            } ?>
+                                        </tbody>
+                                    </table>
+                                </div>
+                            <?php
+                                /** Connected Email box end   */
+                            } else {  ?>
 
                                 <div class="unlock-pro-button-sections mt-20">
                                     <a class="btn btn-primary link-hover-white text-decoration-none" href="<?php echo esc_url(admin_url('admin.php?page=wpform-google-sheet-config&tab=integration')); ?>">
                                         <?php echo esc_html__("Let's Connect", 'gsheetconnector-wpforms'); ?>
                                     </a>
-                                </div> 
+                                </div>
                             <?php } ?>
 
 
@@ -384,6 +452,13 @@ if (!defined('ABSPATH')) {
             </div>
 
 
+            <!---Start Entries Chart--->
+            <?php
+            require_once WPFORMS_GOOGLESHEET_ROOT . '/includes/class-gscwpff-entries-chart.php';
+            (new GSCWPFF_Entries_Chart())->render();
+            ?>
+            <!---End Entries Chart--->
+
             <!---Start PRO FEATURE--->
             <div class="pro-container mt-30 welcome-wrapper">
                 <span class="pro-badge"><?php echo esc_html(__('Amazing Key Features', 'gsheetconnector-wpforms')); ?></span>
@@ -481,7 +556,7 @@ if (!defined('ABSPATH')) {
                 <div class="video-grid">
                     <div class="video-item">
                         <iframe class="w-100" height="200" src="https://www.youtube.com/embed/ZWlxTnR4eJI" title="Integration of Google Sheets with WordPress WP Forms | Step by Step Guide | FREE Version" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-                    </div> 
+                    </div>
                     <div class="video-item">
                         <iframe class="w-100" height="200" src="https://www.youtube.com/embed/tgF9GfDjQOw" title="Integration of Google Sheets with WordPress WP Forms | Step by Step Guide | FREE Version" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
                     </div>

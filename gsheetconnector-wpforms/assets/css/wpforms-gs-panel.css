@@ -999,3 +999,237 @@ a.wpforms-builder-settings-block-name-edit-cancel {
   display: flex;
   gap: 10px;
 }
+
+/* Google Sheets Data Sync (Pro preview): card layout, all controls disabled. */
+#wpforms-builder .wpgs-sync-card {
+  background: #fff;
+  border-radius: 6px;
+  padding: 14px 22px 32px;
+  margin: 20px 0;
+  color: #1d2327;
+}
+
+#wpforms-builder .wpgs-sync-card .gscwpff-pro-heading {
+  color: #1d2327;
+  margin: 0 0 8px;
+}
+
+#wpforms-builder .wpgs-sync-card .proptag {
+  font-size: 15px;
+  font-weight: 400;
+  line-height: 26px;
+  color: #50575e;
+  margin: 0 0 10px;
+}
+
+#wpforms-panel-settings .wpforms-builder-settings-block .wpgs-sync-card .sync-posts.wpforms-panel-field,
+#wpforms-builder .wpgs-sync-card .wpgs_panel_section {
+  padding: 0 !important;
+}
+
+#wpforms-builder .wpgs-sync-card .sync-heading p {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  margin: 0 0 10px;
+  font-size: 16px;
+  color: #1d2327;
+}
+
+#wpforms-builder .wpgs-sync-card .sync-heading p button.button.button-primary.btnsync-pro {
+  margin: 0;
+  padding: 10px 22px;
+  height: auto;
+  min-height: 0;
+  line-height: 1.3;
+  font-size: 13px;
+  font-weight: 500;
+  background: #999999 !important;
+  border: 1px solid #999999 !important;
+  border-radius: 5px;
+  color: #fff !important;
+  box-shadow: none;
+  cursor: not-allowed;
+}
+
+/* Bordered box that holds dates, "Sync All" and the sync mode. */
+#wpforms-builder .wpgs-sync-card .wpgs-sync-box {
+  border: 1px solid #8c8f94;
+  border-radius: 6px;
+  background: #fff;
+  overflow: hidden;
+}
+
+#wpforms-builder .wpgs-sync-card .sync-date {
+  margin: 0;
+  padding: 20px 24px;
+  background: #f6f7f7;
+  border: 0;
+  border-bottom: 1px solid #dcdcde;
+  border-radius: 0;
+}
+
+#wpforms-builder .wpgs-sync-card .sync-date label {
+  margin: 0;
+  color: #1d2327;
+}
+
+#wpforms-builder .wpgs-sync-card .sync-date .wpgs-date-picker {
+  box-sizing: border-box;
+  width: auto;
+  height: 46px;
+  min-height: 46px;
+  margin: 0;
+  padding: 6px 14px;
+  border: 1px solid #c3c4c7;
+  border-radius: 5px;
+  background: #fff;
+  color: #8c8f94;
+  cursor: not-allowed;
+}
+
+#wpforms-builder .wpgs-sync-card .sync-date label + input:not(:last-of-type) {
+  margin-right: 24px;
+}
+
+#wpforms-builder .wpgs-sync-card .feed-sync__entry {
+  margin: 0;
+  padding: 20px 24px;
+  border-bottom: 1px solid #dcdcde;
+}
+
+#wpforms-builder .wpgs-sync-card .feed-sync__entry label,
+#wpforms-builder .wpgs-sync-card .wpgs-sync-mode-wrap label {
+  display: inline-flex;
+  align-items: center;
+  gap: 14px;
+  margin: 0;
+  line-height: 1;
+  color: #1d2327;
+  cursor: not-allowed;
+}
+
+#wpforms-builder .wpgs-sync-card .wpgs-sync-options {
+  padding: 20px 24px 24px;
+}
+
+#wpforms-builder .wpgs-sync-card .wpgs-sync-count {
+  margin: 0 0 14px;
+  font-size: 13px;
+  line-height: 1;
+  color: #50575e;
+}
+
+#wpforms-builder .wpgs-sync-card .wpgs-sync-mode-wrap {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+#wpforms-builder .wpgs-sync-card .feed-sync__entry input[type='checkbox'],
+#wpforms-builder .wpgs-sync-card .wpgs-sync-mode-wrap input[type='radio'] {
+  margin: 0 4px 0 3px;
+  border-color: #8c8f94;
+  cursor: not-allowed;
+}
+
+#wpforms-builder .wpgs-sync-card input[type='radio']:checked::before {
+  background-color: #999999;
+}
+
+/* Cron Schedule (Pro preview): card below Google Sheets Data Sync, all controls disabled. */
+#wpforms-builder .wpgs-cron-card {
+  background: #fff;
+  border-radius: 6px;
+  padding: 22px 22px 26px;
+  margin: 20px 0;
+  color: #1d2327;
+}
+
+#wpforms-panel-settings .wpforms-builder-settings-block .wpgs-cron-card .wpforms-panel-field {
+  padding: 0 !important;
+  margin: 0;
+}
+
+#wpforms-builder .wpgs-cron-card .wpgs-cron-title {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin: 0 0 12px;
+  font-size: 16px;
+  font-weight: 700;
+  line-height: 1.4;
+  color: #1d2327;
+}
+
+#wpforms-builder .wpgs-cron-card .wpgs-cron-title .wpforms-badge {
+  margin-left: 0;
+}
+
+/* Switch first, then its "Enable Cron Schedule" label, both under the heading. */
+#wpforms-builder .wpgs-cron-card .wpforms-toggle-control {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+#wpforms-builder .wpgs-cron-card .wpforms-toggle-control .wpforms-toggle-control-icon {
+  margin: 0;
+}
+
+#wpforms-builder .wpgs-cron-card .wpforms-toggle-control .wpforms-toggle-control-label {
+  margin: 0;
+  font-size: 14px;
+  color: #1d2327;
+  cursor: not-allowed;
+}
+
+#wpforms-builder .wpgs-cron-card .wpforms-toggle-control input[type='checkbox']:disabled + label.wpforms-toggle-control-icon {
+  background-color: #999999;
+  cursor: not-allowed;
+}
+
+#wpforms-builder .wpgs-cron-card .wpgs-cron-desc {
+  margin: 12px 0 20px;
+  color: #50575e;
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+#wpforms-builder .wpgs-cron-card .wpgs-cron-radios {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px 28px;
+  margin: 0 0 18px;
+}
+
+#wpforms-builder .wpgs-cron-card .wpgs-cron-radios label {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  margin: 0;
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 1.4;
+  color: #1d2327;
+  cursor: not-allowed;
+}
+
+#wpforms-builder .wpgs-cron-card .wpgs-cron-radios input[type='radio'] {
+  margin: 0;
+  border-color: #8c8f94;
+  cursor: not-allowed;
+}
+
+#wpforms-builder .wpgs-cron-card input[type='radio']:checked::before {
+  background-color: #999999;
+}
+
+#wpforms-builder .wpgs-cron-card .wpgs-cron-recurrence select {
+  display: block;
+  width: 100%;
+  max-width: 320px;
+  height: 40px;
+  color: #8c8f94;
+  cursor: not-allowed;
+}

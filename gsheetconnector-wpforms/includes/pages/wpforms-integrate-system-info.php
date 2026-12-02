@@ -26,7 +26,7 @@ $WpForms_gs_tools_service = new WPforms_Gsheet_Connector_Init();
           <rect x="2" y="2" width="13" height="13" rx="2" stroke="currentColor" stroke-width="2"></rect>
         </svg> <?php esc_html_e('Copy System Info', 'gsheetconnector-wpforms'); ?>
       </button>
-       <div class="gsc-copy-msg d-none"></div>
+      <div class="gsc-copy-msg d-none"></div>
     </div>
     <?php
     global $wpdb;
@@ -57,33 +57,33 @@ $WpForms_gs_tools_service = new WPforms_Gsheet_Connector_Init();
 
     $selected_method = '';
     if ($gs_wpforms_manual_setting == 0) {
-        $selected_method = esc_html__('Authenticated Using Existing Method', 'gsheetconnector-wpforms');
+      $selected_method = esc_html__('Authenticated Using Existing Method', 'gsheetconnector-wpforms');
     } elseif ($gs_wpforms_manual_setting == 1) {
-        $selected_method = esc_html__('Manual Client/Secret Key (Use Your Google API Configuration)', 'gsheetconnector-wpforms');
+      $selected_method = esc_html__('Manual Client/Secret Key (Use Your Google API Configuration)', 'gsheetconnector-wpforms');
     } elseif ($gs_wpforms_manual_setting == 2) {
-        $selected_method = esc_html__('Service Account (Recommended)', 'gsheetconnector-wpforms');
+      $selected_method = esc_html__('Service Account (Recommended)', 'gsheetconnector-wpforms');
     }
 
     if (!empty($api_token_auto) && $gs_wpforms_manual_setting == 0) {
-        /*  The user is authenticated through the auto method */
-        $google_sheet_auto = new WPFGSC_googlesheet();
+      /*  The user is authenticated through the auto method */
+      $google_sheet_auto = new WPFGSC_googlesheet();
 
-        $email_account_auto = $google_sheet_auto->gsheet_print_google_account_email();
-        $connected_email = !empty($email_account_auto) ? esc_html($email_account_auto) : 'Not Connected';
+      $email_account_auto = $google_sheet_auto->gsheet_print_google_account_email();
+      $connected_email = !empty($email_account_auto) ? esc_html($email_account_auto) : 'Not Connected';
     } elseif (!empty($api_token_service) && $gs_wpforms_manual_setting == 2) {
-        $decoded_json = json_decode($api_token_service, true);
-        if (json_last_error() === JSON_ERROR_NONE && isset($decoded_json['client_email'])) {
-            $client_email = sanitize_email($decoded_json['client_email']); // sanitize before saving
-            $connected_email = !empty($client_email) ? esc_html($client_email) : 'Not Connected';
-        }
+      $decoded_json = json_decode($api_token_service, true);
+      if (json_last_error() === JSON_ERROR_NONE && isset($decoded_json['client_email'])) {
+        $client_email = sanitize_email($decoded_json['client_email']); // sanitize before saving
+        $connected_email = !empty($client_email) ? esc_html($client_email) : 'Not Connected';
+      }
     } else {
-        /*  Neither auto nor manual authentication is available */
-        $connected_email = 'Not Connected';
+      /*  Neither auto nor manual authentication is available */
+      $connected_email = 'Not Connected';
     }
 
-     /*  Check Google Permission */
-      $gs_verify_status = get_option('wpform_gs_verify');
-      $search_permission = ($gs_verify_status === 'valid') ? 'Granted' : 'Denied';
+    /*  Check Google Permission */
+    $gs_verify_status = get_option('wpform_gs_verify');
+    $search_permission = ($gs_verify_status === 'valid') ? 'Granted' : 'Denied';
 
     /* Check Google Permission */
     $gs_verify_status = get_option('wpform_gs_verify');
@@ -91,7 +91,7 @@ $WpForms_gs_tools_service = new WPforms_Gsheet_Connector_Init();
 
     /* Create the system info HTML */
     $system_info = '<div class="system-statuswc">';
-    $system_info .= '<div class="mb-20 mt-20"><button id="gscwpff-show-info-button" class="info-button">GSheetConnector Status<span class="dashicons dashicons-arrow-down"></span></div>';
+    $system_info .= '<div class="mb-20 mt-20"><button id="gscwpff-show-info-button" class="info-button">GSheetConnector Status<span class="dashicons dashicons-arrow-down"></span></button></div>';
     $system_info .= '<div id="info-container" class="info-content shadow-box pt-20 pb-20 pl-30 pr-30 d-none" >';
     /*$system_info .= '<h3>GSheetConnector</h3>'; */
     $system_info .= '<table>';
@@ -139,7 +139,7 @@ $WpForms_gs_tools_service = new WPforms_Gsheet_Connector_Init();
     $system_info .= '</div>';
     /* Add WordPress info
      Create a button for WordPress info */
-    $system_info .= '<div class="mb-20 mt-20"><button id="gscwpff-show-wordpress-info-button" class="info-button">WordPress Info<span class="dashicons dashicons-arrow-down"></span></div>';
+    $system_info .= '<div class="mb-20 mt-20"><button id="gscwpff-show-wordpress-info-button" class="info-button">WordPress Info<span class="dashicons dashicons-arrow-down"></span></button></div>';
     $system_info .= '<div id="wordpress-info-container" class="info-content shadow-box pt-20 pb-20 pl-30 pr-30 d-none" >';
     /* $system_info .= '<h3>WordPress Info</h3>'; */
     $system_info .= '<table>';
@@ -224,7 +224,7 @@ $WpForms_gs_tools_service = new WPforms_Gsheet_Connector_Init();
     /*  info about active theme */
     $active_theme = wp_get_theme();
 
-    $system_info .= '<div class="mb-20 mt-20"><button id="gscwpff-show-active-info-button" class="info-button">Active Theme<span class="dashicons dashicons-arrow-down"></span></div>';
+    $system_info .= '<div class="mb-20 mt-20"><button id="gscwpff-show-active-info-button" class="info-button">Active Theme<span class="dashicons dashicons-arrow-down"></span></button></div>';
     $system_info .= '<div id="active-info-container" class="info-content shadow-box pt-20 pb-20 pl-30 pr-30 d-none">';
     /* $system_info .= '<h3>Active Theme</h3>'; */
     $system_info .= '<table>';
@@ -261,7 +261,7 @@ $WpForms_gs_tools_service = new WPforms_Gsheet_Connector_Init();
     if (is_multisite()) {
       $network_active_plugins = get_site_option('active_sitewide_plugins', array());
       if (!empty($network_active_plugins)) {
-        $system_info .= '<div class="mb-20 mt-20"><button id="gscwpff-show-netplug-info-button" class="info-button">Network Active plugins<span class="dashicons dashicons-arrow-down"></span></div>';
+        $system_info .= '<div class="mb-20 mt-20"><button id="gscwpff-show-netplug-info-button" class="info-button">Network Active plugins<span class="dashicons dashicons-arrow-down"></span></button></div>';
         $system_info .= '<div id="netplug-info-container" class="info-content shadow-box pt-20 pb-20 pl-30 pr-30 d-none">';
         /* $system_info .= '<h3>Network Active plugins</h3>'; */
         $system_info .= '<table>';
@@ -283,7 +283,7 @@ $WpForms_gs_tools_service = new WPforms_Gsheet_Connector_Init();
 
     $system_info .= '<div class="mb-20 mt-20"><button id="gscwpff-show-acplug-info-button" class="info-button">'
       . esc_html__('Active Plugins', 'gsheetconnector-wpforms') .
-      ' (' . esc_html($total_active_plugins) . ')<span class="dashicons dashicons-arrow-down"></span></div>';
+      ' (' . esc_html($total_active_plugins) . ')<span class="dashicons dashicons-arrow-down"></span></button></div>';
     $system_info .= '<div id="acplug-info-container" class="info-content shadow-box pt-20 pb-20 pl-30 pr-30 d-none">';
     /* $system_info .= '<h3>Active plugins</h3>'; */
     $system_info .= '<table>';
@@ -323,6 +323,45 @@ $WpForms_gs_tools_service = new WPforms_Gsheet_Connector_Init();
     }
     $system_info .= '</table>';
     $system_info .= '</div>';
+
+    /* ===== Inactive Plugins =====  */
+
+    $gscwpff_inactive_plugins = array();
+    $gscwpff_active_list      = (array) get_option('active_plugins', array());
+    $gscwpff_network_list     = is_multisite() ? array_keys((array) get_site_option('active_sitewide_plugins', array())) : array();
+
+    foreach ($all_plugins as $gscwpff_plugin_file => $gscwpff_plugin_info) {
+      if (in_array($gscwpff_plugin_file, $gscwpff_active_list, true) || in_array($gscwpff_plugin_file, $gscwpff_network_list, true)) {
+        continue;
+      }
+      $gscwpff_inactive_plugins[$gscwpff_plugin_file] = array(
+        'name'    => $gscwpff_plugin_info['Name'],
+        'version' => $gscwpff_plugin_info['Version'],
+      );
+    }
+
+    uasort(
+      $gscwpff_inactive_plugins,
+      function ($a, $b) {
+        return strcasecmp($a['name'], $b['name']);
+      }
+    );
+
+    $system_info .= '<div class="mb-20 mt-20"><button id="gscwpfp-show-inplug-info-button" class="info-button">Inactive plugins(' . esc_html(count($gscwpff_inactive_plugins)) . ')<span class="dashicons dashicons-arrow-down"></span></button></div>';
+    $system_info .= '<div id="inplug-info-container" class="info-content shadow-box pt-20 pb-20 pl-30 pr-30" style="display:none;">';
+    $system_info .= '<table>';
+    if (!empty($gscwpff_inactive_plugins)) {
+      foreach ($gscwpff_inactive_plugins as $gscwpff_plugin_info) {
+        $system_info .= '<tr><td>' . esc_html($gscwpff_plugin_info['name']) . '</td><td class="fw-600 common-badge-table info-name-blue">' . esc_html($gscwpff_plugin_info['version']) . '</td></tr>';
+      }
+    } else {
+      $system_info .= '<tr><td colspan="2">' . esc_html__('No inactive plugins', 'gsheetconnector-wpforms') . '</td></tr>';
+    }
+    $system_info .= '</table>';
+    $system_info .= '</div>';
+
+
+
     /* Webserver Configuration
      Load WP_Filesystem for file permission check */
     if (!function_exists('WP_Filesystem')) {
@@ -338,11 +377,11 @@ $WpForms_gs_tools_service = new WPforms_Gsheet_Connector_Init();
     /* Get current server time using gmdate() (timezone-safe) */
     $current_server_time = gmdate('Y-m-d H:i:s');
 
-    $system_info .= '<div class="mb-20 mt-20"><button id="gscwpff-show-server-info-button" class="info-button">Server<span class="dashicons dashicons-arrow-down"></span></div>';
+    $system_info .= '<div class="mb-20 mt-20"><button id="gscwpff-show-server-info-button" class="info-button">Server<span class="dashicons dashicons-arrow-down"></span></button></div>';
     $system_info .= '<div id="server-info-container" class="info-content shadow-box pt-20 pb-20 pl-30 pr-30 d-none" >';
     /* $system_info .= '<h3>Server</h3>'; */
-    $system_info .= '<table>';
     $system_info .= '<p>The options shown below relate to your server setup. If changes are required, you may need your web host’s assistance.</p>';
+    $system_info .= '<table>';
 
     $system_info .= '<tr>
             <td>Server Architecture</td>
@@ -423,7 +462,7 @@ $WpForms_gs_tools_service = new WPforms_Gsheet_Connector_Init();
 
 
     /* Database Configuration */
-    $system_info .= '<div><button id="gscwpff-show-database-info-button" class="info-button">Database<span class="dashicons dashicons-arrow-down"></span></div>';
+    $system_info .= '<div class="mb-20 mt-20"><button id="gscwpff-show-database-info-button"class="info-button">Database<span class="dashicons dashicons-arrow-down"></span></button></div>';
     $system_info .= '<div id="database-info-container" class="info-content shadow-box pt-20 pb-20 pl-30 pr-30 d-none">';
     /* $system_info .= '<h3>Database</h3>'; */
     $system_info .= '<table>';
@@ -508,7 +547,7 @@ $WpForms_gs_tools_service = new WPforms_Gsheet_Connector_Init();
     $system_info .= '</div>';
 
     /* wordpress constants */
-    $system_info .= '<div class="mb-20 mt-20"><button id="gscwpff-show-wrcons-info-button" class="info-button">WordPress Constants<span class="dashicons dashicons-arrow-down"></span></div>';
+    $system_info .= '<div class="mb-20 mt-20"><button id="gscwpff-show-wrcons-info-button" class="info-button">WordPress Constants<span class="dashicons dashicons-arrow-down"></span></button></div>';
     $system_info .= '<div id="wrcons-info-container" class="info-content shadow-box pt-20 pb-20 pl-30 pr-30 d-none">';
     /* $system_info .= '<h3>WordPress Constants</h3>'; */
     $system_info .= '<table>';
@@ -659,10 +698,10 @@ $WpForms_gs_tools_service = new WPforms_Gsheet_Connector_Init();
       <div class="error-container">
         <div class="error-log-head flex-wrap gap-20">
           <div class="heading mt-0 mb-0"><?php esc_html_e('Debug Log', 'gsheetconnector-wpforms'); ?></div>
-            <?php 
-             $debug_log_file = WP_CONTENT_DIR . '/debug.log';
-              if ( file_exists( $debug_log_file ) && filesize( $debug_log_file ) > 0 ) { 
-            ?>
+          <?php
+          $debug_log_file = WP_CONTENT_DIR . '/debug.log';
+          if (file_exists($debug_log_file) && filesize($debug_log_file) > 0) {
+          ?>
             <div class="errorlog-button-list">
 
               <span class="gscwpff-clear-loading-sign-logs"></span>
@@ -674,7 +713,7 @@ $WpForms_gs_tools_service = new WPforms_Gsheet_Connector_Init();
               <div class="gsc-copy-msg d-none">Copied Successfully </div>
 
             </div>
-            <?php } ?>
+          <?php } ?>
         </div>
 
       </div>
@@ -688,15 +727,15 @@ $WpForms_gs_tools_service = new WPforms_Gsheet_Connector_Init();
       <?php
       $debug_log_file = WP_CONTENT_DIR . '/debug.log';
 
-      if (!file_exists($debug_log_file)) {
+      /* Do not return early here: the closing tags below must always be printed. */
+      if (!file_exists($debug_log_file)) :
         echo '<p>Debug log file not found.</p>';
-        return;
-      }
+      else :
 
-      $log_lines = file($debug_log_file, FILE_IGNORE_NEW_LINES | FILE_SKIP_EMPTY_LINES);
+        $log_lines = file($debug_log_file, FILE_IGNORE_NEW_LINES | FILE_SKIP_EMPTY_LINES);
 
-      /*  Reverse and limit to last 100 */
-      $log_lines = array_slice(array_reverse($log_lines), 0, 100);
+        /*  Reverse and limit to last 100 */
+        $log_lines = array_slice(array_reverse($log_lines), 0, 100);
       ?>
       <div style="max-height:500px; overflow:auto;">
         <table class="widefat striped mt-30">
@@ -710,7 +749,7 @@ $WpForms_gs_tools_service = new WPforms_Gsheet_Connector_Init();
           </thead>
           <tbody>
             <?php
-             $has_logs = false;
+            $has_logs = false;
             foreach ($log_lines as $line) {
 
               if (preg_match('/\[(.*?)\]\s(.*?):\s(.*)/', $line, $matches)) {
@@ -732,20 +771,21 @@ $WpForms_gs_tools_service = new WPforms_Gsheet_Connector_Init();
                   <td><?php echo esc_html($message); ?></td>
                   <td><?php echo esc_html($file); ?></td>
                 </tr>
-            <?php
+              <?php
               }
             }
-           
-              if ( ! $has_logs ) : ?>
-                  <tr>
-                      <td colspan="4" class="text-center">
-                          <?php echo esc_html__( 'No logs found', 'gsheetconnector-wpforms' ); ?>
-                      </td>
-                  </tr>
-              <?php endif; ?>
+
+            if (! $has_logs) : ?>
+              <tr>
+                <td colspan="4" class="text-center">
+                  <?php echo esc_html__('No logs found', 'gsheetconnector-wpforms'); ?>
+                </td>
+              </tr>
+            <?php endif; ?>
           </tbody>
         </table>
       </div>
+      <?php endif; ?>
     </div>
     <!-- Error Log end -->
   </div>

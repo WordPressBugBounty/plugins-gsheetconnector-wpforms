@@ -109,7 +109,7 @@ class GS_WPFORMDB
 			// phpcs:ignore WordPress.DB.DirectDatabaseQuery.DirectQuery, WordPress.DB.DirectDatabaseQuery.NoCaching, PluginCheck.Security.DirectDB.UnescapedDBParameter, WordPress.DB.PreparedSQL.InterpolatedNotPrepared -- $custom_table is derived from $wpdb->prefix, not request input.
 			$exists = $wpdb->get_var(
 				$wpdb->prepare(
-					"SELECT id FROM {$custom_table} WHERE entry_id = %d AND form_id = %d" . ( $upgraded ? " AND entry_source <> 'lite'" : '' ) . ' LIMIT 1',
+					"SELECT id FROM {$custom_table} WHERE entry_id = %d AND form_id = %d" . ( $upgraded ? " AND entry_source <> 'lite'" : '' ) . ' LIMIT 1',// phpcs:ignore WordPress.DB.PreparedSQL.NotPrepared, WordPress.DB.PreparedSQL.InterpolatedNotPrepared
 					(int) $entry['entry_id'],
 					(int) $entry['form_id']
 				)
@@ -559,9 +559,13 @@ class GS_WPFORMDB
         $total_forms = wp_count_posts('wpforms')->publish;
 
         if ($total_forms == 0) {
-            echo '<p>No forms found.</p>';
+            $this->render_no_forms_message();
             return;
         }
+
+        /* Keep an out-of-range ?paged value on the last page. */
+        $paged  = min($paged, (int) ceil($total_forms / $per_page));
+        $offset = ($paged - 1) * $per_page;
 
         /* ================= FETCH FORMS ================= */
         $forms = get_posts([
@@ -574,7 +578,7 @@ class GS_WPFORMDB
         ]);
 
         if (empty($forms)) {
-            echo '<p>No forms found.</p>';
+            $this->render_no_forms_message();
             return;
         }
 
@@ -660,6 +664,32 @@ class GS_WPFORMDB
         }
 
         echo '</div></div>';
+    }
+
+
+    /**
+     * Empty state for the forms list, shown when there is no published form.
+     *
+     * @since 4.2.6
+     */
+    private function render_no_forms_message()
+    {
+        $can_create = function_exists('wpforms_current_user_can')
+            ? wpforms_current_user_can('create_forms')
+            : current_user_can('manage_options');
+        ?>
+        <div class="gsc-api-box mt-30">
+            <div class="wpformprodb-feed-empty shadow-box text-center p-40">
+                <div class="heading mt-0"><?php esc_html_e('No Forms Found', 'gsheetconnector-wpforms'); ?></div>
+                <p><?php esc_html_e('There are no published WPForms yet. Once a form is published, it will appear here so you can view and manage its stored entries.', 'gsheetconnector-wpforms'); ?></p>
+                <?php if ($can_create) : ?>
+                    <a class="btn btn-primary text-decoration-none link-hover-white" href="<?php echo esc_url(admin_url('admin.php?page=wpforms-builder')); ?>">
+                        <?php esc_html_e('Create New Form', 'gsheetconnector-wpforms'); ?>
+                    </a>
+                <?php endif; ?>
+            </div>
+        </div>
+        <?php
     }
 }
 // phpcs:ignore WordPress.NamingConventions.PrefixAllGlobals.NonPrefixedVariableFound

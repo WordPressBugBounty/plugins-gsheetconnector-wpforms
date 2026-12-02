@@ -189,12 +189,8 @@ if (!class_exists('gswpff_error_logs')) {
 
                     <?php if (!empty($logs)) { ?>
                         <div class="errorlog-button-list">
-                            <a href="<?php echo esc_url(
-                                            wp_nonce_url(
-                                                admin_url('admin-post.php?action=gswpff_clear_logs'),
-                                                'gsc_clear_logs_nonce'
-                                            )
-                                        ); ?>" class="button btn-logs"><?php echo esc_html__("Clear Logs", 'gsheetconnector-wpforms'); ?></a>
+                            <div class="loading-sign-setting"></div> 
+                            <button  type="button" class="button btn-logs clear-error-logs-wpformfree"><?php echo esc_html__("Clear Logs", 'gsheetconnector-wpforms'); ?></button>
 
                             <a href="<?php echo esc_url(
                                             wp_nonce_url(

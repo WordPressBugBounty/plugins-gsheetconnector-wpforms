@@ -156,6 +156,7 @@ jQuery(document).ready(function ($) {
   );
   accordionToggle("#gscwpff-show-Drop-info-button", "#Drop-info-container");
   accordionToggle("#gscwpff-show-active-info-button", "#active-info-container");
+  accordionToggle("#gscwpfp-show-inplug-info-button", "#inplug-info-container");
   accordionToggle(
     "#gscwpff-show-netplug-info-button",
     "#netplug-info-container",

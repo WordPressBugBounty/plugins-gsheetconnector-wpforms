@@ -380,7 +380,7 @@ class WPGS_FormBuilder
 			"tab_title" => $tab_title,
 			"spreadsheet_title" => $spreadsheet_title,
 		);
-		$sheet_info = apply_filters("wpgs_filter_sheet_info", $sheet_info, $form, $feed_id);
+		$sheet_info = apply_filters("wpgs_filter_sheet_info", $sheet_info, $form, $feed_id);// phpcs:ignore WordPress.NamingConventions.PrefixAllGlobals.NonPrefixedHooknameFound
 
 		return $sheet_info;
 	}
@@ -1419,7 +1419,30 @@ class WPGS_FormBuilder
     $result .= "</div>";
 
 
+
+
+
+	$result .= "<div class='wpform-toggle-cls freeze_column misc_functions wpgs_panel_section freeze_column-disable'>";
+
+    $result .= '<div class="gscwpff-pro-heading" id="header-settings-sheet-sorting">'. esc_html__('Column Behavior', 'gsheetconnector-wpforms').'  <span class="wpforms-badge wpforms-badge-sm wpforms-badge-inline wpforms-badge-silver wpforms-badge-rounded">Pro</span></div>';
+
+    $result .= wpforms_panel_field(
+    	'toggle',
+    	'wpgs_spreadsheets',
+    	'wpgs_column_header',
+    	$form_data,
+    	esc_html__('Freeze Column ', 'gsheetconnector-wpforms'),
+    	[
+    		'tooltip'    => esc_html__('Enable this option to freeze the first column in your connected Google Sheet so it stays visible while scrolling horizontally.', 'gsheetconnector-wpforms'),
+    	],
+    	false
+    );
+    $result .= "</div>";
+
+
     $result .= "<div class='wpform-toggle-cls freeze_header misc_functions wpgs_panel_section freeze_header-disable'>";
+	 $result .= '<div class="gscwpff-pro-heading" id="header-settings-sheet-sorting">' . esc_html__('Header Settings', 'gsheetconnector-wpforms') . '</div>';
+        $result .= '<p class="proptag">' . esc_html__('Customize the appearance and behavior of your sheet headers and rows for better readability and organization.', 'gsheetconnector-wpforms') . '</p>';
 
     $result .= '<div class="gscwpff-pro-heading" id="header-settings-sheet-sorting">'. esc_html__('Header Behavior', 'gsheetconnector-wpforms').'  <span class="wpforms-badge wpforms-badge-sm wpforms-badge-inline wpforms-badge-silver wpforms-badge-rounded">Pro</span></div>';
 
@@ -1825,63 +1848,85 @@ class WPGS_FormBuilder
     </div>
     </div>';
     $result .= "</div>";
-		// Get the earliest and latest dates from the wpforms_entries table
-    if (gscwpff_wpforms_is_pro()) {
-    	global $wpdb;
+    /* Google Sheets Data Sync (Pro): preview UI only, every control is disabled. */
+    $sync_uid     = esc_attr($wpgs_feed_id);
+    $sync_today   = esc_attr(wp_date('Y-m-d'));
+    $tooltip_text = esc_attr__('Click here to sync all the entries to the above selected Google Sheet. Make sure it will add all the form entries filled till now. If find duplicate then remove it manually or select the new spreadsheet or a new tab in same sheet.', 'gsheetconnector-wpforms');
 
-    	$entry_date_range_cache_key = 'gscwpff_entry_date_range';
-    	$entry_date_range           = wp_cache_get( $entry_date_range_cache_key, 'gscwpff' );
+    $result .= "<div class='wpgs-sync-card'>";
+    $result .= '<div class="gscwpff-pro-heading">' . esc_html__('Google Sheets Data Sync', 'gsheetconnector-wpforms') . ' <span class="wpforms-badge wpforms-badge-sm wpforms-badge-inline wpforms-badge-silver wpforms-badge-rounded">Pro</span></div>';
+    $result .= '<p class="proptag">' . esc_html__('Easily sync past form submissions to your connected Google Sheet. Choose a date range and ensure your spreadsheet stays complete and up to date.', 'gsheetconnector-wpforms') . '</p>';
 
-    	if ( false === $entry_date_range ) {
-				// phpcs:ignore WordPress.DB.DirectDatabaseQuery.DirectQuery, PluginCheck.Security.DirectDB.UnescapedDBParameter, WordPress.DB.PreparedSQL.InterpolatedNotPrepared -- $wpdb->prefix is not request input.
-    		$from_date = $wpdb->get_var("SELECT MIN(`date`) FROM {$wpdb->prefix}wpforms_entries");
-				// phpcs:ignore WordPress.DB.DirectDatabaseQuery.DirectQuery, PluginCheck.Security.DirectDB.UnescapedDBParameter, WordPress.DB.PreparedSQL.InterpolatedNotPrepared -- $wpdb->prefix is not request input.
-    		$to_date   = $wpdb->get_var("SELECT MAX(`date`) FROM {$wpdb->prefix}wpforms_entries");
+    $result .= "<div class='sync-posts wpforms-panel-field wpgs_panel_section'>";
+    $result .= "<div class='sync-heading'>";
+    $result .= '<p>' . esc_html__('Sync to Google Sheet', 'gsheetconnector-wpforms') . " <button type='button' class='button button-primary btnsync-pro' disabled>" . esc_html__('Click Here', 'gsheetconnector-wpforms') . '</button></p>';
+    $result .= "</div>"; /* closes sync-heading */
 
-    		$entry_date_range = array( 'from' => $from_date, 'to' => $to_date );
-    		wp_cache_set( $entry_date_range_cache_key, $entry_date_range, 'gscwpff', MINUTE_IN_SECONDS );
-    	}
+    $result .= "<div class='wpgs-sync-box'>";
+    $result .= "<div class='sync-date'>";
+    $result .= "<label for='sync-from-date-{$sync_uid}'>" . esc_html__('From Date', 'gsheetconnector-wpforms') . ":</label>";
+    $result .= "<input type='date' id='sync-from-date-{$sync_uid}' value='{$sync_today}' class='wpgs-date-picker' disabled>";
+    $result .= "<label for='sync-to-date-{$sync_uid}'>" . esc_html__('To Date', 'gsheetconnector-wpforms') . ":</label>";
+    $result .= "<input type='date' id='sync-to-date-{$sync_uid}' value='{$sync_today}' class='wpgs-date-picker' disabled>";
+    $result .= "<i class='fa fa-question-circle-o wpforms-help-tooltip' title='{$tooltip_text}'></i>";
+    $result .= "</div>"; /* closes sync-date */
 
-			// Set defaults if no entries exist
-    	$from_date = $entry_date_range['from'] ? gmdate('Y-m-d', strtotime($entry_date_range['from'])) : gmdate('Y-m-d');
-    	$to_date = $entry_date_range['to'] ? gmdate('Y-m-d', strtotime($entry_date_range['to'])) : gmdate('Y-m-d');
+    $result .= "<div class='feed-sync__list'>";
+    $result .= "<div class='feed-sync__entry'>";
+    $result .= "<label><input type='checkbox' disabled> " . esc_html__('Sync All Entries with this feed', 'gsheetconnector-wpforms') . "</label>";
+    $result .= "</div>";
 
+    $result .= "<div class='wpgs-sync-options'>";
+    /* translators: %d: number of entries */
+    $result .= "<p class='wpgs-sync-count'>" . esc_html(sprintf(__('Entries available to sync: %d', 'gsheetconnector-wpforms'), 0)) . "</p>";
+    $result .= "<div class='wpgs-sync-mode-wrap'>";
+    $result .= "<label><input type='radio' name='wpgs_sync_mode_{$sync_uid}' checked disabled> " . esc_html__('Add missing entries only', 'gsheetconnector-wpforms') . "</label>";
+    $result .= "<label><input type='radio' name='wpgs_sync_mode_{$sync_uid}' disabled> " . esc_html__('Clear this sheet tab and sync all again (keeps the header row)', 'gsheetconnector-wpforms') . "</label>";
+    $result .= "</div>"; /* closes wpgs-sync-mode-wrap */
+    $result .= "</div>"; /* closes wpgs-sync-options */
+    $result .= "</div>"; /* closes feed-sync__list */
+    $result .= "</div>"; /* closes wpgs-sync-box */
+    $result .= "</div>"; /* closes sync-posts */
+    $result .= "</div>"; /* closes wpgs-sync-card */
 
-    	$sync_text = __('Sync to Google Sheet', 'gsheetconnector-wpforms');
-    	$sync_link_text = __('Click here', 'gsheetconnector-wpforms');
-    	$tooltip_text = __('Click here to sync all the entries to the above selected Google Sheet. Make sure it will add all the form entries filled till now. If find duplicate then remove it manually or select the new spreadsheet or a new tab in same sheet.', 'gsheetconnector-wpforms');
-    	$result .= "<div class='sync-posts wpforms-panel-field wpgs_panel_section'>";
+    /* Cron Schedule (Pro): preview UI only, every control is disabled. */
+    $cron_toggle_id = "wpgs-cron-toggle-{$sync_uid}";
 
-    	$result .= "<div class='sync-heading'>";
-    	$result .= "<p>$sync_text <a href='javascript:void(0);' class='button button-primary btnsync-pro'>$sync_link_text </a> <span class='wpforms-badge wpforms-badge-sm wpforms-badge-inline wpforms-badge-silver wpforms-badge-rounded'>Pro</span>";
-    	$result .= "<input type='hidden' class='wpgs_feed_id' value='$wpgs_feed_id'>";
-    	$result .= "<i class='fa fa-question-circle-o wpforms-help-tooltip tooltipstered' title='$tooltip_text'></i>";
+    $result .= '<div class="wpgs-cron-card">';
 
-    	$result .= "<span class='result' style='display: none;'></span>";
+    /* Heading with help icon. */
+    $result .= '<div class="wpgs-cron-title">' . esc_html__('Cron Schedule', 'gsheetconnector-wpforms')
+        . ' <i class="fa fa-question-circle-o wpforms-help-tooltip" title="' . esc_attr__('Automatically send entries that are missing from your connected Google Sheet in the background, so you do not have to click Sync manually.', 'gsheetconnector-wpforms') . '"></i>'
+        . ' <span class="wpforms-badge wpforms-badge-sm wpforms-badge-inline wpforms-badge-silver wpforms-badge-rounded">Pro</span></div>';
 
-    	$result .= "</p>";
-    	$result .= "</div>";
-    	$result .= "<div class='sync-date'>";
-    	$result .= "<p style='margin-top: 10px;'>";
-			// Date Range Filter
-    	$result .= "<label for='sync-from-date' style='padding: 5px 0;
-    	margin: 10px 0;
-    	display: contents !important;'>" . __('From Date', 'gsheetconnector-wpforms') . ":</label>";
-    	$result .= "<input type='date' id='sync-from-date' name='sync_from_date' value='$from_date' min='$from_date' max='$to_date' class='wpgs-date-picker' readonly>";
+    /* On/off switch, same markup as a WPForms toggle but with no name, so it is never saved. */
+    $result .= '<div class="wpforms-panel-field wpforms-panel-field-toggle">';
+    $result .= '<span class="wpforms-toggle-control">';
+    $result .= "<input type='checkbox' id='{$cron_toggle_id}' checked disabled>";
+    $result .= "<label class='wpforms-toggle-control-icon' for='{$cron_toggle_id}'></label>";
+    $result .= "<label class='wpforms-toggle-control-label' for='{$cron_toggle_id}'>" . esc_html__('Enable Cron Schedule', 'gsheetconnector-wpforms') . '</label>';
+    $result .= '</span></div>';
 
-    	$result .= "<label for='sync-to-date' style='padding: 5px 0;
-    	margin: 10px 0;
-    	display: contents !important;'>" . __('To Date', 'gsheetconnector-wpforms') . ":</label>";
-    	$result .= "<input type='date' id='sync-to-date' name='sync_to_date' value='$to_date' min='$from_date' max='$to_date' class='wpgs-date-picker' style='
-    	margin: 0 10px;
-    	padding: 5px 10px;' readonly>";
-    	$result .= "</p>";
+    $result .= '<p class="wpgs-cron-desc">' . esc_html__('Enable automatic background sync to insert any entries that failed to reach your connected Google Sheet, without clicking Sync manually.', 'gsheetconnector-wpforms') . '</p>';
 
-    	$result .= "</div>";
-    	$result .= '<div class="feed-sync__list" id="entryList"><div class="feed-sync__entry"><input type="checkbox" id="syncall" name="syncall" value="1" disabled><label for="syncall">'. esc_attr__('Sync All Entries with this feed', 'gsheetconnector-wpforms').'</label></div><span class="result" style="display: none;"></span></div>';
-    	$result .= "</div>";
+    $result .= '<div class="wpgs-cron-radios">';
+    $result .= "<label><input type='radio' name='wpgs_cron_type_{$sync_uid}' checked disabled> " . esc_html__('Automatic Scheduling', 'gsheetconnector-wpforms') . '</label>';
+    $result .= "<label><input type='radio' name='wpgs_cron_type_{$sync_uid}' disabled> " . esc_html__('Not Scheduled', 'gsheetconnector-wpforms') . '</label>';
+    $result .= '</div>';
 
-    }
+    $result .= '<div class="wpgs-cron-radios">';
+    $result .= "<label><input type='radio' name='wpgs_cron_option_{$sync_uid}' checked disabled> " . esc_html__('Schedule Recurrence', 'gsheetconnector-wpforms') . '</label>';
+    $result .= "<label><input type='radio' name='wpgs_cron_option_{$sync_uid}' disabled> " . esc_html__('Every week on…', 'gsheetconnector-wpforms') . '</label>';
+    $result .= "<label><input type='radio' name='wpgs_cron_option_{$sync_uid}' disabled> " . esc_html__('One time run at…', 'gsheetconnector-wpforms') . '</label>';
+    $result .= '</div>';
+
+    $result .= '<div class="wpgs-cron-recurrence">';
+    $result .= '<select disabled>';
+    $result .= '<option>' . esc_html__('Once Daily', 'gsheetconnector-wpforms') . '</option>';
+    $result .= '</select></div>';
+
+    $result .= '</div>'; /* closes wpgs-cron-card */
+
     return apply_filters('wpforms_googlesheets_form_builder_get_googlesheet_fields', $result, $form_data, $wpgs_feed_id);
 }
 
@@ -2024,7 +2069,8 @@ class WPGS_FormBuilder
 
 
 add_action('plugins_loaded', 'wpgs_init_components', 110, 1);
-function wpgs_init_components()
+// phpcs:ignore WordPress.NamingConventions.PrefixAllGlobals.NonPrefixedHooknameFound
+function wpgs_init_components()// phpcs:ignore WordPress.NamingConventions.PrefixAllGlobals.NonPrefixedHooknameFound
 {
 	$form_builder = new WPGS_FormBuilder();
 	$form_builder->init();

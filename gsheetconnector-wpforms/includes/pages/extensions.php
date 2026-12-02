@@ -409,6 +409,25 @@ if (!defined('ABSPATH')) {
                         'docs' => 'https://www.gsheetconnector.com/docs/edd-gsheetconnector',
                         'demo' => 'https://demo.gsheetconnector.com/easydigitaldownloads-google-sheet-connector-pro'
                     ],
+                    'jetformbuilder/jet-form-builder.php' => [
+                        'connector' => 'gsheetconnector-for-jetform/gsheetconnector-for-jetform.php',
+                        'connector-pro' => 'gsheetconnector-for-jetform-pro/gsheetconnector-for-jetform-pro.php',
+                        'name' => __('Jetform Google Sheet Connector', 'gsheetconnector-wpforms'),
+                        'link' => 'https://www.gsheetconnector.com/jetformbuilder-google-sheet-connector-pro',
+                        'img' => esc_url(WPFORMS_GOOGLESHEET_URL) . '/assets/img/gsc-pro-jet-form-f.webp',
+                        'text' => __('Automatically send JetFormBuilder form submissions to Google Sheets. Sync form entries, manage submitted data, and organize your form responses with smooth Google Sheets integration.', 'gsheetconnector-wpforms'),
+                        'pro_plugin_active' => 'gsheetconnector-for-jetform-pro/gsheetconnector-for-jetform-pro.php',
+                        'url' => 'https://wordpress.org/plugins/gsheetconnector-for-jetform/',
+                        'button' => __('Install', 'gsheetconnector-wpforms'),
+                        'badge' => __('PRO', 'gsheetconnector-wpforms'),
+                        'freeLink' => 'https://wordpress.org/plugins/gsheetconnector-for-jetform/',
+                        'downloadLink' => 'https://downloads.wordpress.org/plugin/gsheetconnector-for-jetform.zip',
+                        'buyLink' => 'https://www.gsheetconnector.com/jetformbuilder-google-sheet-connector-pro',
+                        'mainPlugin' => 'jetformbuilder/jet-form-builder.php',
+                        'theme' => 'jetformbuilder',
+                        'docs' => 'https://www.gsheetconnector.com/docs/jetformbuilder-google-sheet-connector',
+                        'demo' => 'https://demo.gsheetconnector.com/jetformbuilder-google-sheet-connector-pro/'
+                    ],
                 ];
                 ?>
                 <div class="gsc-market-header">
@@ -886,12 +905,12 @@ if (!defined('ABSPATH')) {
                                 }
                             }
                             if (!$is_main_active && !empty($data['theme'])) {
-                                $current_theme = wp_get_theme();// phpcs:ignore WordPress.NamingConventions.PrefixAllGlobals.NonPrefixedVariableFound
+                                $current_theme = wp_get_theme(); // phpcs:ignore WordPress.NamingConventions.PrefixAllGlobals.NonPrefixedVariableFound
                                 if (
                                     $data['theme'] === $current_theme->get_stylesheet()
                                     || $data['theme'] === $current_theme->get_template()
                                 ) {
-                                    $is_main_active = true;// phpcs:ignore WordPress.NamingConventions.PrefixAllGlobals.NonPrefixedVariableFound
+                                    $is_main_active = true; // phpcs:ignore WordPress.NamingConventions.PrefixAllGlobals.NonPrefixedVariableFound
                                 }
                             }
 

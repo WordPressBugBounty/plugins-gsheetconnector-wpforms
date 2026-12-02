@@ -1,0 +1,144 @@
+/* GDPR & Privacy Policy tab (admin) */
+
+.gswpf-free .gscwpff_privacy_loader.loading {
+  vertical-align: middle;
+  margin-right: 8px;
+}
+
+.gswpf-free .gsc-preview-wrap .gsc-select {
+  width: 100%;
+  max-width: 100%;
+}
+
+/* The preview shows the form and its notice only: no submit button, credit or honeypot. */
+#gscwpff_form_preview .wpforms-submit-container,
+#gscwpff_form_preview .wpforms-page-indicator,
+#gscwpff_form_preview .wpforms-field-hp,
+#gscwpff_form_preview .wpforms-field-hidden,
+#gscwpff_form_preview .wpforms-recaptcha-container,
+#gscwpff_form_preview .wpforms-error-container,
+#gscwpff_form_preview .wpforms-head-container,
+#gscwpff_form_preview p.gscwpff-branding {
+  display: none !important;
+}
+
+/* WPForms front-end CSS is not loaded in the admin, so style the preview here. */
+#gscwpff_form_preview {
+  margin-top: 20px;
+}
+#gscwpff_form_preview.gscwpff-preview-loading {
+  position: relative;
+  min-height: 120px;
+}
+#gscwpff_form_preview.gscwpff-preview-loading:empty::after {
+  content: "";
+  position: absolute;
+  top: 40px;
+  left: 50%;
+  width: 28px;
+  height: 28px;
+  margin-left: -14px;
+  border: 3px solid #d1d5db;
+  border-top-color: #6d28d9;
+  border-radius: 50%;
+  animation: gscwpff-spin 0.7s linear infinite;
+}
+@keyframes gscwpff-spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+#gscwpff_form_preview .wpforms-field-container {
+  display: block;
+}
+#gscwpff_form_preview .wpforms-field {
+  margin: 0 0 20px;
+  padding: 0;
+  min-width: 0;
+  border: 0;
+}
+#gscwpff_form_preview .wpforms-field-label,
+#gscwpff_form_preview legend.wpforms-field-label {
+  display: block;
+  margin: 0 0 8px;
+  padding: 0;
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 1.4;
+  color: #1d2327;
+}
+#gscwpff_form_preview .wpforms-required-label {
+  margin-left: 4px;
+  font-weight: 400;
+  color: #b32d2e;
+}
+#gscwpff_form_preview .wpforms-field-description,
+#gscwpff_form_preview .wpforms-field-sublabel {
+  display: block;
+  margin: 4px 0 0;
+  font-size: 12px;
+  font-weight: 400;
+  color: #646970;
+}
+#gscwpff_form_preview .wpforms-field-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin: 0;
+}
+#gscwpff_form_preview .wpforms-field-row-block {
+  flex: 1 1 calc(50% - 12px);
+  min-width: 0;
+}
+#gscwpff_form_preview .wpforms-field-row-block.wpforms-one-whole {
+  flex-basis: 100%;
+}
+#gscwpff_form_preview input[type="text"],
+#gscwpff_form_preview input[type="email"],
+#gscwpff_form_preview input[type="tel"],
+#gscwpff_form_preview input[type="url"],
+#gscwpff_form_preview input[type="number"],
+#gscwpff_form_preview input[type="password"],
+#gscwpff_form_preview select,
+#gscwpff_form_preview textarea {
+  display: block;
+  box-sizing: border-box;
+  width: 100%;
+  max-width: 100%;
+  min-height: 40px;
+  padding: 8px 12px;
+  border: 1px solid #8c8f94;
+  border-radius: 4px;
+  background: #fff;
+  font-size: 14px;
+  box-shadow: none;
+}
+#gscwpff_form_preview textarea {
+  min-height: 120px;
+  resize: vertical;
+}
+#gscwpff_form_preview ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+#gscwpff_form_preview li {
+  margin: 0 0 6px;
+}
+#gscwpff_form_preview li label {
+  margin-left: 6px;
+  font-weight: 400;
+}
+
+#gscwpff_form_preview .gscwpff-frontend-gdpr-notice,
+#gscwpff_form_preview .gscwpff-frontend-gdpr-notice p,
+#gscwpff_form_preview .gscwpff-frontend-gdpr-notice span {
+  margin: 0;
+  font-size: 13px;
+  line-height: 1.5;
+  color: #646970;
+}
+#gscwpff_form_preview .gscwpff-frontend-gdpr-notice {
+  margin-top: 16px;
+}

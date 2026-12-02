@@ -7,12 +7,12 @@
 
     /* ================= HELPERS ================= */
 
-    function wpgs_normalize_header_key($header)
+    function wpgs_normalize_header_key($header)// phpcs:ignore WordPress.NamingConventions.PrefixAllGlobals.NonPrefixedFunctionFound
     {
         return str_replace(' ', '___', trim($header));
     }
 
-    function wpgs_get_column_letter($index)
+    function wpgs_get_column_letter($index)// phpcs:ignore WordPress.NamingConventions.PrefixAllGlobals.NonPrefixedFunctionFound
     {
         $index++;
         $letter = '';
@@ -28,7 +28,7 @@
 
     /* ================= MAIN FUNCTION ================= */
 
-    function wpgs_sync_from_db_internal($form_id, $entry_id)
+    function wpgs_sync_from_db_internal($form_id, $entry_id)// phpcs:ignore WordPress.NamingConventions.PrefixAllGlobals.NonPrefixedFunctionFound
     {
         // @since 4.2.4 Google client library is not bundled in Free (sending is a Pro feature): avoid a fatal error.
         if (!class_exists('Google_Service_Sheets')) {

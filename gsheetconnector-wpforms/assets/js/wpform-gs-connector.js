@@ -1345,55 +1345,35 @@ jQuery(document).ready(function ($) {
 /* jquery for save DB setting end */
 
 
-
-jQuery(document).ready(function ($) {
-    function wpformdbLoadFeedPage(page) {
-      var data = {
-        action: "gscwpfrom_paginate_feed_list",
-        paged: page,
-        security: $("#wpformdb-ajax-nonce-pagination").val(),
-      };
-
-      $("#wpformdb-feed-table-body").html(
-        '<tr class="wpformdb-feed-loading-row">' +
-          '<td colspan="3">' +
-            '<span class="wpformdb-loader"></span>' +
-            '<span class="wpformdb-loader-text">Loading feeds...</span>' +
-          "</td>" +
-        "</tr>",
-      );
-
-      if($("#wpformdb-ajax-nonce-pagination").val()){
-
-        $.post(ajaxurl, data, function (res) {
-          if (res.success) {
-            $("#wpformdb-feed-table-body").html(res.data.rows_html);
-            $("#wpformdb-pagination-wrap").html(res.data.pagination_html);
-            $("#wpformdb-feed-table").attr("data-page", page);
-
-            // Hide the table header when no feed is connected (empty state).
-            var dividbNoFeeds =
-              $("#wpformdb-feed-table-body").find(".wpformdb-feed-empty").length > 0;
-            $("#wpformdb-feed-table thead").toggle(!dividbNoFeeds);
-          } else {
-            $("#wpformdb-feed-table-body").html(
-              "<tr><td colspan='3'>" +
-                (res.data && res.data.error
-                  ? res.data.error
-                  : "Error loading feeds") +
-                "</td></tr>",
-            );
-          }
-        });
-      }
-
-
+/**
+ * Clear debug for system status tab
+ */
+jQuery(document).on("click", ".clear-error-logs-wpformfree", function () {
+  jQuery(".loading-sign-setting").addClass("loading");
+  var data = {
+    action: "gscwpff_clear_error_logs",
+    security: jQuery("#gs-ajax-nonce").val(),
+  };
+  jQuery.post(ajaxurl, data, function (response) {
+    if (response == -1) {
+      return false; /*  Invalid nonce */
     }
 
-    wpformdbLoadFeedPage(1);
+    if (response.success) {
+      jQuery(".loading-sign-setting").removeClass("loading");
 
-    $(document).on("click", ".wpformdb-page-link", function () {
-      var page = $(this).data("page");
-      wpformdbLoadFeedPage(page);
-    });
+      /*  Show success message */
+      var $msg = jQuery(".gsc-copy-msg");
+
+      $msg.text("Logs are cleared.").removeClass("d-none");
+
+      setTimeout(function () {
+        $msg.addClass("d-none");
+      }, 3000);
+
+      setTimeout(function () {
+        location.reload();
+      }, 1000);
+    }
+  });
 });

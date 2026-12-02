@@ -1,11 +1,12 @@
 <?php
+
 /**
  * WPForms Google Sheets - Service Account Integration
  *
  * @since 4.0.4
  */
 
-if ( ! defined( 'ABSPATH' ) ) {
+if (! defined('ABSPATH')) {
     exit;
 }
 // phpcs:disable WordPress.NamingConventions.PrefixAllGlobals.NonPrefixedVariableFound
@@ -18,28 +19,28 @@ if ( ! defined( 'ABSPATH' ) ) {
         <div class="service-method mr-20">
 
             <div class="heading mt-0">
-                <?php echo esc_html__( 'Google Sheets Integration', 'gsheetconnector-wpforms' ); ?>
-                <span class="badge"><?php echo esc_html__( 'Service Account', 'gsheetconnector-wpforms' ); ?></span>
+                <?php echo esc_html__('Google Sheets Integration', 'gsheetconnector-wpforms'); ?>
+                <span class="badge"><?php echo esc_html__('Service Account', 'gsheetconnector-wpforms'); ?></span>
             </div>
 
             <div class="inside">
 
-                <?php if ( ! $wpforms_service_valid ) : ?>
+                <?php if (! $wpforms_service_valid) : ?>
 
                     <!-- ===== NOT YET CONNECTED ===== -->
                     <p>
-                        <?php echo esc_html__( 'Connect WPForms to Google Sheets using a secure service account. Upload your JSON credentials and share your spreadsheet with the service account email to enable syncing.', 'gsheetconnector-wpforms' ); ?>
+                        <?php echo esc_html__('Connect WPForms to Google Sheets using a secure service account. Upload your JSON credentials and share your spreadsheet with the service account email to enable syncing.', 'gsheetconnector-wpforms'); ?>
                     </p>
 
                     <div class="heading mt-30">
-                        <?php echo esc_html__( 'Upload or paste your JSON credentials', 'gsheetconnector-wpforms' ); ?>
+                        <?php echo esc_html__('Upload or paste your JSON credentials', 'gsheetconnector-wpforms'); ?>
                     </div>
 
                     <div class="gs-service-json-box">
 
                         <div class="gsc-json-wrapper">
                             <label for="gs_wpforms_service_json" class="gs-label gsc-json-label">
-                                <?php echo esc_html__( 'Service Account JSON File', 'gsheetconnector-wpforms' ); ?>
+                                <?php echo esc_html__('Service Account JSON File', 'gsheetconnector-wpforms'); ?>
                             </label>
 
                             <textarea
@@ -47,10 +48,10 @@ if ( ! defined( 'ABSPATH' ) ) {
                                 id="gs_wpforms_service_json"
                                 rows="10"
                                 class="gsc-service-json"
-                                placeholder="<?php echo esc_attr__( 'Paste your service account JSON credentials here...', 'gsheetconnector-wpforms' ); ?>"><?php echo esc_textarea( $gs_wpforms_service_json ); ?></textarea>
+                                placeholder="<?php echo esc_attr__('Paste your service account JSON credentials here...', 'gsheetconnector-wpforms'); ?>"><?php echo esc_textarea($gs_wpforms_service_json); ?></textarea>
 
                             <div class="gsc-json-help">
-                                <?php echo esc_html__( 'This JSON file is used for authentication and is stored securely.', 'gsheetconnector-wpforms' ); ?>
+                                <?php echo esc_html__('This JSON file is used for authentication and is stored securely.', 'gsheetconnector-wpforms'); ?>
                             </div>
                         </div>
 
@@ -71,13 +72,13 @@ if ( ! defined( 'ABSPATH' ) ) {
                                         </svg>
                                     </span>
                                     <div class="gsc-upload-text">
-                                        <strong><?php echo esc_html__( 'Upload JSON File', 'gsheetconnector-wpforms' ); ?></strong>
-                                        <span><?php echo esc_html__( 'Click to select your .json file', 'gsheetconnector-wpforms' ); ?></span>
+                                        <strong><?php echo esc_html__('Upload JSON File', 'gsheetconnector-wpforms'); ?></strong>
+                                        <span><?php echo esc_html__('Click to select your .json file', 'gsheetconnector-wpforms'); ?></span>
                                     </div>
                                 </label>
 
                                 <small class="gsc-upload-help">
-                                    <?php echo esc_html__( 'Choose your service account JSON file. Its contents will be auto-filled above.', 'gsheetconnector-wpforms' ); ?>
+                                    <?php echo esc_html__('Choose your service account JSON file. Its contents will be auto-filled above.', 'gsheetconnector-wpforms'); ?>
                                 </small>
                             </div>
                         </div>
@@ -85,7 +86,7 @@ if ( ! defined( 'ABSPATH' ) ) {
                         <input type="button"
                             class="btn btn-primary mt-20 common-disable"
                             id="gs_wpforms_save_service_json"
-                            value="<?php echo esc_attr__( 'Save', 'gsheetconnector-wpforms' ); ?>" />
+                            value="<?php echo esc_attr__('Save', 'gsheetconnector-wpforms'); ?>" />
 
                         <span class="loading-sign-service-auth" aria-live="polite"></span>
 
@@ -99,7 +100,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 
                     <!-- ===== ALREADY CONNECTED ===== -->
                     <p>
-                        <?php echo esc_html__( 'To enable syncing, share your Google Sheet with the service account email connected to this plugin and grant Editor access.', 'gsheetconnector-wpforms' ); ?>
+                        <?php echo esc_html__('To enable syncing, share your Google Sheet with the service account email connected to this plugin and grant Editor access.', 'gsheetconnector-wpforms'); ?>
                     </p>
 
                     <div class="gsc-service-success">
@@ -108,9 +109,9 @@ if ( ! defined( 'ABSPATH' ) ) {
 
                             <div class="gsc-connected-left d-flex">
                                 <div class="gsc-connected-label">
-                                    <?php echo esc_html__( 'Service Account Email', 'gsheetconnector-wpforms' ); ?>
+                                    <?php echo esc_html__('Service Account Email', 'gsheetconnector-wpforms'); ?>
                                     <span class="tooltip"
-                                        data-tooltip="<?php echo esc_attr__( 'Your Google Sheet must be shared with this service account email and granted Editor access to enable data synchronization.', 'gsheetconnector-wpforms' ); ?>"
+                                        data-tooltip="<?php echo esc_attr__('Your Google Sheet must be shared with this service account email and granted Editor access to enable data synchronization.', 'gsheetconnector-wpforms'); ?>"
                                         data-tooltip-pos="right"
                                         data-tooltip-length="medium">
                                         <i class="fa-solid fa-circle-question help-icon"></i>
@@ -118,10 +119,10 @@ if ( ! defined( 'ABSPATH' ) ) {
                                 </div>
 
                                 <div class="connected-account gsc-connected-email">
-                                    <?php echo esc_html( $wpforms_service_email ); ?>
+                                    <?php echo esc_html($wpforms_service_email); ?>
                                     <a href="javascript:void(0);"
                                         class="ml-5 mt-5 wpformspro-ser-email-copy-btn"
-                                        data-email="<?php echo esc_attr( $wpforms_service_email ); ?>">
+                                        data-email="<?php echo esc_attr($wpforms_service_email); ?>">
                                         <svg width="20px" height="20px" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
                                             <path d="M19.53 8L14 2.47C13.8595 2.32931 13.6688 2.25018 13.47 2.25H11C10.2707 2.25 9.57118 2.53973 9.05546 3.05546C8.53973 3.57118 8.25 4.27065 8.25 5V6.25H7C6.27065 6.25 5.57118 6.53973 5.05546 7.05546C4.53973 7.57118 4.25 8.27065 4.25 9V19C4.25 19.7293 4.53973 20.4288 5.05546 20.9445C5.57118 21.4603 6.27065 21.75 7 21.75H14C14.7293 21.75 15.4288 21.4603 15.9445 20.9445C16.4603 20.4288 16.75 19.7293 16.75 19V17.75H17C17.7293 17.75 18.4288 17.4603 18.9445 16.9445C19.4603 16.4288 19.75 15.7293 19.75 15V8.5C19.7421 8.3116 19.6636 8.13309 19.53 8ZM14.25 4.81L17.19 7.75H14.25V4.81ZM15.25 19C15.25 19.3315 15.1183 19.6495 14.8839 19.8839C14.6495 20.1183 14.3315 20.25 14 20.25H7C6.66848 20.25 6.35054 20.1183 6.11612 19.8839C5.8817 19.6495 5.75 19.3315 5.75 19V9C5.75 8.66848 5.8817 8.35054 6.11612 8.11612C6.35054 7.8817 6.66848 7.75 7 7.75H8.25V15C8.25 15.7293 8.53973 16.4288 9.05546 16.9445C9.57118 17.4603 10.2707 17.75 11 17.75H15.25V19ZM17 16.25H11C10.6685 16.25 10.3505 16.1183 10.1161 15.8839C9.8817 15.6495 9.75 15.3315 9.75 15V5C9.75 4.66848 9.8817 4.35054 10.1161 4.11612C10.3505 3.8817 10.6685 3.75 11 3.75H12.75V8.5C12.7526 8.69811 12.8324 8.88737 12.9725 9.02747C13.1126 9.16756 13.3019 9.24741 13.5 9.25H18.25V15C18.25 15.3315 18.1183 15.6495 17.8839 15.8839C17.6495 16.1183 17.3315 16.25 17 16.25Z" fill="#199436"></path>
                                         </svg>
@@ -131,7 +132,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 
                             <div class="gsc-connected-status d-flex align-center">
                                 <span class="status-dot"></span>
-                                <?php echo esc_html__( 'Share sheet for sync', 'gsheetconnector-wpforms' ); ?>
+                                <?php echo esc_html__('Share sheet for sync', 'gsheetconnector-wpforms'); ?>
                             </div>
 
                         </div>
@@ -139,7 +140,7 @@ if ( ! defined( 'ABSPATH' ) ) {
                         <input type="button"
                             class="btn deactivate-btn mt-30"
                             id="gs_wpforms_deactivate_service_auth"
-                            value="<?php echo esc_attr__( 'Deactivate', 'gsheetconnector-wpforms' ); ?>" />
+                            value="<?php echo esc_attr__('Deactivate', 'gsheetconnector-wpforms'); ?>" />
 
                         <span class="loading-sign-service-auth"></span>
 
@@ -160,17 +161,17 @@ if ( ! defined( 'ABSPATH' ) ) {
     <!-- col-7 #end -->
 
     <!-- ===== RIGHT COLUMN — Slider or Share Guide ===== -->
-    <?php if ( ! $wpforms_service_valid ) : ?>
+    <?php if (! $wpforms_service_valid) : ?>
 
         <div class="col-5">
             <div class="ml-20 service-account-method">
                 <div class="step-guide-col">
                     <div class="heading mt-0">
-                        <?php echo esc_html__( 'Connection Guide', 'gsheetconnector-wpforms' ); ?>
-                        <span class="badge"><?php echo esc_html__( 'Step-by-Step', 'gsheetconnector-wpforms' ); ?></span>
+                        <?php echo esc_html__('Connection Guide', 'gsheetconnector-wpforms'); ?>
+                        <span class="badge"><?php echo esc_html__('Step-by-Step', 'gsheetconnector-wpforms'); ?></span>
                     </div>
                     <p>
-                        <?php echo esc_html__( 'Follow these step-by-step instructions to create and configure your Google service account and securely connect it with WPForms.', 'gsheetconnector-wpforms' ); ?>
+                        <?php echo esc_html__('Follow these step-by-step instructions to create and configure your Google service account and securely connect it with WPForms.', 'gsheetconnector-wpforms'); ?>
                     </p>
                 </div>
 
@@ -184,65 +185,66 @@ if ( ! defined( 'ABSPATH' ) ) {
 
                         $slides = array(
                             array(
-                                'title'      => __( 'Step-1 Open Google Cloud > Service Accounts', 'gsheetconnector-wpforms' ),
-                                'tooltip'    => __( 'Open your Google Cloud project and go to IAM & Admin > Service Accounts to manage service identities.', 'gsheetconnector-wpforms' ),
+                                'title'      => __('Step-1 Open Google Cloud > Service Accounts', 'gsheetconnector-wpforms'),
+                                'tooltip'    => __('Open your Google Cloud project and go to IAM & Admin > Service Accounts to manage service identities.', 'gsheetconnector-wpforms'),
                                 'link'       => $cloud_url,
-                                'link_label' => __( 'Navigate to Service Accounts', 'gsheetconnector-wpforms' ),
+                                'link_label' => __('Navigate to Service Accounts', 'gsheetconnector-wpforms'),
                                 'img'        => 'service-step1.png',
                             ),
                             array(
-                                'title'      => __( 'Step-2 Create a New Service Account', 'gsheetconnector-wpforms' ),
-                                'tooltip'    => __( 'Click Create Service Account and enter a meaningful name like ex. WPForms GSheet.', 'gsheetconnector-wpforms' ),
+                                'title'      => __('Step-2 Create a New Service Account', 'gsheetconnector-wpforms'),
+                                'tooltip'    => __('Click Create Service Account and enter a meaningful name like ex. WPForms GSheet.', 'gsheetconnector-wpforms'),
                                 'link'       => 'https://console.cloud.google.com/iam-admin/serviceaccounts/create',
-                                'link_label' => __( 'Create a Service Account', 'gsheetconnector-wpforms' ),
+                                'link_label' => __('Create a Service Account', 'gsheetconnector-wpforms'),
                                 'img'        => 'service-step2.png',
                             ),
                             array(
-                                'title'      => __( 'Step-3 Fill Service Account Details', 'gsheetconnector-wpforms' ),
-                                'tooltip'    => __( 'Add Service Account Name & ID', 'gsheetconnector-wpforms' ),
+                                'title'      => __('Step-3 Fill Service Account Details', 'gsheetconnector-wpforms'),
+                                'tooltip'    => __('Add Service Account Name & ID', 'gsheetconnector-wpforms'),
                                 'link'       => $cloud_url,
-                                'link_label' => __( 'Google Console', 'gsheetconnector-wpforms' ),
+                                'link_label' => __('Google Console', 'gsheetconnector-wpforms'),
                                 'img'        => 'service-step3.png',
                             ),
                             array(
-                                'title'      => __( 'Step-4 Open Service Account Keys Section', 'gsheetconnector-wpforms' ),
-                                'tooltip'    => __( 'Open the created service account and switch to the Keys tab to generate credentials.', 'gsheetconnector-wpforms' ),
+                                'title'      => __('Step-4 Open Service Account Keys Section', 'gsheetconnector-wpforms'),
+                                'tooltip'    => __('Open the created service account and switch to the Keys tab to generate credentials.', 'gsheetconnector-wpforms'),
                                 'link'       => $cloud_url,
-                                'link_label' => __( 'Go to Service Account → Keys', 'gsheetconnector-wpforms' ),
+                                'link_label' => __('Go to Service Account → Keys', 'gsheetconnector-wpforms'),
                                 'img'        => 'service-step4.png',
                             ),
                             array(
-                                'title'      => __( 'Step-5 Download JSON Key File', 'gsheetconnector-wpforms' ),
-                                'tooltip'    => __( 'Select JSON format and download the key file securely to your computer.', 'gsheetconnector-wpforms' ),
+                                'title'      => __('Step-5 Download JSON Key File', 'gsheetconnector-wpforms'),
+                                'tooltip'    => __('Select JSON format and download the key file securely to your computer.', 'gsheetconnector-wpforms'),
                                 'link'       => $cloud_url,
-                                'link_label' => __( 'Download JSON Key File', 'gsheetconnector-wpforms' ),
+                                'link_label' => __('Download JSON Key File', 'gsheetconnector-wpforms'),
                                 'img'        => 'service-step5.png',
                             ),
                             array(
-                                'title'      => __( 'Step-6 Upload JSON Key in WPForms', 'gsheetconnector-wpforms' ),
-                                'tooltip'    => __( 'Upload or paste the downloaded JSON key into the field on the left to complete setup.', 'gsheetconnector-wpforms' ),
+                                'title'      => __('Step-6 Upload JSON Key in WPForms', 'gsheetconnector-wpforms'),
+                                'tooltip'    => __('Upload or paste the downloaded JSON key into the field on the left to complete setup.', 'gsheetconnector-wpforms'),
                                 'link'       => $doc_url,
-                                'link_label' => __( 'Check our detailed guideline', 'gsheetconnector-wpforms' ),
+                                'link_label' => __('Check our detailed guideline', 'gsheetconnector-wpforms'),
                                 'img'        => 'service-step7.png',
                             ),
                         );
 
-                        foreach ( $slides as $slide ) : ?>
+                        foreach ($slides as $slide) : ?>
                             <div class="gsc-slide">
                                 <div class="gsc-slider-headers fw-600 mb-10 text-dark">
-                                    <?php echo esc_html( $slide['title'] ); ?>
-                                    <a href="#" class="i-help" hover-tooltip="<?php echo esc_attr( $slide['tooltip'] ); ?>">
-                                        <?php echo $help_icon; // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- $help_icon is a hardcoded SVG string defined earlier in this file, not request input. ?>
+                                    <?php echo esc_html($slide['title']); ?>
+                                    <a href="#" class="i-help" hover-tooltip="<?php echo esc_attr($slide['tooltip']); ?>">
+                                        <?php echo $help_icon; // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- $help_icon is a hardcoded SVG string defined earlier in this file, not request input. 
+                                        ?>
                                     </a>
                                 </div>
-                                <a href="<?php echo esc_url( $slide['link'] ); ?>"
+                                <a href="<?php echo esc_url($slide['link']); ?>"
                                     target="_blank"
                                     rel="noopener noreferrer"
                                     class="link">
-                                    <?php echo esc_html( $slide['link_label'] ); ?>
+                                    <?php echo esc_html($slide['link_label']); ?>
                                 </a>
-                                <img src="<?php echo esc_url( WPFORMS_GOOGLESHEET_URL . 'assets/img/' . $slide['img'] ); ?>"
-                                    alt="<?php echo esc_attr( $slide['title'] ); ?>" />
+                                <img src="<?php echo esc_url(WPFORMS_GOOGLESHEET_URL . 'assets/img/' . $slide['img']); ?>"
+                                    alt="<?php echo esc_attr($slide['title']); ?>" />
                             </div>
                         <?php endforeach; ?>
 
@@ -262,14 +264,14 @@ if ( ! defined( 'ABSPATH' ) ) {
 
         <div class="col-5">
             <div class="heading mt-0">
-                <?php echo esc_html__( 'How to Connect Google Sheets', 'gsheetconnector-wpforms' ); ?>
+                <?php echo esc_html__('How to Connect Google Sheets', 'gsheetconnector-wpforms'); ?>
             </div>
             <p>
-                <?php echo esc_html__( 'This guide shows how to share your Google Sheet with the connected service account and grant editor access for seamless synchronization.', 'gsheetconnector-wpforms' ); ?>
+                <?php echo esc_html__('This guide shows how to share your Google Sheet with the connected service account and grant editor access for seamless synchronization.', 'gsheetconnector-wpforms'); ?>
             </p>
-            <img src="<?php echo esc_url( WPFORMS_GOOGLESHEET_URL . 'assets/img/service-account-email-share.gif' ); ?>"
+            <img src="<?php echo esc_url(WPFORMS_GOOGLESHEET_URL . 'assets/img/service-account-email-share.gif'); ?>"
                 class="mt-30"
-                alt="<?php echo esc_attr__( 'Share sheet with service account', 'gsheetconnector-wpforms' ); ?>" />
+                alt="<?php echo esc_attr__('Share sheet with service account', 'gsheetconnector-wpforms'); ?>" />
         </div>
         <!-- col-5 connected #end -->
 
@@ -288,23 +290,27 @@ if ( ! defined( 'ABSPATH' ) ) {
             </div>
 
             <div class="gsc-modal-title">
-                <?php echo esc_html__( 'Deactivate Integration', 'gsheetconnector-wpforms' ); ?>
+                <?php echo esc_html__('Deactivate Integration', 'gsheetconnector-wpforms'); ?>
             </div>
 
             <p class="gsc-modal-text">
-                <?php echo esc_html__( 'Are you sure you want to deactivate Google Sheets integration? This will stop syncing your form entries.', 'gsheetconnector-wpforms' ); ?>
+                <?php echo esc_html__('Are you sure you want to deactivate Google Sheets integration? This will stop syncing your form entries.', 'gsheetconnector-wpforms'); ?>
             </p>
+            <?php
+            /* translators: %s: Google account email. */
+            Wpform_gs_Connector_Utility::gscwpff_render_connected_email('service', __('Currently connected as %s. Note this account, you will need to sign in with it again.', 'gsheetconnector-wpforms'));
+            ?>
 
             <div class="popup-actions d-flex justify-center gap-10">
                 <button type="button"
                     class="btn deactivate-btn"
                     id="gs-wpforms-service-popup-cancel">
-                    <?php echo esc_html__( 'Cancel', 'gsheetconnector-wpforms' ); ?>
+                    <?php echo esc_html__('Cancel', 'gsheetconnector-wpforms'); ?>
                 </button>
                 <button type="button"
                     class="btn btn-primary"
                     id="gs-wpforms-service-popup-confirm">
-                    <?php echo esc_html__( 'Deactivate', 'gsheetconnector-wpforms' ); ?>
+                    <?php echo esc_html__('Deactivate', 'gsheetconnector-wpforms'); ?>
                 </button>
             </div>
 

@@ -404,12 +404,16 @@
   width: fit-content;
 }
 .gswpf-free span.badge {
+  display: inline-block;
+  max-width: 100%;
   background: rgba(25, 148, 54, 0.11);
   color: #199436;
   font-size: 13px;
+  line-height: 1.5;
   padding: 2px 8px;
-  border-radius: 999px;
-  white-space: nowrap;
+  border-radius: 14px; /* still a pill on one line, tidy when wrapped */
+  white-space: normal;
+  overflow-wrap: break-word;
   font-weight: 600;
 }
 .gswpf-free .gsc-json-wrapper {
@@ -2364,6 +2368,26 @@
   font-size: 12px;
   font-weight: 500;
 }
+/* Show ~3 rows (+ header), scroll the rest */
+.gswpf-free .wpformdb-feed-table-wrap {
+  max-height: 190px;
+  overflow-y: auto;
+}
+.gswpf-free .wpformdb-feed-table-wrap table.widget-table thead th {
+  position: sticky;
+  top: 0;
+  z-index: 1;
+}
+/* Zebra rows */
+.gswpf-free table.widget-table tbody tr:nth-child(odd) td {
+  background: #ffffff;
+}
+.gswpf-free table.widget-table tbody tr:nth-child(even) td {
+  background: #f3f6fb;
+}
+.gswpf-free table.widget-table tbody tr:hover td {
+  background: #e8f0fe;
+}
 .gswpf-free table.widget-table tbody td {
   padding: 14px 18px;
   font-size: 14px;
@@ -2445,6 +2469,146 @@
   color: #1d2327;
 }
 /*End Welcome-Header Section*/
+/*Start Entries Dashboard Section*/
+.gswpf-free .gscwpff-filter-form {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.gswpf-free .gscwpff-filter-form label {
+  font-size: 13px;
+  color: #6b7280;
+}
+.gswpf-free .gscwpff-filter-form select {
+  min-width: 0;
+  max-width: 100%;
+}
+.gswpf-free .gscwpff-loader {
+  width: 16px;
+  height: 16px;
+  border: 2px solid #d1d5db;
+  border-top-color: #6d28d9;
+  border-radius: 50%;
+  animation: gscwpff-spin 0.7s linear infinite;
+}
+.gswpf-free .gscwpff-loader.d-none {
+  display: none;
+}
+@keyframes gscwpff-spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+.gswpf-free .gscwpff-stat-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 20px;
+}
+.gswpf-free .gscwpff-stat-card {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  padding: 15px;
+  background: #fff;
+  border: 1px solid #e5e7eb;
+  border-radius: 10px;
+  color: inherit;
+  text-decoration: none;
+  transition:
+    border-color 0.15s ease,
+    box-shadow 0.15s ease;
+}
+.gswpf-free a.gscwpff-stat-card:hover,
+.gswpf-free a.gscwpff-stat-card:focus-visible {
+  border-color: #6d28d9;
+  box-shadow: 0 2px 8px rgba(109, 40, 217, 0.12);
+}
+.gswpf-free .gscwpff-stat-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 42px;
+  height: 42px;
+  min-width: 42px;
+  border-radius: 8px;
+}
+.gswpf-free .gscwpff-stat-icon-total {
+  background: #ede9fe;
+  color: #6d28d9;
+}
+.gswpf-free .gscwpff-stat-icon-unread {
+  background: #fef3c7;
+  color: #b45309;
+}
+.gswpf-free .gscwpff-stat-icon-read {
+  background: #d1fae5;
+  color: #047857;
+}
+.gswpf-free .gscwpff-stat-icon-new_today {
+  background: #dbeafe;
+  color: #1d4ed8;
+}
+.gswpf-free .gscwpff-stat-label {
+  margin-bottom: 4px;
+  font-size: 13px;
+  color: #6b7280;
+}
+.gswpf-free .gscwpff-stat-number {
+  font-size: 26px;
+  font-weight: 700;
+  line-height: 1;
+  color: #111827;
+}
+/* Entries over time on the left, status doughnut on the right. */
+.gswpf-free .gscwpff-chart-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 2fr) minmax(0, 1fr);
+  gap: 20px;
+}
+.gswpf-free .gscwpff-chart-card {
+  min-width: 0; /* let the canvas shrink inside the grid cell */
+  padding: 20px;
+  background: #fff;
+  border: 1px solid #e5e7eb;
+  border-radius: 10px;
+  box-shadow: 0 0 8px rgba(0, 0, 0, 0.1);
+}
+/* Chart.js sizes the canvas to this wrapper. */
+.gswpf-free .gscwpff-chart-canvas {
+  position: relative;
+  width: 100%;
+  min-width: 0;
+}
+.gswpf-free .gscwpff-chart-canvas-line {
+  height: 360px;
+}
+.gswpf-free .gscwpff-chart-canvas-pie {
+  height: 230px;
+}
+.gswpf-free a.gscwpff-view-all-entries {
+  display: inline-block;
+  border: 1px solid var(--wp-admin-theme-color, #2271b1);
+  border-radius: 3px;
+  background: #fff;
+  color: var(--wp-admin-theme-color, #2271b1);
+  text-decoration: none;
+}
+@media (max-width: 1200px) {
+  .gswpf-free .gscwpff-stat-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+@media (max-width: 960px) {
+  .gswpf-free .gscwpff-chart-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+@media (max-width: 560px) {
+  .gswpf-free .gscwpff-stat-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+/*End Entries Dashboard Section*/
 /*Start Setup Guide Section*/
 .gswpf-free .setup-content-data {
   border-top: 1px solid #e2e8f0;

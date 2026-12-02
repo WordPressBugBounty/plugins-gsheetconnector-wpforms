@@ -327,4 +327,128 @@ class Wpform_gs_Connector_Utility
          gswpff_error_logs::log_from_debug($error);
       }
    }
+
+    /**
+     * Live email option => option keeping the last connected email, which
+     * survives disconnects so the user knows which account to sign in with.
+     *
+     * @since 1.1.3
+     */
+    const LAST_EMAIL_OPTIONS = array(
+        'wpgs_email_account'        => 'gscwpfp_last_email_auto',
+    );
+
+    /**
+     * Hooks the live email options so their value is kept before it is cleared.
+     *
+     * @since 1.1.3
+     * @return void
+     */
+    public static function register_last_email_hooks()
+    {
+        foreach (array_keys(self::LAST_EMAIL_OPTIONS) as $option_name) {
+            add_filter('pre_update_option_' . $option_name, array(__CLASS__, 'keep_email_on_update'), 10, 3);
+        }
+
+        add_action('delete_option', array(__CLASS__, 'keep_email_on_delete'));
+    }
+
+    /**
+     * @since 1.1.3
+     * @param mixed  $value       New value.
+     * @param mixed  $old_value   Current value.
+     * @param string $option_name Option name.
+     * @return mixed Unchanged new value.
+     */
+    public static function keep_email_on_update($value, $old_value, $option_name)
+    {
+        self::remember_connected_email($option_name, is_string($value) && '' !== trim($value) ? $value : $old_value);
+
+        return $value;
+    }
+
+    /**
+     * @since 1.1.3
+     * @param string $option_name Option about to be deleted.
+     * @return void
+     */
+    public static function keep_email_on_delete($option_name)
+    {
+        if (isset(self::LAST_EMAIL_OPTIONS[$option_name])) {
+            self::remember_connected_email($option_name, get_option($option_name));
+        }
+    }
+
+    /**
+     * @since 1.1.3
+     * @param string $option_name Live email option name.
+     * @param mixed  $email       Email address.
+     * @return void
+     */
+    private static function remember_connected_email($option_name, $email)
+    {
+        $email = is_string($email) ? sanitize_email($email) : '';
+
+        if ('' === $email || !isset(self::LAST_EMAIL_OPTIONS[$option_name])) {
+            return;
+        }
+
+        $last_option = self::LAST_EMAIL_OPTIONS[$option_name];
+
+        if (get_option($last_option) !== $email) {
+            update_option($last_option, $email, false);
+        }
+    }
+
+    /**
+     * Email of the Google account connected with an auth method.
+     *
+     * @since 1.1.3
+     *
+     * @param string $method 'auto', 'manual' or 'service'.
+     * @return string Email, or an empty string when none is known.
+     */
+    public static function gscwpff_get_connected_email($method = 'auto')
+    {
+        if ('service' === $method) {
+            $json = json_decode((string) get_option('gs_wpformspro_service_account_json', ''), true);
+            return is_array($json) && !empty($json['client_email']) ? sanitize_email($json['client_email']) : '';
+        }
+
+        $option = 'wpgs_email_account';
+
+        $email = trim((string) get_option($option, ''));
+
+        // Fall back to the account last connected, which survives disconnects.
+        if ('' === $email) {
+            $email = trim((string) get_option(self::LAST_EMAIL_OPTIONS[$option], ''));
+        }
+
+        return $email;
+    }
+	
+    /**
+     * Prints a line naming the connected Google account, if one is known.
+     *
+     * @since 1.1.3
+     *
+     * @param string $method  'auto' or 'service'.
+     * @param string $message Translated message with one %s for the email.
+     * @param string $class   Extra CSS classes.
+     * @return void
+     */
+    public static function gscwpff_render_connected_email($method, $message, $class = '')
+    {
+        $email = self::gscwpff_get_connected_email($method);
+
+        if ('' === $email) {
+            return;
+        }
+
+        printf(
+            '<p class="gscwpff-connected-email %1$s">%2$s</p>',
+            esc_attr($class),
+            wp_kses(sprintf($message, '<strong>' . esc_html($email) . '</strong>'), array('strong' => array()))
+        );
+    }
 }

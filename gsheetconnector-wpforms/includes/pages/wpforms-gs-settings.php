@@ -34,6 +34,8 @@ if ($active_tab ==  'wpform-dashboard') {
     $active_tab_name = __('WPForms Database', 'gsheetconnector-wpforms');
 }elseif ($active_tab ==  'system_status') {
  $active_tab_name = __('System Status', 'gsheetconnector-wpforms');
+} elseif ($active_tab ==  'gdpr-privacy-policy') {
+    $active_tab_name = __('GDPR & Privacy Policy', 'gsheetconnector-wpforms');
 }
 
 
@@ -427,6 +429,7 @@ $has_notice =// phpcs:ignore WordPress.NamingConventions.PrefixAllGlobals.NonPre
         'inner-settings' => esc_html__('Settings', 'gsheetconnector-wpforms'),
         'system_status' => esc_html__('System Status', 'gsheetconnector-wpforms'),
         'wpform-database' => esc_html__('WPForms Database', 'gsheetconnector-wpforms'),
+        'gdpr-privacy-policy' => __('GDPR & Privacy Policy', 'gsheetconnector-wpforms'),
         'extensions'     => esc_html__('Extensions', 'gsheetconnector-wpforms'),
     );
 
@@ -474,6 +477,10 @@ $has_notice =// phpcs:ignore WordPress.NamingConventions.PrefixAllGlobals.NonPre
             echo '</div></div>';
             break;
 
+        case 'gdpr-privacy-policy':
+            include(WPFORMS_GOOGLESHEET_PATH . "includes/pages/gs-wpform-privacy-gdpr.php");
+            break;
+
         case 'extensions':
             include(WPFORMS_GOOGLESHEET_PATH . "includes/pages/extensions.php");
             break;
@@ -489,7 +496,7 @@ $has_notice =// phpcs:ignore WordPress.NamingConventions.PrefixAllGlobals.NonPre
             <!-- Left Image Area -->
             <div class="d-flex flex-wrap gap-50 align-center">
                 <div class="cf7-to-gsheet">
-                    <img src="<?php echo esc_url(WPFORMS_GOOGLESHEET_URL); ?>/assets/img/pro-wpf-gsc.webp">
+                    <img src="<?php echo esc_url(WPFORMS_GOOGLESHEET_URL); ?>/assets/img/pro-wpf-gsc.webp" alt="<?php echo esc_attr__('GSheetConnector for WPForms', 'gsheetconnector-wpforms'); ?>">
                 </div>
                 <!-- Right Content -->
                 <div class="common-section-gsc-promo-content">
@@ -515,7 +522,6 @@ $has_notice =// phpcs:ignore WordPress.NamingConventions.PrefixAllGlobals.NonPre
                             <li><?php echo esc_html__('Image / PDF Attachment Link', 'gsheetconnector-wpforms'); ?></li>
                         </ul>
                         <ul>
-                            <li><?php echo esc_html__('Freeze & Color Headers', 'gsheetconnector-wpforms'); ?></li>
                             <li><?php echo esc_html__('Sync Past Entries', 'gsheetconnector-wpforms'); ?></li>
                             <li><?php echo esc_html__('Role Management', 'gsheetconnector-wpforms'); ?></li>
                             <li><?php echo esc_html__('Quick Configuration', 'gsheetconnector-wpforms'); ?></li>
@@ -525,7 +531,7 @@ $has_notice =// phpcs:ignore WordPress.NamingConventions.PrefixAllGlobals.NonPre
                         </ul>
                     </div>
                     <div class="mt-30 d-flex align-center gap-20">
-                        <a href="https://www.gsheetconnector.com/wpforms-google-sheet-connector-pro" target="_blank" class="btn btn-primary link-hover-white text-decoration-none">Upgrad Now</a>
+                        <a href="https://www.gsheetconnector.com/wpforms-google-sheet-connector-pro" target="_blank" class="btn btn-primary link-hover-white text-decoration-none">Upgrade Now</a>
                         <a class="text-decoration-none free-pro-btn" href="https://www.gsheetconnector.com/wpforms-google-sheet-connector-pro#compare" target="_blank">Free vs Pro</a>
                     </div>
                 </div>

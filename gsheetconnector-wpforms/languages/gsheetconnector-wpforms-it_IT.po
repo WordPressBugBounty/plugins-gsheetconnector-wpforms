@@ -2,8 +2,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: WPForms GSheetConnector\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-02 18:20+0530\n"
-"PO-Revision-Date: 2026-11-12 12:36+0530\n"
+"POT-Creation-Date: 2026-12-01 16:12+0530\n"
+"PO-Revision-Date: 2026-12-01 16:19+0530\n"
 "Last-Translator: POForge <noreply@poforge.com>\n"
 "Language-Team: it_IT <noreply@poforge.com>\n"
 "Language: it_IT\n"
@@ -13,50 +13,65 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 "X-Generator: Poedit 3.9\n"
 
-#: gsheetconnector-wpforms.php:557
+#: gsheetconnector-wpforms.php:595
 msgid "WPForms Google Sheet Connector Add-on requires WPForms "
 msgstr ""
 "L'add-on WPForms Google Sheet Connector richiede che il plugin WPForms "
 
-#: gsheetconnector-wpforms.php:558
+#: gsheetconnector-wpforms.php:596
 msgid " plugin to be installed and activated."
 msgstr " sia installato e attivato."
 
-#: gsheetconnector-wpforms.php:578 gsheetconnector-wpforms.php:579
-#: includes/pages/wpforms-gs-settings.php:377
-msgid "Google Sheet"
-msgstr "Google Sheet"
+#: gsheetconnector-wpforms.php:616 gsheetconnector-wpforms.php:617
+#: includes/class-wpforms-integration.php:740
+#: includes/class-wpforms-integration.php:771
+msgid "Google Sheets"
+msgstr "Google Sheets"
 
 #. Plugin Name of the plugin/theme
-#: gsheetconnector-wpforms.php:606 includes/pages/wpforms-gs-settings.php:334
+#: gsheetconnector-wpforms.php:644 includes/pages/wpforms-gs-settings.php:336
 msgid "GSheetConnector For WPForms"
 msgstr "GSheetConnector Per WPForms"
 
-#: gsheetconnector-wpforms.php:643 gsheetconnector-wpforms.php:654
+#: gsheetconnector-wpforms.php:681 gsheetconnector-wpforms.php:692
 #: includes/pages/wpforms-gs-settings.php:30
-#: includes/pages/wpforms-gs-settings.php:427
+#: includes/pages/wpforms-gs-settings.php:429
 msgid "Settings"
 msgstr "Impostazioni"
 
-#: gsheetconnector-wpforms.php:645
+#: gsheetconnector-wpforms.php:683
 msgid "Upgrade to PRO"
 msgstr "Aggiorna a PRO"
 
-#: gsheetconnector-wpforms.php:677
+#: gsheetconnector-wpforms.php:715
 msgid "View Documentation"
 msgstr "Visualizza la documentazione"
 
-#: gsheetconnector-wpforms.php:678 includes/pages/admin-footer.php:138
+#: gsheetconnector-wpforms.php:716 includes/pages/admin-footer.php:138
 msgid "Docs"
 msgstr "Documenti"
 
-#: gsheetconnector-wpforms.php:680
+#: gsheetconnector-wpforms.php:718
 msgid "Get Support"
 msgstr "Ottieni supporto"
 
-#: gsheetconnector-wpforms.php:681 includes/pages/admin-footer.php:158
+#: gsheetconnector-wpforms.php:719 includes/pages/admin-footer.php:158
 msgid "Support"
 msgstr "Supporto"
+
+#: gsheetconnector-wpforms.php:815 includes/class-gscwpff-privacy.php:284
+msgid "Settings saved successfully."
+msgstr "Impostazioni salvate con successo."
+
+#: gsheetconnector-wpforms.php:816 includes/class-wpforms-integration.php:1493
+#: includes/class-wpforms-integration.php:1537
+#: includes/class-wpforms-integration.php:1566
+msgid "Something went wrong. Please try again."
+msgstr "Qualcosa è andato storto. Riprova."
+
+#: gsheetconnector-wpforms.php:817
+msgid "Unable to load form preview."
+msgstr "Impossibile caricare l'anteprima del modulo."
 
 #: includes/class-gsc-wpforms-error-logs.php:186
 msgid "Error Log"
@@ -70,56 +85,276 @@ msgstr ""
 "I registri di errore sono salvati nel database. Si prega di eliminarli "
 "regolarmente per evitare di aumentare le dimensioni del database."
 
-#: includes/class-gsc-wpforms-error-logs.php:197
-#: includes/pages/wpforms-integrate-system-info.php:669
+#: includes/class-gsc-wpforms-error-logs.php:193
+#: includes/pages/wpforms-integrate-system-info.php:708
 msgid "Clear Logs"
 msgstr "Cancella Log"
 
-#: includes/class-gsc-wpforms-error-logs.php:204
-#: includes/pages/wpforms-integrate-system-info.php:671
+#: includes/class-gsc-wpforms-error-logs.php:200
+#: includes/pages/wpforms-integrate-system-info.php:710
 msgid "Download CSV"
 msgstr "Scarica CSV"
 
-#: includes/class-gsc-wpforms-error-logs.php:206
-#: includes/pages/wpforms-integrate-system-info.php:673
+#: includes/class-gsc-wpforms-error-logs.php:202
+#: includes/pages/wpforms-integrate-system-info.php:712
 msgid "Copy Logs"
 msgstr "Copia Log"
 
-#: includes/class-gsc-wpforms-error-logs.php:219
+#: includes/class-gsc-wpforms-error-logs.php:215
 msgid "Date"
 msgstr "Data"
 
-#: includes/class-gsc-wpforms-error-logs.php:220
+#: includes/class-gsc-wpforms-error-logs.php:216
 msgid "Error ID"
 msgstr "ID Errore"
 
-#: includes/class-gsc-wpforms-error-logs.php:221
+#: includes/class-gsc-wpforms-error-logs.php:217
 msgid "Code"
 msgstr "Codice"
 
-#: includes/class-gsc-wpforms-error-logs.php:222
+#: includes/class-gsc-wpforms-error-logs.php:218
 msgid "Message"
 msgstr "Messaggio"
 
-#: includes/class-gsc-wpforms-error-logs.php:223
+#: includes/class-gsc-wpforms-error-logs.php:219
 msgid "Details"
 msgstr "Dettagli"
 
-#: includes/class-gsc-wpforms-error-logs.php:287
-#: includes/pages/wpforms-integrate-system-info.php:742
+#: includes/class-gsc-wpforms-error-logs.php:283
+#: includes/pages/wpforms-integrate-system-info.php:781
 msgid "No logs found"
 msgstr "Nessun log trovato"
 
-#: includes/class-gsc-wpforms-error-logs.php:435
-#: includes/class-wpforms-integration.php:1490
-#: includes/class-wpforms-integration.php:1534
+#: includes/class-gsc-wpforms-error-logs.php:431
+#: includes/class-gscwpff-privacy.php:259
+#: includes/class-gscwpff-privacy.php:295
+#: includes/class-wpforms-integration.php:1511
+#: includes/class-wpforms-integration.php:1554
 msgid "Permission denied."
 msgstr "Permesso negato."
 
+#: includes/class-gscwpff-entries-chart.php:43
 #: includes/class-wpform-utility.php:246
 #: includes/class-wpforms-entries-table.php:203
 msgid "You do not have permission to perform this action."
 msgstr "Non hai il permesso di eseguire questa azione."
+
+#: includes/class-gscwpff-entries-chart.php:94
+msgid "Entries"
+msgstr "Voci"
+
+#: includes/class-gscwpff-entries-chart.php:95
+#: includes/class-gscwpff-entries-chart.php:136
+msgid "Read"
+msgstr "Leggi"
+
+#: includes/class-gscwpff-entries-chart.php:96
+#: includes/class-gscwpff-entries-chart.php:133
+msgid "Unread"
+msgstr "Non letto"
+
+#: includes/class-gscwpff-entries-chart.php:97
+msgid "Total"
+msgstr "Totale"
+
+#: includes/class-gscwpff-entries-chart.php:105
+msgid "Entries Dashboard"
+msgstr "Dashboard delle voci"
+
+#: includes/class-gscwpff-entries-chart.php:107
+msgid ""
+"Track how your WPForms submissions are coming in and which ones still need "
+"attention."
+msgstr ""
+"Monitora come arrivano le tue submitting di WPForms e quali necessitano "
+"ancora di attenzione."
+
+#: includes/class-gscwpff-entries-chart.php:110
+#: includes/pages/gs-wpform-dashboard.php:519
+msgid "Form"
+msgstr "Modulo"
+
+#. translators: %s: total entry count across every form.
+#: includes/class-gscwpff-entries-chart.php:115
+#, php-format
+msgid "All Forms (%s)"
+msgstr "Tutti i moduli (%s)"
+
+#: includes/class-gscwpff-entries-chart.php:130
+msgid "Total Entries"
+msgstr "Totale voci"
+
+#: includes/class-gscwpff-entries-chart.php:139
+msgid "New Today"
+msgstr "Nuovo oggi"
+
+#: includes/class-gscwpff-entries-chart.php:145
+msgid "Entries Over Time (Last 30 Days)"
+msgstr "Voci nel tempo (Ultimi 30 giorni)"
+
+#: includes/class-gscwpff-entries-chart.php:147
+msgid "Entries per day for the last 30 days"
+msgstr "Voci per giorno negli ultimi 30 giorni"
+
+#: includes/class-gscwpff-entries-chart.php:151
+msgid "Entries by Status"
+msgstr "Voci per stato"
+
+#: includes/class-gscwpff-entries-chart.php:153
+msgid "Read and unread entries"
+msgstr "Voci lette e non lette"
+
+#: includes/class-gscwpff-entries-chart.php:160
+msgid "View All Entries"
+msgstr "Visualizza tutte le voci"
+
+#: includes/class-gscwpff-entries-chart.php:249
+msgid "(no title)"
+msgstr "(nessun titolo)"
+
+#: includes/class-gscwpff-privacy.php:109
+msgid "Privacy Policy"
+msgstr "Informativa sulla Privacy"
+
+#: includes/class-gscwpff-privacy.php:112
+msgid "GSheetConnector Privacy Policy"
+msgstr "Informativa sulla Privacy di GSheetConnector"
+
+#: includes/class-gscwpff-privacy.php:114
+msgid "Contact Form Submissions and Google Sheets Integration"
+msgstr "Integrazione delle invii di Contact Form e Google Sheets"
+
+#: includes/class-gscwpff-privacy.php:115
+msgid ""
+"When you submit an inquiry through our website's contact forms, we collect "
+"the personal information you provide, such as your name, email address, "
+"phone number, and message details, for the purpose of processing your "
+"submission, responding to your inquiry, and providing relevant support."
+msgstr ""
+"Quando invii un'inchiesta attraverso i moduli di contatto del nostro sito "
+"web, raccogliamo le informazioni personali che fornisci, come il tuo nome, "
+"indirizzo email, numero di telefono e dettagli del messaggio, al fine di "
+"elaborare la tua invio, rispondere alla tua inchiesta e fornire supporto "
+"rilevante."
+
+#: includes/class-gscwpff-privacy.php:117
+msgid "Use of Third-Party Services"
+msgstr "Utilizzo di servizi di terze parti"
+
+#: includes/class-gscwpff-privacy.php:118
+msgid ""
+"To manage and process form submissions, we may use the following third-party "
+"services:"
+msgstr ""
+"Per gestire e elaborare le invii dei moduli, possiamo utilizzare i seguenti "
+"servizi di terze parti:"
+
+#: includes/class-gscwpff-privacy.php:120
+msgid "Google Sheets (Google LLC):"
+msgstr "Google Sheets (Google LLC):"
+
+#: includes/class-gscwpff-privacy.php:121
+msgid ""
+"When a form is connected to Google Sheets, the submitted information may be "
+"transmitted to and stored in the connected Google spreadsheet. This allows "
+"us to organize submissions, manage inquiries, and follow up on requests. "
+"Google's handling of personal information is described in its"
+msgstr ""
+"Quando un modulo è connesso a Google Sheets, le informazioni inviate possono "
+"essere trasmesse e memorizzate nel foglio Google connesso. Questo ci "
+"consente di organizzare le invii, gestire le richieste e seguire le "
+"richieste. La gestione delle informazioni personali da parte di Google è "
+"descritta nella sua"
+
+#: includes/class-gscwpff-privacy.php:123
+msgid "GSheetConnector:"
+msgstr "GSheetConnector:"
+
+#: includes/class-gscwpff-privacy.php:124
+msgid ""
+"We use GSheetConnector to integrate supported website forms with Google "
+"Sheets. The integration facilitates the transfer of form submission data "
+"between the website and the connected Google services. For more information "
+"about GSheetConnector's data handling practices, please review the"
+msgstr ""
+"Utilizziamo GSheetConnector per integrare i moduli supportati del sito web "
+"con Google Sheets. L'integrazione facilita il trasferimento dei dati delle "
+"invii del modulo tra il sito web e i servizi Google connessi. Per ulteriori "
+"informazioni sulle pratiche di gestione dei dati di GSheetConnector, "
+"consulta il"
+
+#: includes/class-gscwpff-privacy.php:128
+msgid "Data Sharing and Retention"
+msgstr "Condivisione e conservazione dei dati"
+
+#: includes/class-gscwpff-privacy.php:129
+msgid ""
+"We do not sell personal information collected through our contact forms. "
+"Access to submitted information is limited to authorized personnel and "
+"service providers as necessary for the purposes described in this policy."
+msgstr ""
+"Non vendiamo informazioni personali raccolte tramite i nostri moduli di "
+"contatto. L'accesso alle informazioni inviate è limitato al personale "
+"autorizzato e ai fornitori di servizi necessari per gli scopi descritti in "
+"questa politica."
+
+#: includes/class-gscwpff-privacy.php:130
+msgid ""
+"We retain personal information only for as long as reasonably necessary to "
+"fulfill the purpose for which it was collected, provide support, maintain "
+"relevant records, or comply with applicable legal obligations. When the "
+"information is no longer required, we take appropriate steps to delete it, "
+"subject to applicable retention requirements."
+msgstr ""
+"Conserviamo le informazioni personali solo per il tempo ragionevolmente "
+"necessario a soddisfare lo scopo per cui sono state raccolte, fornire "
+"supporto, mantenere registri pertinenti o rispettare obblighi legali "
+"applicabili. Quando le informazioni non sono più necessarie, prendiamo "
+"misure appropriate per eliminarle, soggette ai requisiti di conservazione "
+"applicabili."
+
+#: includes/class-gscwpff-privacy.php:132
+msgid "Your Privacy Rights"
+msgstr "I tuoi diritti sulla privacy"
+
+#: includes/class-gscwpff-privacy.php:133
+msgid ""
+"Depending on your location and applicable data protection laws, you may have "
+"the right to request access to, correction of, or deletion of your personal "
+"information, or to object to or restrict certain processing activities. To "
+"exercise applicable rights or ask questions about how your information is "
+"handled, please contact us using the contact details provided on this "
+"website."
+msgstr ""
+"A seconda della tua posizione e delle leggi sul trattamento dei dati "
+"applicabili, potresti avere il diritto di richiedere l'accesso, la "
+"correzione o la cancellazione delle tue informazioni personali, o di opporti "
+"o limitare determinate attività di trattamento. Per esercitare i diritti "
+"applicabili o fare domande su come vengono gestite le tue informazioni, ti "
+"preghiamo di contattarci utilizzando i dettagli di contatto forniti su "
+"questo sito web."
+
+#: includes/class-gscwpff-privacy.php:145
+msgid ""
+"Your form submission will be securely sent to and stored in Google Sheets to "
+"help us process your request and respond to your inquiry."
+msgstr ""
+"La tua invio del modulo sarà inviato e memorizzato in modo sicuro in Google "
+"Sheets per aiutarti a elaborare la tua richiesta e rispondere alla tua "
+"inchiesta."
+
+#: includes/class-gscwpff-privacy.php:242
+#: includes/pages/gs-wpform-privacy-gdpr.php:115
+msgid "Powered by"
+msgstr "Fornito da"
+
+#: includes/class-gscwpff-privacy.php:302
+msgid "Invalid form ID."
+msgstr "ID modulo non valido."
+
+#: includes/class-gscwpff-privacy.php:307
+msgid "WPForms form not found."
+msgstr "Modulo WPForms non trovato."
 
 #: includes/class-wpformdb.php:264
 msgid "WPForms Database Manager"
@@ -164,6 +399,7 @@ msgstr ""
 #: includes/class-wpformdb.php:308
 #: includes/pages/gs-wpform-beta-version.php:151
 #: includes/pages/gs-wpform-general-setting.php:84
+#: includes/pages/gs-wpform-privacy-gdpr.php:230
 #: includes/pages/gs-wpform-role-setting.php:316
 msgid "Save Settings"
 msgstr "Salva impostazioni"
@@ -188,7 +424,7 @@ msgstr ""
 "accedere alle tue voci in ցանկացած momento."
 
 #: includes/class-wpformdb.php:384 includes/class-wpformdb.php:404
-#: includes/class-wpforms-integration.php:1240
+#: includes/class-wpforms-integration.php:1261
 #: includes/pages/gs-wpform-beta-version.php:87
 #: includes/pages/gs-wpform-role-setting.php:186
 msgid "Upgrade to Unlock"
@@ -242,11 +478,11 @@ msgstr "IP remoto"
 msgid "User Agent"
 msgstr "User Agent"
 
-#: includes/class-wpformdb.php:584
+#: includes/class-wpformdb.php:588
 msgid "WPForms List"
 msgstr "Elenco WPForms"
 
-#: includes/class-wpformdb.php:585
+#: includes/class-wpformdb.php:589
 msgid ""
 "View all WPForms that are currently saving submissions to the database. "
 "Select a form below to access and manage its stored entries."
@@ -254,6 +490,22 @@ msgstr ""
 "Visualizza tutti i WPForms che stanno attualmente salvando gli invii nel "
 "database. Seleziona qui sotto un modulo per accedere e gestire le voci "
 "salvate."
+
+#: includes/class-wpformdb.php:683
+msgid "No Forms Found"
+msgstr "Nessun Form trovato"
+
+#: includes/class-wpformdb.php:684
+msgid ""
+"There are no published WPForms yet. Once a form is published, it will appear "
+"here so you can view and manage its stored entries."
+msgstr ""
+"Non ci sono ancora moduli WPForms pubblicati. Una volta pubblicato un "
+"modulo, apparirà qui, così potrai visualizzarne e gestirne i dati salvati."
+
+#: includes/class-wpformdb.php:687
+msgid "Create New Form"
+msgstr "Crea un nuovo Modulo"
 
 #: includes/class-wpforms-entries-table.php:120
 msgid "Send To SpreadSheet"
@@ -271,15 +523,15 @@ msgstr "Segna come letto"
 msgid "Mark Unread"
 msgstr "Segna come non letto"
 
-#: includes/class-wpforms-integration.php:346
+#: includes/class-wpforms-integration.php:345
 msgid "Google Sheet Settings"
 msgstr "Impostazioni Google Sheet"
 
-#: includes/class-wpforms-integration.php:353
+#: includes/class-wpforms-integration.php:352
 msgid "Google Sheet Name"
 msgstr "Nome del Google Sheet"
 
-#: includes/class-wpforms-integration.php:359
+#: includes/class-wpforms-integration.php:358
 msgid ""
 "Go to your google account and click on \"Google apps\" icon and then click "
 "\"Sheets\". Select the name of the appropriate sheet you want to link your "
@@ -289,19 +541,19 @@ msgstr ""
 "clic su \"Sheets\". Seleziona il nome del foglio appropriato che vuoi "
 "collegare al tuo modulo di contatto oppure crea un nuovo foglio."
 
-#: includes/class-wpforms-integration.php:365
+#: includes/class-wpforms-integration.php:364
 msgid "Google Sheet Id"
 msgstr "ID Google Sheet"
 
-#: includes/class-wpforms-integration.php:371
+#: includes/class-wpforms-integration.php:370
 msgid "You can get sheet ID from your sheet URL."
 msgstr "Puoi ottenere l'ID del foglio dall'URL del tuo foglio."
 
-#: includes/class-wpforms-integration.php:377
+#: includes/class-wpforms-integration.php:376
 msgid "Google Sheet Tab Name"
 msgstr "Nome della Scheda Google Sheet"
 
-#: includes/class-wpforms-integration.php:383
+#: includes/class-wpforms-integration.php:382
 msgid ""
 "Open your Google Sheet you want to link with your contact form. You will "
 "notice tab names at the bottom. Copy the name of the tab where you want "
@@ -311,120 +563,120 @@ msgstr ""
 "Noterai i nomi delle schede in basso. Copia il nome della scheda in cui "
 "desideri inserire le voci."
 
-#: includes/class-wpforms-integration.php:389
+#: includes/class-wpforms-integration.php:388
 msgid "Google Tab Id"
 msgstr "ID della scheda Google"
 
-#: includes/class-wpforms-integration.php:395
+#: includes/class-wpforms-integration.php:394
 msgid "You can get the tab ID from your Google Sheet URL."
 msgstr "Puoi ottenere l'ID della scheda dall'URL del tuo Google Sheet."
 
-#: includes/class-wpforms-integration.php:411
+#: includes/class-wpforms-integration.php:410
 msgid "Google Sheet Link"
 msgstr "Collegamento al Google Sheet"
 
-#: includes/class-wpforms-integration.php:435
+#: includes/class-wpforms-integration.php:434
 msgid "Upgrade to WPForms Google sheet Connector PRO"
 msgstr "Passa a WPForms Google sheet Connector PRO"
 
-#: includes/class-wpforms-integration.php:440
+#: includes/class-wpforms-integration.php:439
 msgid "Click Here Demo"
 msgstr "Clicca Qui Demo"
 
-#: includes/class-wpforms-integration.php:446
+#: includes/class-wpforms-integration.php:445
 msgid "Sheet URL (Click Here to view Sheet with submitted data.)"
 msgstr ""
 "URL del Foglio (Clicca Qui per visualizzare il Foglio con i dati inviati.)"
 
-#: includes/class-wpforms-integration.php:451
+#: includes/class-wpforms-integration.php:450
 msgid "WPForms Google Sheet Connector PRO Features"
 msgstr "Funzionalità di WPForms Google Sheet Connector PRO"
 
-#: includes/class-wpforms-integration.php:456
+#: includes/class-wpforms-integration.php:455
 msgid "Google Sheets API (Up-to date)"
 msgstr "Google Sheets API (aggiornata)"
 
-#: includes/class-wpforms-integration.php:458
+#: includes/class-wpforms-integration.php:457
 msgid "One Click Authentication"
 msgstr "Autenticazione con un Clic"
 
-#: includes/class-wpforms-integration.php:459
+#: includes/class-wpforms-integration.php:458
 msgid "Click & Fetch Sheet Automated"
 msgstr "Clicca e Recupera Foglio Automatico"
 
-#: includes/class-wpforms-integration.php:460
+#: includes/class-wpforms-integration.php:459
 msgid "Automated Sheet Name & Tab Name"
 msgstr "Nome Foglio e Nome Tab Automatici"
 
-#: includes/class-wpforms-integration.php:462
+#: includes/class-wpforms-integration.php:461
 msgid "Manually Adding Sheet Name & Tab Name"
 msgstr "Aggiunta Manuale di Nome Foglio e Nome Tab"
 
-#: includes/class-wpforms-integration.php:464
+#: includes/class-wpforms-integration.php:463
 msgid "Supported WPForms Lite/Pro"
 msgstr "Supporta WPForms Lite/Pro"
 
-#: includes/class-wpforms-integration.php:465
+#: includes/class-wpforms-integration.php:464
 msgid "Latest WordPress & PHP Support"
 msgstr "Ultimo Supporto per WordPress e PHP"
 
-#: includes/class-wpforms-integration.php:467
+#: includes/class-wpforms-integration.php:466
 msgid "Support WordPress Multisite"
 msgstr "Supporto per WordPress Multisite"
 
-#: includes/class-wpforms-integration.php:477
+#: includes/class-wpforms-integration.php:476
 msgid "Multiple Forms to Sheet"
 msgstr "Più moduli nel foglio"
 
-#: includes/class-wpforms-integration.php:478
+#: includes/class-wpforms-integration.php:477
 msgid "Roles Management"
 msgstr "Gestione dei ruoli"
 
-#: includes/class-wpforms-integration.php:479
+#: includes/class-wpforms-integration.php:478
 msgid "Creating New Sheet Option"
 msgstr "Opzione per creare un nuovo foglio"
 
-#: includes/class-wpforms-integration.php:480
-#: includes/pages/gs-wpform-dashboard.php:402
-#: includes/pages/wpforms-gs-settings.php:502
+#: includes/class-wpforms-integration.php:479
+#: includes/pages/gs-wpform-dashboard.php:477
+#: includes/pages/wpforms-gs-settings.php:509
 msgid "Authenticated Email Display"
 msgstr "Visualizzazione Email Autenticata"
 
-#: includes/class-wpforms-integration.php:481
+#: includes/class-wpforms-integration.php:480
 msgid "Automatic Updates"
 msgstr "Aggiornamenti Automatici"
 
-#: includes/class-wpforms-integration.php:482
+#: includes/class-wpforms-integration.php:481
 msgid "Using Smart Tags"
 msgstr "Utilizzo degli Smart Tag"
 
-#: includes/class-wpforms-integration.php:483
+#: includes/class-wpforms-integration.php:482
 msgid "Custom Ordering"
 msgstr "Ordinamento Personalizzato"
 
-#: includes/class-wpforms-integration.php:484
-#: includes/pages/gs-wpform-dashboard.php:415
-#: includes/pages/wpforms-gs-settings.php:515
+#: includes/class-wpforms-integration.php:483
+#: includes/pages/gs-wpform-dashboard.php:490
+#: includes/pages/wpforms-gs-settings.php:522
 msgid "Image / PDF Attachment Link"
 msgstr "Collegamento Allegato Immagine / PDF"
 
-#: includes/class-wpforms-integration.php:485
+#: includes/class-wpforms-integration.php:484
 msgid "Sheet Headers Settings"
 msgstr "Impostazioni delle intestazioni del foglio"
 
-#: includes/class-wpforms-integration.php:486
+#: includes/class-wpforms-integration.php:485
 msgid "Click to Sync"
 msgstr "Clicca per sincronizzare"
 
-#: includes/class-wpforms-integration.php:487 includes/wpforms-panel.php:1734
+#: includes/class-wpforms-integration.php:486 includes/wpforms-panel.php:1757
 msgid "Sheet Sorting"
 msgstr "Ordinamento del Foglio"
 
-#: includes/class-wpforms-integration.php:488
+#: includes/class-wpforms-integration.php:487
 msgid "Excellent Priority Support"
 msgstr "Eccellente Supporto Prioritario"
 
-#: includes/class-wpforms-integration.php:495
+#: includes/class-wpforms-integration.php:494
 msgid "Buy Now"
 msgstr "Acquista Ora"
 
@@ -447,7 +699,6 @@ msgstr ""
 "Chiave Client/Segreta Manuale (Usa la tua configurazione API di Google)"
 
 #: includes/class-wpforms-integration.php:668
-#: includes/pages/gs-wpform-dashboard.php:48
 #: includes/pages/wpforms-integrate-system-info.php:64
 #: includes/wpforms-panel.php:903
 msgid "Service Account (Recommended)"
@@ -458,12 +709,12 @@ msgid "Select how WPForms should authenticate with Google Sheets."
 msgstr "Seleziona come WPForms deve autenticarsi con Google Sheets."
 
 #: includes/class-wpforms-integration.php:688
-#: includes/pages/wpforms-gs-service-integration.php:88
+#: includes/pages/wpforms-gs-service-integration.php:89
 msgid "Save"
 msgstr "Salva"
 
 #: includes/class-wpforms-integration.php:711
-#: includes/pages/gs-wpform-dashboard.php:84 includes/wpforms-panel.php:927
+#: includes/pages/gs-wpform-dashboard.php:82 includes/wpforms-panel.php:927
 msgid "Google Account Connection"
 msgstr "Connessione Google Account"
 
@@ -486,7 +737,8 @@ msgid "click here"
 msgstr "clicca qui"
 
 #: includes/class-wpforms-integration.php:726
-#: includes/pages/wpforms-gs-settings.php:155
+#: includes/pages/gs-wpform-global-notices.php:175
+#: includes/pages/wpforms-gs-settings.php:157
 msgid "Authenticate with Your Google Account"
 msgstr "Autenticati con il tuo account Google"
 
@@ -495,9 +747,9 @@ msgid "Click on the"
 msgstr "Fai clic sul pulsante"
 
 #: includes/class-wpforms-integration.php:731
-#: includes/class-wpforms-integration.php:851
-#: includes/class-wpforms-integration.php:853
-#: includes/class-wpforms-integration.php:1078
+#: includes/class-wpforms-integration.php:865
+#: includes/class-wpforms-integration.php:867
+#: includes/class-wpforms-integration.php:1096
 msgid "Sign in with Google"
 msgstr "Accedi con Google"
 
@@ -505,52 +757,47 @@ msgstr "Accedi con Google"
 msgid " button."
 msgstr "."
 
-#: includes/class-wpforms-integration.php:733
+#: includes/class-wpforms-integration.php:734
 msgid "Log in using your Google account."
 msgstr "Accedi utilizzando il tuo account Google."
 
-#: includes/class-wpforms-integration.php:734
+#: includes/class-wpforms-integration.php:735
 msgid "Select the Google account where your Sheets are stored."
 msgstr "Seleziona l'account Google in cui sono memorizzati i tuoi fogli."
 
-#: includes/class-wpforms-integration.php:736
+#: includes/class-wpforms-integration.php:737
 msgid "Grant access to:"
 msgstr "Concedi accesso a:"
 
-#: includes/class-wpforms-integration.php:738
-#: includes/class-wpforms-integration.php:770
+#: includes/class-wpforms-integration.php:739
+#: includes/class-wpforms-integration.php:771
 msgid "Google Drive"
 msgstr "Google Drive"
 
-#: includes/class-wpforms-integration.php:739
-#: includes/class-wpforms-integration.php:770
-msgid "Google Sheets"
-msgstr "Google Sheets"
-
-#: includes/class-wpforms-integration.php:742
+#: includes/class-wpforms-integration.php:743
 msgid "Click"
 msgstr "Fai clic su"
 
-#: includes/class-wpforms-integration.php:743
+#: includes/class-wpforms-integration.php:744
 msgid "Allow to finish authorization."
 msgstr "Consenti per completare l'autorizzazione."
 
-#: includes/class-wpforms-integration.php:744
+#: includes/class-wpforms-integration.php:745
 msgid "to finish authorization."
 msgstr "per completare l'autorizzazione."
 
-#: includes/class-wpforms-integration.php:746
+#: includes/class-wpforms-integration.php:747
 msgid "Save the authentication code if prompted."
 msgstr "Salva il codice di autenticazione se richiesto."
 
-#: includes/class-wpforms-integration.php:749
+#: includes/class-wpforms-integration.php:750
 msgid ""
 "This allows the plugin to securely sync your form data with Google Sheets."
 msgstr ""
 "Questo consente al plugin di sincronizzare in modo sicuro i dati del tuo "
 "modulo con Google Sheets."
 
-#: includes/class-wpforms-integration.php:765
+#: includes/class-wpforms-integration.php:766
 msgid ""
 "Google Drive and Google Sheets permissions were not granted during "
 "authentication with Google."
@@ -558,11 +805,11 @@ msgstr ""
 "Le autorizzazioni per Google Drive e Google Sheets non sono state concesse "
 "durante l'autenticazione con Google."
 
-#: includes/class-wpforms-integration.php:766
+#: includes/class-wpforms-integration.php:767
 msgid "Refer to Step 4 in the Connection Guide shown alongside."
 msgstr "Consulta il Passaggio 4 nella Guida alla connessione mostrata a lato."
 
-#: includes/class-wpforms-integration.php:767
+#: includes/class-wpforms-integration.php:768
 msgid ""
 "Then, deactivate the connection and re-authorize it, ensuring both Google "
 "Drive and Google Sheets permissions are enabled."
@@ -570,11 +817,18 @@ msgstr ""
 "Quindi, disattiva la connessione e autorizzala nuovamente, assicurandoti che "
 "entrambe le autorizzazioni per Google Drive e Google Sheets siano abilitate."
 
-#: includes/class-wpforms-integration.php:770
+#: includes/class-wpforms-integration.php:771
 msgid "and"
 msgstr "e"
 
-#: includes/class-wpforms-integration.php:780
+#. translators: %s: Google account email.
+#: includes/class-wpforms-integration.php:777
+#: includes/class-wpforms-integration.php:788
+#, php-format
+msgid "Last connected with %s"
+msgstr "Ultima connessione con %s"
+
+#: includes/class-wpforms-integration.php:785
 msgid ""
 "Something went wrong! Your auth code may be wrong or expired. Please "
 "deactivate auth and re-authenticate again."
@@ -582,19 +836,19 @@ msgstr ""
 "Qualcosa è andato storto! Il tuo codice di autenticazione potrebbe essere "
 "errato o scaduto. Disattiva l'autenticazione e autenticati di nuovo."
 
-#: includes/class-wpforms-integration.php:797
+#: includes/class-wpforms-integration.php:806
 msgid "Connected Google Account"
 msgstr "Account Google Connesso"
 
-#: includes/class-wpforms-integration.php:808
+#: includes/class-wpforms-integration.php:817
 msgid "Client Token"
 msgstr "Token Client"
 
-#: includes/class-wpforms-integration.php:814
+#: includes/class-wpforms-integration.php:823
 msgid "Connect Your Google Account"
 msgstr "Collega il tuo account Google"
 
-#: includes/class-wpforms-integration.php:815
+#: includes/class-wpforms-integration.php:824
 msgid ""
 "Securely link your Google account to start syncing form entries "
 "automatically."
@@ -602,31 +856,41 @@ msgstr ""
 "Collega in modo sicuro il tuo account Google per iniziare a sincronizzare "
 "automaticamente le voci del modulo."
 
+#. translators: %s: Google account email.
 #: includes/class-wpforms-integration.php:828
-#: includes/pages/gs-wpform-dashboard.php:108
+#, php-format
+msgid ""
+"Last connected with %s. Sign in with the same account so your existing "
+"sheets and feeds keep working."
+msgstr ""
+"Ultima connessione con %s. Accedi con lo stesso account in modo che i tuoi "
+"fogli e feed esistenti continuino a funzionare."
+
+#: includes/class-wpforms-integration.php:842
+#: includes/pages/gs-wpform-dashboard.php:106
 msgid "Connected"
 msgstr "Connesso"
 
-#: includes/class-wpforms-integration.php:840
-#: includes/class-wpforms-integration.php:917
+#: includes/class-wpforms-integration.php:854
+#: includes/class-wpforms-integration.php:935
 msgid "Click Sign in with Google"
 msgstr "Fai clic su Accedi con Google"
 
-#: includes/class-wpforms-integration.php:873
-#: includes/class-wpforms-integration.php:903 includes/pages/extensions.php:534
-#: includes/pages/extensions.php:612 includes/pages/extensions.php:1015
-#: includes/pages/wpforms-gs-service-integration.php:142
-#: includes/pages/wpforms-gs-service-integration.php:307
+#: includes/class-wpforms-integration.php:887
+#: includes/class-wpforms-integration.php:921 includes/pages/extensions.php:553
+#: includes/pages/extensions.php:631 includes/pages/extensions.php:1034
+#: includes/pages/wpforms-gs-service-integration.php:143
+#: includes/pages/wpforms-gs-service-integration.php:313
 msgid "Deactivate"
 msgstr "Disattiva"
 
-#: includes/class-wpforms-integration.php:893
-#: includes/pages/wpforms-gs-service-integration.php:291
+#: includes/class-wpforms-integration.php:907
+#: includes/pages/wpforms-gs-service-integration.php:293
 msgid "Deactivate Integration"
 msgstr "Disattiva Integrazione"
 
-#: includes/class-wpforms-integration.php:896
-#: includes/pages/wpforms-gs-service-integration.php:295
+#: includes/class-wpforms-integration.php:910
+#: includes/pages/wpforms-gs-service-integration.php:297
 msgid ""
 "Are you sure you want to deactivate Google Sheets integration? This will "
 "stop syncing your form entries."
@@ -634,23 +898,33 @@ msgstr ""
 "Sei sicuro di voler disattivare l'integrazione con Google Sheets? Questo "
 "fermerà la sincronizzazione delle voci del tuo modulo."
 
-#: includes/class-wpforms-integration.php:900
-#: includes/pages/extensions.php:1012 includes/pages/extensions.php:1037
+#. translators: %s: Google account email.
+#: includes/class-wpforms-integration.php:914
+#, php-format
+msgid ""
+"Last connected with %s Sign in with the same account so your existing sheets "
+"and feeds keep working."
+msgstr ""
+"Ultima connessione con %s Accedi con lo stesso account affinché i tuoi fogli "
+"e feed esistenti continuino a funzionare."
+
+#: includes/class-wpforms-integration.php:918
+#: includes/pages/extensions.php:1031 includes/pages/extensions.php:1056
 #: includes/pages/gs-wpform-general-setting.php:115
-#: includes/pages/wpforms-gs-service-integration.php:302
+#: includes/pages/wpforms-gs-service-integration.php:308
 msgid "Cancel"
 msgstr "Annulla"
 
-#: includes/class-wpforms-integration.php:934
+#: includes/class-wpforms-integration.php:952
 msgid "Save Client Token"
 msgstr "Salva Token Client"
 
-#: includes/class-wpforms-integration.php:957
-#: includes/pages/wpforms-gs-service-integration.php:22
+#: includes/class-wpforms-integration.php:975
+#: includes/pages/wpforms-gs-service-integration.php:23
 msgid "Service Account"
 msgstr "Account di Servizio"
 
-#: includes/class-wpforms-integration.php:963
+#: includes/class-wpforms-integration.php:981
 #, php-format
 msgid ""
 "For better reliability, we recommend using the %1$s method. In some cases, "
@@ -666,11 +940,11 @@ msgstr ""
 "consigliato fornisce una connessione più stabile e aiuta a garantire che "
 "tutte le voci siano sincronizzate con successo."
 
-#: includes/class-wpforms-integration.php:969
+#: includes/class-wpforms-integration.php:987
 msgid "For better reliability, we recommend using the"
 msgstr "Per una maggiore affidabilità, ti consigliamo di utilizzare il"
 
-#: includes/class-wpforms-integration.php:970
+#: includes/class-wpforms-integration.php:988
 msgid ""
 "method. In some cases, the current method may be affected by Google API "
 "quota limits, which could cause a few entries to not sync to the sheet."
@@ -679,7 +953,7 @@ msgstr ""
 "limiti di quota delle API di Google, il che potrebbe impedire la "
 "sincronizzazione di alcune voci con il foglio."
 
-#: includes/class-wpforms-integration.php:971
+#: includes/class-wpforms-integration.php:989
 msgid ""
 "Switching to the recommended method provides a more stable connection and "
 "helps ensure all entries are synced successfully."
@@ -687,7 +961,7 @@ msgstr ""
 "Passare al metodo consigliato offre una connessione più stabile e aiuta a "
 "garantire che tutte le voci vengano sincronizzate correttamente."
 
-#: includes/class-wpforms-integration.php:992
+#: includes/class-wpforms-integration.php:1010
 msgid ""
 "We do not store any of the data from your Google account on our servers, "
 "everything is processed & stored on your server. We take your privacy "
@@ -699,15 +973,15 @@ msgstr ""
 "tua privacy e ci assicuriamo che non venga mai abusata. Scopri di più nella "
 "documentazione"
 
-#: includes/class-wpforms-integration.php:994
+#: includes/class-wpforms-integration.php:1012
 msgid "click here."
 msgstr "clicca qui."
 
-#: includes/class-wpforms-integration.php:1011
+#: includes/class-wpforms-integration.php:1029
 msgid "Connection Status & Next Steps"
 msgstr "Stato della Connessione & Prossimi Passi"
 
-#: includes/class-wpforms-integration.php:1015
+#: includes/class-wpforms-integration.php:1033
 msgid ""
 "Your Google account has been successfully connected. You are now ready to "
 "sync your form submissions with Google Sheets securely and automatically."
@@ -716,53 +990,54 @@ msgstr ""
 "sincronizzare le tue sottomissioni di modulo con Google Sheets in modo "
 "sicuro e automatico."
 
-#: includes/class-wpforms-integration.php:1021
+#: includes/class-wpforms-integration.php:1039
 msgid "Create New Feed"
 msgstr "Crea Nuovo Feed"
 
-#: includes/class-wpforms-integration.php:1022
+#: includes/class-wpforms-integration.php:1040
 msgid "Select Google Spreadsheet"
 msgstr "Seleziona Google Spreadsheet"
 
-#: includes/class-wpforms-integration.php:1023
+#: includes/class-wpforms-integration.php:1041
 msgid "Add Labels in Sheet Headers Manually"
 msgstr "Aggiungi Etichette Manualmente nelle Intestazioni dei Fogli"
 
-#: includes/class-wpforms-integration.php:1024
+#: includes/class-wpforms-integration.php:1042
 msgid "Enable Fields to Sync"
 msgstr "Abilita i Campi da Sincronizzare"
 
-#: includes/class-wpforms-integration.php:1025
+#: includes/class-wpforms-integration.php:1043
 msgid "Customize the Headers Appearance"
 msgstr "Personalizza l'Aspetto delle Intestazioni"
 
-#: includes/class-wpforms-integration.php:1026
+#: includes/class-wpforms-integration.php:1044
 msgid "Use Sync Settings (Past Entries)"
 msgstr "Usa Impostazioni di Sincronizzazione (Voci Passate)"
 
-#: includes/class-wpforms-integration.php:1036
+#: includes/class-wpforms-integration.php:1054
 #: includes/pages/extensions.php:166 includes/pages/extensions.php:186
 #: includes/pages/extensions.php:206 includes/pages/extensions.php:226
 #: includes/pages/extensions.php:305 includes/pages/extensions.php:364
 #: includes/pages/extensions.php:383 includes/pages/extensions.php:403
+#: includes/pages/extensions.php:422
 msgid "PRO"
 msgstr "PRO"
 
-#: includes/class-wpforms-integration.php:1045
+#: includes/class-wpforms-integration.php:1063
 msgid "Upgrade to unlock"
 msgstr "Aggiorna per sbloccare"
 
-#: includes/class-wpforms-integration.php:1060
-#: includes/pages/wpforms-gs-service-integration.php:169
+#: includes/class-wpforms-integration.php:1078
+#: includes/pages/wpforms-gs-service-integration.php:170
 msgid "Connection Guide"
 msgstr "Guida alla Connessione"
 
-#: includes/class-wpforms-integration.php:1061
-#: includes/pages/wpforms-gs-service-integration.php:170
+#: includes/class-wpforms-integration.php:1079
+#: includes/pages/wpforms-gs-service-integration.php:171
 msgid "Step-by-Step"
 msgstr "Passo dopo Passo"
 
-#: includes/class-wpforms-integration.php:1065
+#: includes/class-wpforms-integration.php:1083
 msgid ""
 "Follow these steps to connect your Google account and start syncing your "
 "form data with Google Sheets."
@@ -770,11 +1045,11 @@ msgstr ""
 "Segui questi passaggi per collegare il tuo account Google e iniziare a "
 "sincronizzare i dati del tuo modulo con Google Sheets."
 
-#: includes/class-wpforms-integration.php:1075
+#: includes/class-wpforms-integration.php:1093
 msgid "Step-1 Connect Your Google Account"
 msgstr "Passo-1 Collega il tuo account Google"
 
-#: includes/class-wpforms-integration.php:1076
+#: includes/class-wpforms-integration.php:1094
 msgid ""
 "Sign in with your Google account to start the automatic Google Sheets "
 "integration."
@@ -782,62 +1057,62 @@ msgstr ""
 "Accedi con il tuo account Google per avviare l'integrazione automatica con "
 "Google Sheets."
 
-#: includes/class-wpforms-integration.php:1083
+#: includes/class-wpforms-integration.php:1101
 msgid "Step-2 Choose Google Account"
 msgstr "Passo-2 Scegli l'account Google"
 
-#: includes/class-wpforms-integration.php:1084
+#: includes/class-wpforms-integration.php:1102
 msgid "Choose the Google account where your Sheets are stored."
 msgstr "Scegli l'account Google in cui sono memorizzati i tuoi Sheets."
 
-#: includes/class-wpforms-integration.php:1086
-#: includes/class-wpforms-integration.php:1094
-#: includes/class-wpforms-integration.php:1102
-#: includes/class-wpforms-integration.php:1110
-#: includes/class-wpforms-integration.php:1118
+#: includes/class-wpforms-integration.php:1104
+#: includes/class-wpforms-integration.php:1112
+#: includes/class-wpforms-integration.php:1120
+#: includes/class-wpforms-integration.php:1128
+#: includes/class-wpforms-integration.php:1136
 msgid "check our detailed guideline"
 msgstr "controlla la nostra guida dettagliata"
 
-#: includes/class-wpforms-integration.php:1091
+#: includes/class-wpforms-integration.php:1109
 msgid "Step-3 Review Access Information"
 msgstr "Passo-3 Rivedi le informazioni di accesso"
 
-#: includes/class-wpforms-integration.php:1092
+#: includes/class-wpforms-integration.php:1110
 msgid "Google will show what information the plugin can access."
 msgstr "Google mostrerà quali informazioni il plugin può accedere."
 
-#: includes/class-wpforms-integration.php:1099
+#: includes/class-wpforms-integration.php:1117
 msgid "Step-4 Grant Required Permissions"
 msgstr "Passo-4 Concedi le autorizzazioni richieste"
 
-#: includes/class-wpforms-integration.php:1100
+#: includes/class-wpforms-integration.php:1118
 msgid "Allow required permissions for Google Sheets and Drive access."
 msgstr ""
 "Consenti le autorizzazioni richieste per l'accesso a Google Sheets e Drive."
 
-#: includes/class-wpforms-integration.php:1107
+#: includes/class-wpforms-integration.php:1125
 msgid "Step-5 Save Authentication Code"
 msgstr "Passo-5 Salva il codice di autenticazione"
 
-#: includes/class-wpforms-integration.php:1108
+#: includes/class-wpforms-integration.php:1126
 msgid "Save the authentication code to complete the Google account connection."
 msgstr ""
 "Salva il codice di autenticazione per completare il collegamento "
 "dell'account Google."
 
-#: includes/class-wpforms-integration.php:1115
+#: includes/class-wpforms-integration.php:1133
 msgid "Step-6 Integration Completed"
 msgstr "Passo-6 Integrazione completata"
 
-#: includes/class-wpforms-integration.php:1116
+#: includes/class-wpforms-integration.php:1134
 msgid "Your Google account is now successfully connected."
 msgstr "Il tuo account Google è ora collegato con successo."
 
-#: includes/class-wpforms-integration.php:1197
+#: includes/class-wpforms-integration.php:1217
 msgid "Manual Google Sheets Integration"
 msgstr "Integrazione manuale di Google Sheets"
 
-#: includes/class-wpforms-integration.php:1200
+#: includes/class-wpforms-integration.php:1220
 msgid ""
 "Connect WPForms to Google Sheets using your own Google Cloud project. Ideal "
 "for advanced users who need full API control, custom OAuth setup, and "
@@ -848,11 +1123,11 @@ msgstr ""
 "configurazione OAuth personalizzata e gestione indipendente delle "
 "credenziali."
 
-#: includes/class-wpforms-integration.php:1208
+#: includes/class-wpforms-integration.php:1228
 msgid "Custom API Credentials"
 msgstr "Credenziali API Personalizzate"
 
-#: includes/class-wpforms-integration.php:1209
+#: includes/class-wpforms-integration.php:1229
 msgid ""
 "Connect using your own Google Cloud Client ID and Client Secret for full "
 "authentication control."
@@ -860,11 +1135,11 @@ msgstr ""
 "Collegati utilizzando il tuo Client ID e Client Secret di Google Cloud per "
 "un controllo completo dell'autenticazione."
 
-#: includes/class-wpforms-integration.php:1213
+#: includes/class-wpforms-integration.php:1233
 msgid "Secure Authentication"
 msgstr "Autenticazione Sicura"
 
-#: includes/class-wpforms-integration.php:1214
+#: includes/class-wpforms-integration.php:1234
 msgid ""
 "Authenticate directly with Google using a secure Authentication flow without "
 "third-party dependency."
@@ -872,11 +1147,11 @@ msgstr ""
 "Autenticati direttamente con Google utilizzando un flusso di Autenticazione "
 "sicuro senza dipendenze di terze parti."
 
-#: includes/class-wpforms-integration.php:1218
+#: includes/class-wpforms-integration.php:1238
 msgid "Advanced Configuration"
 msgstr "Configurazione Avanzata"
 
-#: includes/class-wpforms-integration.php:1219
+#: includes/class-wpforms-integration.php:1239
 msgid ""
 "Set custom Redirect URIs, manage scopes, and configure API settings based on "
 "your project needs."
@@ -884,11 +1159,11 @@ msgstr ""
 "Imposta URI di Reindirizzamento personalizzati, gestisci gli ambiti e "
 "configura le impostazioni API in base alle esigenze del tuo progetto."
 
-#: includes/class-wpforms-integration.php:1223
+#: includes/class-wpforms-integration.php:1243
 msgid "Priority Technical Support"
 msgstr "Supporto Tecnico Prioritario"
 
-#: includes/class-wpforms-integration.php:1224
+#: includes/class-wpforms-integration.php:1244
 msgid ""
 "Get fast assistance from our expert team for setup, troubleshooting, and "
 "optimization."
@@ -896,97 +1171,79 @@ msgstr ""
 "Ricevi assistenza rapida dal nostro team di esperti per configurazione, "
 "risoluzione dei problemi e ottimizzazione."
 
-#: includes/class-wpforms-integration.php:1243
+#: includes/class-wpforms-integration.php:1264
 msgid "View Pro Features"
 msgstr "Visualizza Funzionalità Pro"
 
-#: includes/class-wpforms-integration.php:1269
+#: includes/class-wpforms-integration.php:1290
 msgid "WPForms - Google Sheet Settings"
 msgstr "WPForms - Impostazioni Google Sheet"
 
-#: includes/class-wpforms-integration.php:1272
+#: includes/class-wpforms-integration.php:1293
 msgid "Select a form to configure the WPForms GSheetConnector integration."
 msgstr ""
 "Seleziona un modulo per configurare l'integrazione WPForms GSheetConnector."
 
-#: includes/class-wpforms-integration.php:1280
+#: includes/class-wpforms-integration.php:1301
 msgid "Choose WPForms"
 msgstr "Scegli WPForms"
 
-#: includes/class-wpforms-integration.php:1284
+#: includes/class-wpforms-integration.php:1305
 msgid "Select Form"
 msgstr "Seleziona Modulo"
 
-#: includes/class-wpforms-integration.php:1325
-#: includes/class-wpforms-integration.php:1348
+#: includes/class-wpforms-integration.php:1347
+#: includes/class-wpforms-integration.php:1369
 msgid "Invalid access code entered."
 msgstr "È stato inserito un codice di accesso non valido."
 
-#: includes/class-wpforms-integration.php:1339
+#: includes/class-wpforms-integration.php:1361
 msgid "Your Google Access Code is Authorized and Saved"
 msgstr "Il tuo codice di accesso Google è stato autorizzato e salvato"
 
-#: includes/class-wpforms-integration.php:1437
+#: includes/class-wpforms-integration.php:1459
 msgid "Unauthorized access."
 msgstr "Accesso non autorizzato."
 
-#: includes/class-wpforms-integration.php:1448
+#: includes/class-wpforms-integration.php:1470
 msgid "Invalid authentication method."
 msgstr "Metodo di autenticazione non valido."
 
-#: includes/class-wpforms-integration.php:1465
+#: includes/class-wpforms-integration.php:1487
 msgid "Authentication method saved successfully."
 msgstr "Metodo di autenticazione salvato con successo."
 
-#: includes/class-wpforms-integration.php:1472
-#: includes/class-wpforms-integration.php:1517
-#: includes/class-wpforms-integration.php:1547
-msgid "Something went wrong. Please try again."
-msgstr "Qualcosa è andato storto. Riprova."
-
-#: includes/class-wpforms-integration.php:1497
+#: includes/class-wpforms-integration.php:1518
 msgid "JSON data is empty. Please provide valid credentials."
 msgstr "I dati JSON sono vuoti. Fornisci credenziali valide."
 
-#: includes/class-wpforms-integration.php:1504
+#: includes/class-wpforms-integration.php:1525
 msgid "Your uploaded JSON key is invalid"
 msgstr "La chiave JSON caricata non è valida"
 
-#: includes/class-wpforms-integration.php:1510
+#: includes/class-wpforms-integration.php:1531
 msgid "Service account credentials saved successfully."
 msgstr ""
 "Le credenziali dell'account di servizio sono state salvate correttamente."
 
-#: includes/class-wpforms-integration.php:1540
+#: includes/class-wpforms-integration.php:1560
 msgid "Service account deactivated successfully."
 msgstr "L'account di servizio è stato disattivato correttamente."
 
-#: includes/class-wpforms-integration.php:1798
-msgid "Not connected"
-msgstr "Non connesso"
+#: includes/class-wpforms-integration.php:1745
+msgid "Error log table not found."
+msgstr "Tabella del registro degli errori non trovata."
 
-#: includes/class-wpforms-integration.php:1810
-msgid "No Form Feeds Created Yet"
-msgstr "Nessun feed del modulo ancora creato"
-
-#: includes/class-wpforms-integration.php:1812
-msgid ""
-"Connect your form to Google Sheets to automatically sync submissions in real "
-"time. Create a feed to start sending data to your spreadsheet."
-msgstr ""
-"Collega il tuo modulo a Google Sheets per sincronizzare automaticamente le "
-"inviate in tempo reale. Crea un feed per iniziare a inviare i dati al tuo "
-"foglio di calcolo."
-
-#: includes/class-wpforms-integration.php:1815
-msgid "Create Feed"
-msgstr "Crea feed"
+#: includes/class-wpforms-integration.php:1749
+msgid "Logs are cleared."
+msgstr "Copia i registri"
 
 #: includes/pages/admin-footer.php:25
 msgid "Please rate"
 msgstr "Per favore valuta"
 
 #: includes/pages/admin-footer.php:28
+#: includes/pages/wpforms-gs-settings.php:499
 msgid "GSheetConnector for WPForms"
 msgstr "GSheetConnector per WPForms"
 
@@ -1123,6 +1380,7 @@ msgstr ""
 #: includes/pages/extensions.php:284 includes/pages/extensions.php:304
 #: includes/pages/extensions.php:323 includes/pages/extensions.php:343
 #: includes/pages/extensions.php:382 includes/pages/extensions.php:402
+#: includes/pages/extensions.php:421
 msgid "Install"
 msgstr "Installa"
 
@@ -1187,8 +1445,8 @@ msgstr ""
 "migliore tracciamento e analisi dei dati."
 
 #: includes/pages/extensions.php:246 includes/pages/extensions.php:265
-#: includes/pages/extensions.php:285 includes/pages/extensions.php:572
-#: includes/pages/extensions.php:777 includes/pages/extensions.php:937
+#: includes/pages/extensions.php:285 includes/pages/extensions.php:591
+#: includes/pages/extensions.php:796 includes/pages/extensions.php:956
 msgid "Free"
 msgstr "Gratuito"
 
@@ -1319,10 +1577,24 @@ msgstr ""
 "del foglio di calcolo in tempo reale."
 
 #: includes/pages/extensions.php:415
+msgid "Jetform Google Sheet Connector"
+msgstr "Jetform Google Sheet Connector"
+
+#: includes/pages/extensions.php:418
+msgid ""
+"Automatically send JetFormBuilder form submissions to Google Sheets. Sync "
+"form entries, manage submitted data, and organize your form responses with "
+"smooth Google Sheets integration."
+msgstr ""
+"Invia automaticamente le sottomissioni del modulo JetFormBuilder a Google "
+"Sheets. Sincronizza le voci del modulo, gestisci i dati inviati e organizza "
+"le risposte del tuo modulo con una integrazione fluida di Google Sheets."
+
+#: includes/pages/extensions.php:434
 msgid "Installed & Active Plugins"
 msgstr "Plugin Installati & Attivi"
 
-#: includes/pages/extensions.php:417
+#: includes/pages/extensions.php:436
 msgid ""
 "View and manage all currently installed and active connectors on your site. "
 "You can activate, deactivate, or upgrade plugins from here."
@@ -1330,22 +1602,22 @@ msgstr ""
 "Visualizza e gestisci tutti i connettori attualmente installati e attivi sul "
 "tuo sito. Puoi attivare, disattivare o aggiornare i plugin da qui."
 
-#: includes/pages/extensions.php:494 includes/pages/extensions.php:698
-#: includes/pages/extensions.php:773 includes/pages/extensions.php:940
+#: includes/pages/extensions.php:513 includes/pages/extensions.php:717
+#: includes/pages/extensions.php:792 includes/pages/extensions.php:959
 msgid "Pro"
 msgstr "Pro"
 
-#: includes/pages/extensions.php:525 includes/pages/extensions.php:603
-#: includes/pages/extensions.php:715 includes/pages/extensions.php:797
-#: includes/pages/extensions.php:967
+#: includes/pages/extensions.php:544 includes/pages/extensions.php:622
+#: includes/pages/extensions.php:734 includes/pages/extensions.php:816
+#: includes/pages/extensions.php:986
 msgid "View Docs"
 msgstr "Visualizza Documenti"
 
-#: includes/pages/extensions.php:634
+#: includes/pages/extensions.php:653
 msgid "Recommended Plugins"
 msgstr "Plugin Raccomandati"
 
-#: includes/pages/extensions.php:636
+#: includes/pages/extensions.php:655
 msgid ""
 "Discover recommended plugins that enhance your workflow and help you get "
 "more value from your Google Sheets integration."
@@ -1353,60 +1625,60 @@ msgstr ""
 "Scopri i plugin raccomandati che migliorano il tuo flusso di lavoro e ti "
 "aiutano a ottenere più valore dalla tua integrazione con Google Sheets."
 
-#: includes/pages/extensions.php:694 includes/pages/extensions.php:769
+#: includes/pages/extensions.php:713 includes/pages/extensions.php:788
 msgid "Pro Active"
 msgstr "Pro Attivo"
 
-#: includes/pages/extensions.php:720 includes/pages/extensions.php:802
+#: includes/pages/extensions.php:739 includes/pages/extensions.php:821
 msgid "Already Active"
 msgstr "Già Attivo"
 
-#: includes/pages/extensions.php:725 includes/pages/extensions.php:731
-#: includes/pages/extensions.php:744 includes/pages/extensions.php:807
-#: includes/pages/extensions.php:813 includes/pages/extensions.php:826
+#: includes/pages/extensions.php:744 includes/pages/extensions.php:750
+#: includes/pages/extensions.php:763 includes/pages/extensions.php:826
+#: includes/pages/extensions.php:832 includes/pages/extensions.php:845
 msgid "Activate"
 msgstr "Attiva"
 
-#: includes/pages/extensions.php:749 includes/pages/extensions.php:831
+#: includes/pages/extensions.php:768 includes/pages/extensions.php:850
 msgid "Get Pro"
 msgstr "Ottieni Pro"
 
-#: includes/pages/extensions.php:851
+#: includes/pages/extensions.php:870
 msgid "Explore More Plugins"
 msgstr "Esplora Altri Plugin"
 
-#: includes/pages/extensions.php:853
+#: includes/pages/extensions.php:872
 msgid ""
 "Discover the right connector for your workflow and automate data syncing."
 msgstr ""
 "Scopri il connettore giusto per il tuo flusso di lavoro e automatizza la "
 "sincronizzazione dei dati."
 
-#: includes/pages/extensions.php:860
+#: includes/pages/extensions.php:879
 msgid "All"
 msgstr "Tutti"
 
-#: includes/pages/extensions.php:861
+#: includes/pages/extensions.php:880
 msgid "Forms"
 msgstr "Moduli"
 
-#: includes/pages/extensions.php:862
+#: includes/pages/extensions.php:881
 msgid "Page Builders"
 msgstr "Costruttori di Pagine"
 
-#: includes/pages/extensions.php:863
+#: includes/pages/extensions.php:882
 msgid "eCommerce"
 msgstr "eCommerce"
 
-#: includes/pages/extensions.php:977
+#: includes/pages/extensions.php:996
 msgid "View Demo"
 msgstr "Visualizza Demo"
 
-#: includes/pages/extensions.php:1007
+#: includes/pages/extensions.php:1026
 msgid "Deactivate plugin"
 msgstr "Disattiva plugin"
 
-#: includes/pages/extensions.php:1008
+#: includes/pages/extensions.php:1027
 msgid " Are you sure you want to deactivate this plugin?"
 msgstr "Sei sicuro di voler disattivare questo plugin?"
 
@@ -1556,28 +1828,11 @@ msgstr ""
 "Le versioni beta sono destinate a scopi di test. Non abilitare su siti web "
 "di produzione senza adeguati backup."
 
-#: includes/pages/gs-wpform-dashboard.php:16
-msgid "invalid"
-msgstr "non valido"
-
-#: includes/pages/gs-wpform-dashboard.php:32
-msgid "Use Existing Client/Secret Key (Auto Google API Configuration)"
-msgstr "Usa Client/Secret Key Esistente (Configurazione Automatica Google API)"
-
-#: includes/pages/gs-wpform-dashboard.php:35
-#: includes/pages/gs-wpform-dashboard.php:51
-#: includes/pages/gs-wpform-dashboard.php:54
-#: includes/pages/wpforms-gs-settings.php:73
-#: includes/pages/wpforms-gs-settings.php:410 includes/wpforms-panel.php:645
-#: includes/wpforms-panel.php:1948
-msgid "Auth Required"
-msgstr "Autenticazione richiesta"
-
-#: includes/pages/gs-wpform-dashboard.php:70
+#: includes/pages/gs-wpform-dashboard.php:68
 msgid "Welcome To GSheetConnector"
 msgstr "Benvenuto in GSheetConnector"
 
-#: includes/pages/gs-wpform-dashboard.php:73
+#: includes/pages/gs-wpform-dashboard.php:71
 msgid ""
 "GSheetConnector is a powerful automation plugin that syncs WordPress data "
 "with Google Sheets in real time. It supports WooCommerce, Easy Digital "
@@ -1591,35 +1846,52 @@ msgstr ""
 "Form 7, Elementor Forms, oltre a più di 10 integrazioni aggiuntive per "
 "WordPress per una gestione efficiente dei dati."
 
-#: includes/pages/gs-wpform-dashboard.php:95 includes/wpforms-panel.php:939
+#: includes/pages/gs-wpform-dashboard.php:93 includes/wpforms-panel.php:939
 msgid "Connected Email Account"
 msgstr "Account Email Connesso"
 
-#: includes/pages/gs-wpform-dashboard.php:121
+#: includes/pages/gs-wpform-dashboard.php:161
 msgid "Form Name"
 msgstr "Nome Modulo"
 
-#: includes/pages/gs-wpform-dashboard.php:122
+#: includes/pages/gs-wpform-dashboard.php:162
 msgid "Feed Name"
 msgstr "Nome Feed"
 
-#: includes/pages/gs-wpform-dashboard.php:123
+#: includes/pages/gs-wpform-dashboard.php:163
 msgid "Sheet Name"
 msgstr "Nome del Foglio"
 
-#: includes/pages/gs-wpform-dashboard.php:130
-msgid "Loading feeds..."
-msgstr "Caricamento dei feed..."
+#: includes/pages/gs-wpform-dashboard.php:183
+msgid "Not connected"
+msgstr "Non connesso"
 
-#: includes/pages/gs-wpform-dashboard.php:148
+#: includes/pages/gs-wpform-dashboard.php:195
+msgid "No Form Feeds Created Yet"
+msgstr "Nessun feed del modulo ancora creato"
+
+#: includes/pages/gs-wpform-dashboard.php:197
+msgid ""
+"Connect your form to Google Sheets to automatically sync submissions in real "
+"time. Create a feed to start sending data to your spreadsheet."
+msgstr ""
+"Collega il tuo modulo a Google Sheets per sincronizzare automaticamente le "
+"inviate in tempo reale. Crea un feed per iniziare a inviare i dati al tuo "
+"foglio di calcolo."
+
+#: includes/pages/gs-wpform-dashboard.php:200
+msgid "Create Feed"
+msgstr "Crea feed"
+
+#: includes/pages/gs-wpform-dashboard.php:216
 msgid "Let's Connect"
 msgstr "Colleghiamoci"
 
-#: includes/pages/gs-wpform-dashboard.php:162
+#: includes/pages/gs-wpform-dashboard.php:230
 msgid "Setup Guide & Troubleshooting"
 msgstr "Guida all'installazione e risoluzione dei problemi"
 
-#: includes/pages/gs-wpform-dashboard.php:165
+#: includes/pages/gs-wpform-dashboard.php:233
 msgid ""
 "Sync WPForms data with Google Sheets in real-time effortlessly and "
 "accurately."
@@ -1627,131 +1899,131 @@ msgstr ""
 "Sincronizza i dati di WPForms con Google Sheets in tempo reale in modo "
 "semplice e accurato."
 
-#: includes/pages/gs-wpform-dashboard.php:172
+#: includes/pages/gs-wpform-dashboard.php:240
 msgid "Getting Started"
 msgstr "Iniziare"
 
-#: includes/pages/gs-wpform-dashboard.php:174
+#: includes/pages/gs-wpform-dashboard.php:242
 msgid "Installation Process"
 msgstr "Processo di installazione"
 
-#: includes/pages/gs-wpform-dashboard.php:175
+#: includes/pages/gs-wpform-dashboard.php:243
 msgid "Integration with Google (Existing Method)"
 msgstr "Integrazione con Google (Metodo esistente)"
 
-#: includes/pages/gs-wpform-dashboard.php:176
+#: includes/pages/gs-wpform-dashboard.php:244
 msgid "Integration with Google (Service Method)"
 msgstr "Integrazione con Google (Metodo servizio)"
 
-#: includes/pages/gs-wpform-dashboard.php:177
+#: includes/pages/gs-wpform-dashboard.php:245
 msgid "Integration of WP Forms with Google Sheet"
 msgstr "Integrazione di WP Forms con Google Sheet"
 
-#: includes/pages/gs-wpform-dashboard.php:181
+#: includes/pages/gs-wpform-dashboard.php:249
 msgid "Docs & Troubleshooting"
 msgstr "Documenti e risoluzione dei problemi"
 
-#: includes/pages/gs-wpform-dashboard.php:183
+#: includes/pages/gs-wpform-dashboard.php:251
 msgid "How to Enable Debugging in WordPress"
 msgstr "Come abilitare il debug in WordPress"
 
-#: includes/pages/gs-wpform-dashboard.php:184
+#: includes/pages/gs-wpform-dashboard.php:252
 msgid "Invalid OAuth2 token"
 msgstr "Token OAuth2 non valido"
 
-#: includes/pages/gs-wpform-dashboard.php:185
+#: includes/pages/gs-wpform-dashboard.php:253
 msgid "Change Date/Time Format and Time Zone in Google Sheets"
 msgstr "Cambia formato data/ora e fuso orario in Google Sheets"
 
-#: includes/pages/gs-wpform-dashboard.php:192
+#: includes/pages/gs-wpform-dashboard.php:260
 msgid "Additional Resources"
 msgstr "Risorse aggiuntive"
 
-#: includes/pages/gs-wpform-dashboard.php:194
+#: includes/pages/gs-wpform-dashboard.php:262
 msgid "Integration with Google (Manual Method)"
 msgstr "Integrazione con Google (Metodo manuale)"
 
-#: includes/pages/gs-wpform-dashboard.php:195
+#: includes/pages/gs-wpform-dashboard.php:263
 msgid "Automatic Select Spreadsheet"
 msgstr "Selezione automatica del foglio di calcolo"
 
-#: includes/pages/gs-wpform-dashboard.php:196
+#: includes/pages/gs-wpform-dashboard.php:264
 msgid "Role Settings"
 msgstr "Impostazioni Ruolo"
 
-#: includes/pages/gs-wpform-dashboard.php:207
+#: includes/pages/gs-wpform-dashboard.php:275
 msgid "Plugins by Category"
 msgstr "Plugin per categoria"
 
-#: includes/pages/gs-wpform-dashboard.php:210
+#: includes/pages/gs-wpform-dashboard.php:278
 msgid "Find the perfect connector for your WordPress workflow."
 msgstr "Trova il connettore perfetto per il tuo flusso di lavoro WordPress."
 
-#: includes/pages/gs-wpform-dashboard.php:225
+#: includes/pages/gs-wpform-dashboard.php:293
 msgid "Contact Form Connectors"
 msgstr "Connettori per moduli di contatto"
 
-#: includes/pages/gs-wpform-dashboard.php:228
+#: includes/pages/gs-wpform-dashboard.php:296
 msgid "6 plugins available"
 msgstr "6 plugin disponibili"
 
-#: includes/pages/gs-wpform-dashboard.php:249
+#: includes/pages/gs-wpform-dashboard.php:317
 msgid "eCommerce Connectors"
 msgstr "Connettori eCommerce"
 
-#: includes/pages/gs-wpform-dashboard.php:252
+#: includes/pages/gs-wpform-dashboard.php:320
 msgid "2 plugins available"
 msgstr "2 plugin disponibili"
 
-#: includes/pages/gs-wpform-dashboard.php:273
+#: includes/pages/gs-wpform-dashboard.php:341
 msgid "Page Builder Forms"
 msgstr "Moduli per Page Builder"
 
-#: includes/pages/gs-wpform-dashboard.php:276
+#: includes/pages/gs-wpform-dashboard.php:344
 msgid "3 plugins available"
 msgstr "3 plugin disponibili"
 
-#: includes/pages/gs-wpform-dashboard.php:299
+#: includes/pages/gs-wpform-dashboard.php:367
 msgid "WP Core Connector"
 msgstr "Connettore WP Core"
 
-#: includes/pages/gs-wpform-dashboard.php:302
+#: includes/pages/gs-wpform-dashboard.php:370
 msgid "1 plugin available"
 msgstr "1 plugin disponibile"
 
-#: includes/pages/gs-wpform-dashboard.php:324
+#: includes/pages/gs-wpform-dashboard.php:392
 msgid "Free Plugins"
 msgstr "Plugin Gratuiti"
 
-#: includes/pages/gs-wpform-dashboard.php:327
+#: includes/pages/gs-wpform-dashboard.php:395
 msgid "12 plugin available"
 msgstr "12 plugin disponibili"
 
-#: includes/pages/gs-wpform-dashboard.php:353
+#: includes/pages/gs-wpform-dashboard.php:421
 #: includes/pages/gs-wpform-sheet-setting.php:68
 msgid "Need more support? We're here to help."
 msgstr "Hai bisogno di ulteriore supporto? Siamo qui per aiutarti."
 
-#: includes/pages/gs-wpform-dashboard.php:356
+#: includes/pages/gs-wpform-dashboard.php:424
 #: includes/pages/gs-wpform-sheet-setting.php:71
 msgid "Submit a Support Ticket"
 msgstr "Invia un ticket di supporto"
 
-#: includes/pages/gs-wpform-dashboard.php:376
+#: includes/pages/gs-wpform-dashboard.php:444
 #: includes/pages/gs-wpform-sheet-setting.php:91
 msgid "Our fast and friendly support team is always happy to help!"
 msgstr ""
 "Il nostro team di supporto veloce e cordiale è sempre felice di aiutarti!"
 
-#: includes/pages/gs-wpform-dashboard.php:389
+#: includes/pages/gs-wpform-dashboard.php:464
 msgid "Amazing Key Features"
 msgstr "Caratteristiche principali sorprendenti"
 
-#: includes/pages/gs-wpform-dashboard.php:390
+#: includes/pages/gs-wpform-dashboard.php:465
 msgid "Everything You Need to Sync Data"
 msgstr "Tutto ciò di cui hai bisogno per sincronizzare i dati"
 
-#: includes/pages/gs-wpform-dashboard.php:392
+#: includes/pages/gs-wpform-dashboard.php:467
 msgid ""
 "Common features shared across every GSheetConnector Pro add-on built for "
 "reliability, flexibility, and scale."
@@ -1759,143 +2031,138 @@ msgstr ""
 "Caratteristiche comuni condivise da ogni add-on GSheetConnector Pro "
 "progettato per affidabilità, flessibilità e scalabilità."
 
-#: includes/pages/gs-wpform-dashboard.php:400
-#: includes/pages/wpforms-gs-settings.php:500
+#: includes/pages/gs-wpform-dashboard.php:475
+#: includes/pages/wpforms-gs-settings.php:507
 msgid "Google Sheets API v4"
 msgstr "API Google Sheets v4"
 
-#: includes/pages/gs-wpform-dashboard.php:401
-#: includes/pages/wpforms-gs-settings.php:501
+#: includes/pages/gs-wpform-dashboard.php:476
+#: includes/pages/wpforms-gs-settings.php:508
 msgid "One-Click Authentication"
 msgstr "Autenticazione con un clic"
 
-#: includes/pages/gs-wpform-dashboard.php:403
-#: includes/pages/wpforms-gs-settings.php:503
+#: includes/pages/gs-wpform-dashboard.php:478
+#: includes/pages/wpforms-gs-settings.php:510
 msgid "Click & Fetch Automation"
 msgstr "Automazione Click & Fetch"
 
-#: includes/pages/gs-wpform-dashboard.php:404
-#: includes/pages/wpforms-gs-settings.php:504
+#: includes/pages/gs-wpform-dashboard.php:479
+#: includes/pages/wpforms-gs-settings.php:511
 msgid "Create New Spreadsheet"
 msgstr "Crea un nuovo foglio di calcolo"
 
-#: includes/pages/gs-wpform-dashboard.php:405
-#: includes/pages/wpforms-gs-settings.php:505
+#: includes/pages/gs-wpform-dashboard.php:480
+#: includes/pages/wpforms-gs-settings.php:512
 msgid "Manual Sheet / Tab Name"
 msgstr "Nome Foglio / Tab Manuale"
 
-#: includes/pages/gs-wpform-dashboard.php:406
-#: includes/pages/gs-wpform-dashboard.php:419
-#: includes/pages/wpforms-gs-settings.php:506
-#: includes/pages/wpforms-gs-settings.php:518
+#: includes/pages/gs-wpform-dashboard.php:481
+#: includes/pages/gs-wpform-dashboard.php:494
+#: includes/pages/wpforms-gs-settings.php:513
 msgid "Freeze & Color Headers"
 msgstr "Blocca & Colora Intestazioni"
 
-#: includes/pages/gs-wpform-dashboard.php:409
-#: includes/pages/wpforms-gs-settings.php:509
+#: includes/pages/gs-wpform-dashboard.php:484
+#: includes/pages/wpforms-gs-settings.php:516
 msgid "Automated Sheet & Tab"
 msgstr "Foglio & Tab Automatizzati"
 
-#: includes/pages/gs-wpform-dashboard.php:410
-#: includes/pages/wpforms-gs-settings.php:510
+#: includes/pages/gs-wpform-dashboard.php:485
+#: includes/pages/wpforms-gs-settings.php:517
 msgid "Multiple Feeds to Sheets"
 msgstr "Feed multipli in Sheets"
 
-#: includes/pages/gs-wpform-dashboard.php:411
-#: includes/pages/wpforms-gs-settings.php:511
+#: includes/pages/gs-wpform-dashboard.php:486
+#: includes/pages/wpforms-gs-settings.php:518
 msgid "Send Missed Entries to GSheet"
 msgstr "Invia voci mancanti a GSheet"
 
-#: includes/pages/gs-wpform-dashboard.php:412
-#: includes/pages/wpforms-gs-settings.php:512
+#: includes/pages/gs-wpform-dashboard.php:487
+#: includes/pages/wpforms-gs-settings.php:519
 msgid " Smart Tags"
 msgstr "Tag intelligenti"
 
-#: includes/pages/gs-wpform-dashboard.php:413
-#: includes/pages/wpforms-gs-settings.php:513
+#: includes/pages/gs-wpform-dashboard.php:488
+#: includes/pages/wpforms-gs-settings.php:520
 msgid "Drag-and-Drop Column Order"
 msgstr "Ordine Colonne Trascina e Rilascia"
 
-#: includes/pages/gs-wpform-dashboard.php:414
-#: includes/pages/wpforms-gs-settings.php:514
+#: includes/pages/gs-wpform-dashboard.php:489
+#: includes/pages/wpforms-gs-settings.php:521
 msgid "Headers On / Off + Rename"
 msgstr "Intestazioni Attive / Disattive + Rinomina"
 
-#: includes/pages/gs-wpform-dashboard.php:420
-#: includes/pages/wpforms-gs-settings.php:519
+#: includes/pages/gs-wpform-dashboard.php:495
+#: includes/pages/wpforms-gs-settings.php:525
 msgid "Sync Past Entries"
 msgstr "Sincronizza Voci Passate"
 
-#: includes/pages/gs-wpform-dashboard.php:421
-#: includes/pages/wpforms-gs-settings.php:520
+#: includes/pages/gs-wpform-dashboard.php:496
+#: includes/pages/wpforms-gs-settings.php:526
 msgid "Role Management"
 msgstr "Gestione Ruoli"
 
-#: includes/pages/gs-wpform-dashboard.php:422
-#: includes/pages/wpforms-gs-settings.php:521
+#: includes/pages/gs-wpform-dashboard.php:497
+#: includes/pages/wpforms-gs-settings.php:527
 msgid "Quick Configuration"
 msgstr "Configurazione Rapida"
 
-#: includes/pages/gs-wpform-dashboard.php:423
-#: includes/pages/wpforms-gs-settings.php:522
+#: includes/pages/gs-wpform-dashboard.php:498
+#: includes/pages/wpforms-gs-settings.php:528
 msgid "Multi-Language Support"
 msgstr "Supporto Multilingue"
 
-#: includes/pages/gs-wpform-dashboard.php:424
-#: includes/pages/wpforms-gs-settings.php:523
+#: includes/pages/gs-wpform-dashboard.php:499
+#: includes/pages/wpforms-gs-settings.php:529
 msgid "Multi-Site Support"
 msgstr "Supporto Multi-Sito"
 
-#: includes/pages/gs-wpform-dashboard.php:425
-#: includes/pages/wpforms-gs-settings.php:524
+#: includes/pages/gs-wpform-dashboard.php:500
+#: includes/pages/wpforms-gs-settings.php:530
 msgid "Latest WP & PHP Support"
 msgstr "Ultimo Supporto WP & PHP"
 
-#: includes/pages/gs-wpform-dashboard.php:431
+#: includes/pages/gs-wpform-dashboard.php:506
 msgid "Upgrade to Pro"
 msgstr "Aggiorna a Pro"
 
-#: includes/pages/gs-wpform-dashboard.php:432
+#: includes/pages/gs-wpform-dashboard.php:507
 msgid "View Full Features"
 msgstr "Visualizza tutte le funzionalità"
 
-#: includes/pages/gs-wpform-dashboard.php:444
-msgid "Form"
-msgstr "Modulo"
-
-#: includes/pages/gs-wpform-dashboard.php:446
+#: includes/pages/gs-wpform-dashboard.php:521
 msgid "Processing"
 msgstr "Elaborazione"
 
-#: includes/pages/gs-wpform-dashboard.php:448
+#: includes/pages/gs-wpform-dashboard.php:523
 msgid "Sheet"
 msgstr "Foglio"
 
-#: includes/pages/gs-wpform-dashboard.php:454
+#: includes/pages/gs-wpform-dashboard.php:529
 msgid "Instant"
 msgstr "Istantaneo"
 
-#: includes/pages/gs-wpform-dashboard.php:455
+#: includes/pages/gs-wpform-dashboard.php:530
 msgid "Real-time updates"
 msgstr "Aggiornamenti in tempo reale"
 
-#: includes/pages/gs-wpform-dashboard.php:458
+#: includes/pages/gs-wpform-dashboard.php:533
 msgid "100%"
 msgstr "100%"
 
-#: includes/pages/gs-wpform-dashboard.php:459
+#: includes/pages/gs-wpform-dashboard.php:534
 msgid "Accuracy"
 msgstr "Precisione"
 
-#: includes/pages/gs-wpform-dashboard.php:462
+#: includes/pages/gs-wpform-dashboard.php:537
 msgid "Flexible"
 msgstr "Flessibile"
 
-#: includes/pages/gs-wpform-dashboard.php:463
+#: includes/pages/gs-wpform-dashboard.php:538
 msgid "Custom mapping"
 msgstr "Mappatura personalizzata"
 
-#: includes/pages/gs-wpform-dashboard.php:479
+#: includes/pages/gs-wpform-dashboard.php:554
 msgid "Video Tutorials"
 msgstr "Video tutorial"
 
@@ -1971,6 +2238,163 @@ msgstr ""
 #: includes/pages/gs-wpform-general-setting.php:118
 msgid "Enable Deletion"
 msgstr "Abilita eliminazione"
+
+#. Author of the plugin/theme
+#: includes/pages/gs-wpform-global-notices.php:171
+msgid "GSheetConnector"
+msgstr "GSheetConnector"
+
+#: includes/pages/gs-wpform-global-notices.php:177
+#: includes/pages/wpforms-gs-settings.php:161
+msgid "Your connection has expired or hasn’t been set up yet."
+msgstr "La tua connessione è scaduta o non è stata ancora configurata."
+
+#: includes/pages/gs-wpform-global-notices.php:181
+msgid ""
+"Your Google connection for <strong>GSheetConnector for WPForms</strong> is "
+"missing or expired. Please authenticate to continue syncing data without "
+"interruptions."
+msgstr ""
+"La tua connessione Google per <strong>GSheetConnector for WPForms</strong> è "
+"mancante o scaduta. Per favore autentica per continuare a sincronizzare i "
+"dati senza interruzioni."
+
+#: includes/pages/gs-wpform-global-notices.php:187
+#: includes/pages/wpforms-gs-settings.php:172
+msgid "Authenticate Now"
+msgstr "Autenticati ora"
+
+#: includes/pages/gs-wpform-global-notices.php:190
+#: includes/pages/wpforms-gs-settings.php:178
+msgid "Learn How"
+msgstr "Scopri come"
+
+#: includes/pages/gs-wpform-privacy-gdpr.php:57
+#: includes/pages/wpforms-gs-settings.php:38
+#: includes/pages/wpforms-gs-settings.php:432
+msgid "GDPR & Privacy Policy"
+msgstr "GDPR e Informativa sulla Privacy"
+
+#: includes/pages/gs-wpform-privacy-gdpr.php:59
+msgid ""
+"Manage the notices displayed on your connected forms and your website’s "
+"Privacy Policy page. Customize the messages to explain how submitted "
+"information may be used and stored."
+msgstr ""
+"Gestisci gli avvisi visualizzati sui tuoi moduli connessi e sulla pagina "
+"dell'Informativa sulla privacy del tuo sito web. Personalizza i messaggi per "
+"spiegare come le informazioni inviate possono essere utilizzate e "
+"memorizzate."
+
+#: includes/pages/gs-wpform-privacy-gdpr.php:66
+msgid "Enable GDPR Notice"
+msgstr "Abilita l'Avviso GDPR"
+
+#: includes/pages/gs-wpform-privacy-gdpr.php:69
+msgid ""
+"Display a notice below WPForms forms connected to Google Sheets through "
+"GSheetConnector."
+msgstr ""
+"Visualizza un avviso sotto ai moduli WPForms collegati a Google Sheets "
+"tramite GSheetConnector."
+
+#: includes/pages/gs-wpform-privacy-gdpr.php:87
+msgid ""
+"You can customize this message using the text editor above. The notice is "
+"displayed only when this setting is enabled."
+msgstr ""
+"Puoi personalizzare questo messaggio utilizzando l'editor di testo sopra. "
+"L'avviso è visualizzato solo quando questa impostazione è abilitata."
+
+#: includes/pages/gs-wpform-privacy-gdpr.php:98
+msgid "Enable “Powered by GSheetConnector” credit"
+msgstr "Abilita il credito \"Fornito da GSheetConnector\""
+
+#: includes/pages/gs-wpform-privacy-gdpr.php:101
+msgid "Show a small credit link below your WPForms forms."
+msgstr "Mostra un piccolo link di credito sotto ai tuoi moduli WPForms."
+
+#: includes/pages/gs-wpform-privacy-gdpr.php:119
+msgid "Preview of the branding credit"
+msgstr "Anteprima del credito di branding"
+
+#: includes/pages/gs-wpform-privacy-gdpr.php:125
+msgid "Display"
+msgstr "Visualizza"
+
+#: includes/pages/gs-wpform-privacy-gdpr.php:129
+msgid "Visible beneath the form notice"
+msgstr "Visibile sotto l'avviso del modulo"
+
+#: includes/pages/gs-wpform-privacy-gdpr.php:133
+msgid "Hidden"
+msgstr "Nascosto"
+
+#: includes/pages/gs-wpform-privacy-gdpr.php:140
+msgid "Add rel=\"nofollow\" to the branding link"
+msgstr "Aggiungi rel=\"nofollow\" al link di branding"
+
+#: includes/pages/gs-wpform-privacy-gdpr.php:151
+msgid "Enable Privacy Policy Notice"
+msgstr "Abilita l'Avviso sull'Informativa sulla Privacy"
+
+#: includes/pages/gs-wpform-privacy-gdpr.php:154
+msgid ""
+"Display a privacy notice on your website’s designated Privacy Policy page."
+msgstr ""
+"Mostra una notifica sulla privacy sulla pagina Designata della Privacy del "
+"tuo sito web."
+
+#: includes/pages/gs-wpform-privacy-gdpr.php:167
+msgid "Display On"
+msgstr "Mostra su"
+
+#: includes/pages/gs-wpform-privacy-gdpr.php:172
+msgid "Shown on your website’s designated Privacy Policy page."
+msgstr "Mostrato sulla pagina designata della tua Informativa sulla privacy."
+
+#: includes/pages/gs-wpform-privacy-gdpr.php:175
+msgid "View Privacy Policy Page"
+msgstr "Visualizza la pagina dell'informativa sulla privacy"
+
+#. translators: %s: link to Settings → Privacy
+#: includes/pages/gs-wpform-privacy-gdpr.php:183
+#, php-format
+msgid "No Privacy Policy page has been selected. Please configure one in %s."
+msgstr ""
+"Nessuna pagina della Privacy Policy è stata selezionata. Si prega di "
+"configurarne una in %s."
+
+#: includes/pages/gs-wpform-privacy-gdpr.php:184
+msgid "Settings → Privacy"
+msgstr "Impostazioni → Privacy"
+
+#: includes/pages/gs-wpform-privacy-gdpr.php:197
+msgid ""
+"Customize this message to match your website’s data practices. It is "
+"displayed only on the Privacy Policy page, when this setting is enabled."
+msgstr ""
+"Personalizza questo messaggio per adattarlo alle pratiche sui dati del tuo "
+"sito web. Viene visualizzato solo sulla pagina della Privacy Policy, quando "
+"questa impostazione è abilitata."
+
+#: includes/pages/gs-wpform-privacy-gdpr.php:205
+msgid "GDPR Notices"
+msgstr "Avvisi GDPR"
+
+#: includes/pages/gs-wpform-privacy-gdpr.php:209
+msgid "Form Preview"
+msgstr "Anteprima del modulo"
+
+#. translators: %d: form ID
+#: includes/pages/gs-wpform-privacy-gdpr.php:215
+#, php-format
+msgid "Form #%d"
+msgstr "Modulo #%d"
+
+#: includes/pages/gs-wpform-privacy-gdpr.php:219
+msgid "No forms found"
+msgstr "Nessun modulo trovato"
 
 #: includes/pages/gs-wpform-role-setting.php:85
 msgid "Permission Not Allowed"
@@ -2144,11 +2568,11 @@ msgstr "Non connesso"
 msgid "No WPForms are Connected with Google Sheets."
 msgstr "Nessun WPForms è collegato con Google Sheets."
 
-#: includes/pages/wpforms-gs-service-integration.php:21
+#: includes/pages/wpforms-gs-service-integration.php:22
 msgid "Google Sheets Integration"
 msgstr "Integrazione Google Sheets"
 
-#: includes/pages/wpforms-gs-service-integration.php:31
+#: includes/pages/wpforms-gs-service-integration.php:32
 msgid ""
 "Connect WPForms to Google Sheets using a secure service account. Upload your "
 "JSON credentials and share your spreadsheet with the service account email "
@@ -2158,33 +2582,33 @@ msgstr ""
 "le tue credenziali JSON e condividi il foglio di calcolo con l'indirizzo "
 "email dell'account di servizio per abilitare la sincronizzazione."
 
-#: includes/pages/wpforms-gs-service-integration.php:35
+#: includes/pages/wpforms-gs-service-integration.php:36
 msgid "Upload or paste your JSON credentials"
 msgstr "Carica o incolla le tue credenziali JSON"
 
-#: includes/pages/wpforms-gs-service-integration.php:42
+#: includes/pages/wpforms-gs-service-integration.php:43
 msgid "Service Account JSON File"
 msgstr "File JSON dell'account di servizio"
 
-#: includes/pages/wpforms-gs-service-integration.php:50
+#: includes/pages/wpforms-gs-service-integration.php:51
 msgid "Paste your service account JSON credentials here..."
 msgstr "Incolla qui le tue credenziali JSON dell'account di servizio..."
 
-#: includes/pages/wpforms-gs-service-integration.php:53
+#: includes/pages/wpforms-gs-service-integration.php:54
 msgid "This JSON file is used for authentication and is stored securely."
 msgstr ""
 "Questo file JSON è utilizzato per l'autenticazione ed è memorizzato in modo "
 "sicuro."
 
-#: includes/pages/wpforms-gs-service-integration.php:74
+#: includes/pages/wpforms-gs-service-integration.php:75
 msgid "Upload JSON File"
 msgstr "Carica file JSON"
 
-#: includes/pages/wpforms-gs-service-integration.php:75
+#: includes/pages/wpforms-gs-service-integration.php:76
 msgid "Click to select your .json file"
 msgstr "Clicca per selezionare il tuo file .json"
 
-#: includes/pages/wpforms-gs-service-integration.php:80
+#: includes/pages/wpforms-gs-service-integration.php:81
 msgid ""
 "Choose your service account JSON file. Its contents will be auto-filled "
 "above."
@@ -2192,7 +2616,7 @@ msgstr ""
 "Scegli il tuo file JSON dell'account di servizio. I suoi contenuti verranno "
 "compilati automaticamente sopra."
 
-#: includes/pages/wpforms-gs-service-integration.php:102
+#: includes/pages/wpforms-gs-service-integration.php:103
 msgid ""
 "To enable syncing, share your Google Sheet with the service account email "
 "connected to this plugin and grant Editor access."
@@ -2201,11 +2625,11 @@ msgstr ""
 "dell'account di servizio collegato a questo plugin e concedi accesso come "
 "Editor."
 
-#: includes/pages/wpforms-gs-service-integration.php:111
+#: includes/pages/wpforms-gs-service-integration.php:112
 msgid "Service Account Email"
 msgstr "Email dell'account di servizio"
 
-#: includes/pages/wpforms-gs-service-integration.php:113
+#: includes/pages/wpforms-gs-service-integration.php:114
 msgid ""
 "Your Google Sheet must be shared with this service account email and granted "
 "Editor access to enable data synchronization."
@@ -2214,11 +2638,11 @@ msgstr ""
 "servizio e deve avere accesso come Editor per abilitare la sincronizzazione "
 "dei dati."
 
-#: includes/pages/wpforms-gs-service-integration.php:134
+#: includes/pages/wpforms-gs-service-integration.php:135
 msgid "Share sheet for sync"
 msgstr "Condividi foglio per sincronizzazione"
 
-#: includes/pages/wpforms-gs-service-integration.php:173
+#: includes/pages/wpforms-gs-service-integration.php:174
 msgid ""
 "Follow these step-by-step instructions to create and configure your Google "
 "service account and securely connect it with WPForms."
@@ -2226,11 +2650,11 @@ msgstr ""
 "Segui queste istruzioni passo passo per creare e configurare il tuo account "
 "di servizio Google e collegarlo in modo sicuro a WPForms."
 
-#: includes/pages/wpforms-gs-service-integration.php:187
+#: includes/pages/wpforms-gs-service-integration.php:188
 msgid "Step-1 Open Google Cloud > Service Accounts"
 msgstr "Passo-1 Apri Google Cloud > Account di servizio"
 
-#: includes/pages/wpforms-gs-service-integration.php:188
+#: includes/pages/wpforms-gs-service-integration.php:189
 msgid ""
 "Open your Google Cloud project and go to IAM & Admin > Service Accounts to "
 "manage service identities."
@@ -2238,15 +2662,15 @@ msgstr ""
 "Apri il tuo progetto Google Cloud e vai su IAM e Admin > Account di servizio "
 "per gestire le identità di servizio."
 
-#: includes/pages/wpforms-gs-service-integration.php:190
+#: includes/pages/wpforms-gs-service-integration.php:191
 msgid "Navigate to Service Accounts"
 msgstr "Naviga verso Account di servizio"
 
-#: includes/pages/wpforms-gs-service-integration.php:194
+#: includes/pages/wpforms-gs-service-integration.php:195
 msgid "Step-2 Create a New Service Account"
 msgstr "Passo-2 Crea un nuovo account di servizio"
 
-#: includes/pages/wpforms-gs-service-integration.php:195
+#: includes/pages/wpforms-gs-service-integration.php:196
 msgid ""
 "Click Create Service Account and enter a meaningful name like ex. WPForms "
 "GSheet."
@@ -2254,27 +2678,27 @@ msgstr ""
 "Fai clic su Crea account di servizio e inserisci un nome significativo, ad "
 "esempio WPForms GSheet."
 
-#: includes/pages/wpforms-gs-service-integration.php:197
+#: includes/pages/wpforms-gs-service-integration.php:198
 msgid "Create a Service Account"
 msgstr "Crea un account di servizio"
 
-#: includes/pages/wpforms-gs-service-integration.php:201
+#: includes/pages/wpforms-gs-service-integration.php:202
 msgid "Step-3 Fill Service Account Details"
 msgstr "Passo-3 Compila i dettagli dell'account di servizio"
 
-#: includes/pages/wpforms-gs-service-integration.php:202
+#: includes/pages/wpforms-gs-service-integration.php:203
 msgid "Add Service Account Name & ID"
 msgstr "Aggiungi nome e ID dell'account di servizio"
 
-#: includes/pages/wpforms-gs-service-integration.php:204
+#: includes/pages/wpforms-gs-service-integration.php:205
 msgid "Google Console"
 msgstr "Google Console"
 
-#: includes/pages/wpforms-gs-service-integration.php:208
+#: includes/pages/wpforms-gs-service-integration.php:209
 msgid "Step-4 Open Service Account Keys Section"
 msgstr "Passo-4 Apri la sezione Chiavi dell'account di servizio"
 
-#: includes/pages/wpforms-gs-service-integration.php:209
+#: includes/pages/wpforms-gs-service-integration.php:210
 msgid ""
 "Open the created service account and switch to the Keys tab to generate "
 "credentials."
@@ -2282,29 +2706,29 @@ msgstr ""
 "Apri l'account di servizio creato e passa alla scheda Chiavi per generare le "
 "credenziali."
 
-#: includes/pages/wpforms-gs-service-integration.php:211
+#: includes/pages/wpforms-gs-service-integration.php:212
 msgid "Go to Service Account → Keys"
 msgstr "Vai a Account di servizio → Chiavi"
 
-#: includes/pages/wpforms-gs-service-integration.php:215
+#: includes/pages/wpforms-gs-service-integration.php:216
 msgid "Step-5 Download JSON Key File"
 msgstr "Passo-5 Scarica il file chiave JSON"
 
-#: includes/pages/wpforms-gs-service-integration.php:216
+#: includes/pages/wpforms-gs-service-integration.php:217
 msgid "Select JSON format and download the key file securely to your computer."
 msgstr ""
 "Seleziona il formato JSON e scarica il file chiave in modo sicuro sul tuo "
 "computer."
 
-#: includes/pages/wpforms-gs-service-integration.php:218
+#: includes/pages/wpforms-gs-service-integration.php:219
 msgid "Download JSON Key File"
 msgstr "Scarica il file chiave JSON"
 
-#: includes/pages/wpforms-gs-service-integration.php:222
+#: includes/pages/wpforms-gs-service-integration.php:223
 msgid "Step-6 Upload JSON Key in WPForms"
 msgstr "Passo 6: carica la chiave JSON in WPForms"
 
-#: includes/pages/wpforms-gs-service-integration.php:223
+#: includes/pages/wpforms-gs-service-integration.php:224
 msgid ""
 "Upload or paste the downloaded JSON key into the field on the left to "
 "complete setup."
@@ -2312,15 +2736,15 @@ msgstr ""
 "Carica o incolla la chiave JSON scaricata nel campo a sinistra per "
 "completare la configurazione."
 
-#: includes/pages/wpforms-gs-service-integration.php:225
+#: includes/pages/wpforms-gs-service-integration.php:226
 msgid "Check our detailed guideline"
 msgstr "Controlla la nostra guida dettagliata"
 
-#: includes/pages/wpforms-gs-service-integration.php:265
+#: includes/pages/wpforms-gs-service-integration.php:267
 msgid "How to Connect Google Sheets"
 msgstr "Come connettere Google Sheets"
 
-#: includes/pages/wpforms-gs-service-integration.php:268
+#: includes/pages/wpforms-gs-service-integration.php:270
 msgid ""
 "This guide shows how to share your Google Sheet with the connected service "
 "account and grant editor access for seamless synchronization."
@@ -2329,53 +2753,69 @@ msgstr ""
 "servizio connesso e concedere accesso da editor per una sincronizzazione "
 "senza problemi."
 
-#: includes/pages/wpforms-gs-service-integration.php:272
+#: includes/pages/wpforms-gs-service-integration.php:274
 msgid "Share sheet with service account"
 msgstr "Condividi il foglio con l'account di servizio"
 
+#. translators: %s: Google account email.
+#: includes/pages/wpforms-gs-service-integration.php:301
+#, php-format
+msgid ""
+"Currently connected as %s. Note this account, you will need to sign in with "
+"it again."
+msgstr ""
+"Attualmente connesso come %s. Prendi nota di questo account, dovrai accedere "
+"di nuovo con esso."
+
 #: includes/pages/wpforms-gs-settings.php:24
-#: includes/pages/wpforms-gs-settings.php:424
+#: includes/pages/wpforms-gs-settings.php:426
 msgid "Dashboard"
 msgstr "Dashboard"
 
 #: includes/pages/wpforms-gs-settings.php:26
-#: includes/pages/wpforms-gs-settings.php:425
+#: includes/pages/wpforms-gs-settings.php:427
 msgid "Integration"
 msgstr "Integrazione"
 
 #: includes/pages/wpforms-gs-settings.php:28
-#: includes/pages/wpforms-gs-settings.php:426
+#: includes/pages/wpforms-gs-settings.php:428
 msgid "Form Settings"
 msgstr "Impostazioni del modulo"
 
 #: includes/pages/wpforms-gs-settings.php:32
-#: includes/pages/wpforms-gs-settings.php:430
+#: includes/pages/wpforms-gs-settings.php:433
 msgid "Extensions"
 msgstr "Estensioni"
 
 #: includes/pages/wpforms-gs-settings.php:34
-#: includes/pages/wpforms-gs-settings.php:429
+#: includes/pages/wpforms-gs-settings.php:431
 msgid "WPForms Database"
 msgstr "Database di WPForms"
 
 #: includes/pages/wpforms-gs-settings.php:36
-#: includes/pages/wpforms-gs-settings.php:428
+#: includes/pages/wpforms-gs-settings.php:430
 msgid "System Status"
 msgstr "Stato del Sistema"
 
-#: includes/pages/wpforms-gs-settings.php:52
-#: includes/pages/wpforms-gs-settings.php:401 includes/wpforms-panel.php:621
-#: includes/wpforms-panel.php:1944
+#: includes/pages/wpforms-gs-settings.php:54
+#: includes/pages/wpforms-gs-settings.php:403 includes/wpforms-panel.php:621
+#: includes/wpforms-panel.php:1989
 msgid "Existing"
 msgstr "Esistente"
 
-#: includes/pages/wpforms-gs-settings.php:57
-#: includes/pages/wpforms-gs-settings.php:406 includes/wpforms-panel.php:629
-#: includes/wpforms-panel.php:1946
+#: includes/pages/wpforms-gs-settings.php:59
+#: includes/pages/wpforms-gs-settings.php:408 includes/wpforms-panel.php:629
+#: includes/wpforms-panel.php:1991
 msgid "Service"
 msgstr "Servizio"
 
-#: includes/pages/wpforms-gs-settings.php:132
+#: includes/pages/wpforms-gs-settings.php:75
+#: includes/pages/wpforms-gs-settings.php:412 includes/wpforms-panel.php:645
+#: includes/wpforms-panel.php:1993
+msgid "Auth Required"
+msgstr "Autenticazione richiesta"
+
+#: includes/pages/wpforms-gs-settings.php:134
 msgid ""
 "You`re using GSheetConnector for WPForms Lite. To unlock more features "
 "consider "
@@ -2383,15 +2823,11 @@ msgstr ""
 "Stai usando GSheetConnector for WPForms Lite. Per sbloccare altre "
 "funzionalità, considera "
 
-#: includes/pages/wpforms-gs-settings.php:132
+#: includes/pages/wpforms-gs-settings.php:134
 msgid "upgrading to Pro"
 msgstr "l'aggiornamento a Pro"
 
-#: includes/pages/wpforms-gs-settings.php:159
-msgid "Your connection has expired or hasn’t been set up yet."
-msgstr "La tua connessione è scaduta o non è stata ancora configurata."
-
-#: includes/pages/wpforms-gs-settings.php:163
+#: includes/pages/wpforms-gs-settings.php:165
 msgid ""
 "Please reauthenticate with your google account to continue syncing data "
 "without interruptions."
@@ -2399,19 +2835,11 @@ msgstr ""
 "Per favore, ri-autenticati con il tuo account Google per continuare a "
 "sincronizzare i dati senza interruzioni."
 
-#: includes/pages/wpforms-gs-settings.php:170
-msgid "Authenticate Now"
-msgstr "Autenticati ora"
-
-#: includes/pages/wpforms-gs-settings.php:176
-msgid "Learn How"
-msgstr "Scopri come"
-
-#: includes/pages/wpforms-gs-settings.php:194
+#: includes/pages/wpforms-gs-settings.php:196
 msgid "Enjoying the Plugin?"
 msgstr "Ti piace il plugin?"
 
-#: includes/pages/wpforms-gs-settings.php:198
+#: includes/pages/wpforms-gs-settings.php:200
 msgid ""
 "If you are enjoying the plugin, please consider leaving a 5-star review. "
 "Your support helps us improve and grow."
@@ -2419,45 +2847,45 @@ msgstr ""
 "Se ti piace il plugin, ti preghiamo di considerare di lasciare una "
 "recensione a 5 stelle. Il tuo supporto ci aiuta a migliorare e crescere."
 
-#: includes/pages/wpforms-gs-settings.php:205
+#: includes/pages/wpforms-gs-settings.php:207
 msgid "Ok, you deserve it!"
 msgstr "Ok, te lo meriti!"
 
-#: includes/pages/wpforms-gs-settings.php:209
+#: includes/pages/wpforms-gs-settings.php:211
 msgid "I already did"
 msgstr "L'ho già fatto"
 
-#: includes/pages/wpforms-gs-settings.php:215
+#: includes/pages/wpforms-gs-settings.php:217
 msgid "I need help"
 msgstr "Ho bisogno di aiuto"
 
-#: includes/pages/wpforms-gs-settings.php:220
-#: includes/pages/wpforms-gs-settings.php:296
+#: includes/pages/wpforms-gs-settings.php:222
+#: includes/pages/wpforms-gs-settings.php:298
 msgid "Maybe Later"
 msgstr "Forse più tardi"
 
-#: includes/pages/wpforms-gs-settings.php:238
+#: includes/pages/wpforms-gs-settings.php:240
 msgid " Enhance Your Setup"
 msgstr " Migliora la tua configurazione"
 
-#: includes/pages/wpforms-gs-settings.php:242
+#: includes/pages/wpforms-gs-settings.php:244
 msgid "Extend your workflow with our add-ons."
 msgstr "Estendi il tuo flusso di lavoro con i nostri componenti aggiuntivi."
 
-#: includes/pages/wpforms-gs-settings.php:245
+#: includes/pages/wpforms-gs-settings.php:247
 msgid "Discover tools that integrate seamlessly and help you get more done."
 msgstr ""
 "Scopri strumenti che si integrano perfettamente e ti aiutano a fare di più."
 
-#: includes/pages/wpforms-gs-settings.php:253
+#: includes/pages/wpforms-gs-settings.php:255
 msgid "View Details"
 msgstr "Visualizza dettagli"
 
-#: includes/pages/wpforms-gs-settings.php:273
+#: includes/pages/wpforms-gs-settings.php:275
 msgid "Unlock Advance Features of WPForms Pro version 🚀"
 msgstr "Sblocca le funzionalità avanzate della versione Pro di WPForms 🚀"
 
-#: includes/pages/wpforms-gs-settings.php:277
+#: includes/pages/wpforms-gs-settings.php:279
 msgid ""
 "Use advanced features like Manual Authentication and automatic field "
 "mapping, no need to create columns in Google Sheets manually."
@@ -2466,7 +2894,7 @@ msgstr ""
 "automatica dei campi, senza bisogno di creare colonne in Google Sheets "
 "manualmente."
 
-#: includes/pages/wpforms-gs-settings.php:280
+#: includes/pages/wpforms-gs-settings.php:282
 msgid ""
 "Choose only the fields you need with simple toggles, use advanced tags, sync "
 "past form entries, and get priority support."
@@ -2475,23 +2903,27 @@ msgstr ""
 "avanzati, sincronizza le voci di moduli passati e ottieni supporto "
 "prioritario."
 
-#: includes/pages/wpforms-gs-settings.php:287
+#: includes/pages/wpforms-gs-settings.php:289
 msgid "View License Types"
 msgstr "Visualizza Tipi di Licenza"
 
-#: includes/pages/wpforms-gs-settings.php:292
+#: includes/pages/wpforms-gs-settings.php:294
 msgid "Compare Features"
 msgstr "Confronta Funzionalità"
 
-#: includes/pages/wpforms-gs-settings.php:337
+#: includes/pages/wpforms-gs-settings.php:339
 msgid "v"
 msgstr "v"
 
-#: includes/pages/wpforms-gs-settings.php:496
+#: includes/pages/wpforms-gs-settings.php:379
+msgid "Google Sheet"
+msgstr "Google Sheet"
+
+#: includes/pages/wpforms-gs-settings.php:503
 msgid "Advanced Tools for Easy Spreadsheet Control"
 msgstr "Strumenti Avanzati per un Controllo Facile del Foglio di Calcolo"
 
-#: includes/pages/wpforms-gs-settings.php:497
+#: includes/pages/wpforms-gs-settings.php:504
 msgid ""
 "Improve your sheet management with smart automation and flexible "
 "customization features."
@@ -2532,11 +2964,15 @@ msgstr "Permesso di Google Sheet"
 msgid "Active Plugins"
 msgstr "Plugin attivi"
 
-#: includes/pages/wpforms-integrate-system-info.php:661
+#: includes/pages/wpforms-integrate-system-info.php:358
+msgid "No inactive plugins"
+msgstr "Nessun plugin inattivo"
+
+#: includes/pages/wpforms-integrate-system-info.php:700
 msgid "Debug Log"
 msgstr "Registro di Debug"
 
-#: includes/pages/wpforms-integrate-system-info.php:686
+#: includes/pages/wpforms-integrate-system-info.php:725
 msgid "copied successfully"
 msgstr "copiato con successo"
 
@@ -2779,7 +3215,7 @@ msgstr "Rinomina le intestazioni delle colonne"
 msgid "Select specific fields to sync"
 msgstr "Seleziona campi specifici da sincronizzare"
 
-#: includes/wpforms-panel.php:1252 includes/wpforms-panel.php:1758
+#: includes/wpforms-panel.php:1252 includes/wpforms-panel.php:1781
 msgid "Conditional Logic"
 msgstr "Logica Condizionale"
 
@@ -2811,7 +3247,7 @@ msgstr "Supporta più condizioni"
 msgid "Improve accuracy and reduce extra data"
 msgstr "Migliora l'accuratezza e riduci i dati extra"
 
-#: includes/wpforms-panel.php:1271
+#: includes/wpforms-panel.php:1271 includes/wpforms-panel.php:1444
 msgid "Header Settings"
 msgstr "Impostazioni intestazione"
 
@@ -2887,27 +3323,51 @@ msgstr "Smart Tags"
 msgid "Insert dynamic values from your forms"
 msgstr "Inserisci valori dinamici dai tuoi moduli"
 
-#: includes/wpforms-panel.php:1424
+#: includes/wpforms-panel.php:1427
+msgid "Column Behavior"
+msgstr "Comportamento della Colonna"
+
+#: includes/wpforms-panel.php:1434
+msgid "Freeze Column "
+msgstr "Blocca Colonna "
+
+#: includes/wpforms-panel.php:1436
+msgid ""
+"Enable this option to freeze the first column in your connected Google Sheet "
+"so it stays visible while scrolling horizontally."
+msgstr ""
+"Abilita questa opzione per bloccare la prima colonna nel tuo Google Sheet "
+"connesso in modo che rimanga visibile mentre scorri orizzontalmente."
+
+#: includes/wpforms-panel.php:1445
+msgid ""
+"Customize the appearance and behavior of your sheet headers and rows for "
+"better readability and organization."
+msgstr ""
+"Personalizza l'aspetto e il comportamento delle intestazioni e delle righe "
+"del tuo foglio per una migliore leggibilità e organizzazione."
+
+#: includes/wpforms-panel.php:1447
 msgid "Header Behavior"
 msgstr "Comportamento intestazione"
 
-#: includes/wpforms-panel.php:1431
+#: includes/wpforms-panel.php:1454
 msgid "Freeze Header "
 msgstr "Blocca intestazione "
 
-#: includes/wpforms-panel.php:1433
+#: includes/wpforms-panel.php:1456
 msgid "if you want to freeze first row considered as header."
 msgstr "se vuoi bloccare la prima riga considerata come intestazione."
 
-#: includes/wpforms-panel.php:1440
+#: includes/wpforms-panel.php:1463
 msgid "Header and Rows Style"
 msgstr "Stile dell'intestazione e delle righe"
 
-#: includes/wpforms-panel.php:1449
+#: includes/wpforms-panel.php:1472
 msgid "Alternate Colors "
 msgstr "Colori alternati "
 
-#: includes/wpforms-panel.php:1451
+#: includes/wpforms-panel.php:1474
 msgid ""
 "Control background colors of odd even rows as well as background color of "
 "header row."
@@ -2915,71 +3375,71 @@ msgstr ""
 "Controlla i colori di sfondo delle righe dispari e pari, così come il colore "
 "di sfondo della riga di intestazione."
 
-#: includes/wpforms-panel.php:1465
+#: includes/wpforms-panel.php:1488
 msgid "Header Color"
 msgstr "Colore Intestazione"
 
-#: includes/wpforms-panel.php:1481
+#: includes/wpforms-panel.php:1504
 msgid "Odd Color"
 msgstr "Colore Dispari"
 
-#: includes/wpforms-panel.php:1497
+#: includes/wpforms-panel.php:1520
 msgid "Even Color"
 msgstr "Colore Pari"
 
-#: includes/wpforms-panel.php:1514
+#: includes/wpforms-panel.php:1537
 msgid "Header Appearance"
 msgstr "Aspetto dell'intestazione"
 
-#: includes/wpforms-panel.php:1520
+#: includes/wpforms-panel.php:1543
 msgid "Header - Font Settings "
 msgstr "Intestazione - Impostazioni carattere "
 
-#: includes/wpforms-panel.php:1522
+#: includes/wpforms-panel.php:1545
 msgid "Control Header setting"
 msgstr "Controlla le impostazioni dell'intestazione"
 
-#: includes/wpforms-panel.php:1537 includes/wpforms-panel.php:1649
+#: includes/wpforms-panel.php:1560 includes/wpforms-panel.php:1672
 msgid "Font Size"
 msgstr "Dimensione del carattere"
 
-#: includes/wpforms-panel.php:1556 includes/wpforms-panel.php:1667
+#: includes/wpforms-panel.php:1579 includes/wpforms-panel.php:1690
 msgid "Font Style"
 msgstr "Stile del carattere"
 
-#: includes/wpforms-panel.php:1569 includes/wpforms-panel.php:1679
+#: includes/wpforms-panel.php:1592 includes/wpforms-panel.php:1702
 msgid "Bold"
 msgstr "Grassetto"
 
-#: includes/wpforms-panel.php:1582 includes/wpforms-panel.php:1691
+#: includes/wpforms-panel.php:1605 includes/wpforms-panel.php:1714
 msgid "Italic"
 msgstr "Corsivo"
 
-#: includes/wpforms-panel.php:1596 includes/wpforms-panel.php:1704
+#: includes/wpforms-panel.php:1619 includes/wpforms-panel.php:1727
 msgid "Normal"
 msgstr "Normale"
 
-#: includes/wpforms-panel.php:1611 includes/wpforms-panel.php:1718
+#: includes/wpforms-panel.php:1634 includes/wpforms-panel.php:1741
 msgid "Font Color"
 msgstr "Colore del carattere"
 
-#: includes/wpforms-panel.php:1626
+#: includes/wpforms-panel.php:1649
 msgid "Row Appearance"
 msgstr "Aspetto della riga"
 
-#: includes/wpforms-panel.php:1632
+#: includes/wpforms-panel.php:1655
 msgid "Row - Font Settings "
 msgstr "Riga - Impostazioni carattere "
 
-#: includes/wpforms-panel.php:1634
+#: includes/wpforms-panel.php:1657
 msgid "Control row setting"
 msgstr "Controlla le impostazioni della riga"
 
-#: includes/wpforms-panel.php:1740
+#: includes/wpforms-panel.php:1763
 msgid "Sort Sheet "
 msgstr "Ordina foglio "
 
-#: includes/wpforms-panel.php:1745
+#: includes/wpforms-panel.php:1768
 msgid ""
 "Set up this field if you want data to be sorted automatically upon the "
 "submission based on column."
@@ -2987,23 +3447,15 @@ msgstr ""
 "Imposta questo campo se desideri che i dati vengano ordinati automaticamente "
 "al momento dell'invio in base alla colonna."
 
-#: includes/wpforms-panel.php:1764
+#: includes/wpforms-panel.php:1787
 msgid "Enable Conditional Logic "
 msgstr "Abilita logica condizionale "
 
-#: includes/wpforms-panel.php:1769
+#: includes/wpforms-panel.php:1792
 msgid "Enable Conditional Logic"
 msgstr "Abilita logica condizionale"
 
-#: includes/wpforms-panel.php:1850
-msgid "Sync to Google Sheet"
-msgstr "Sincronizza con Google Sheet"
-
-#: includes/wpforms-panel.php:1851
-msgid "Click here"
-msgstr "Clicca qui"
-
-#: includes/wpforms-panel.php:1852
+#: includes/wpforms-panel.php:1854
 msgid ""
 "Click here to sync all the entries to the above selected Google Sheet. Make "
 "sure it will add all the form entries filled till now. If find duplicate "
@@ -3015,46 +3467,132 @@ msgstr ""
 "Se trovi duplicati, rimuovili manualmente oppure seleziona il nuovo foglio "
 "di calcolo o una nuova scheda nello stesso foglio."
 
-#: includes/wpforms-panel.php:1869
+#: includes/wpforms-panel.php:1857
+msgid "Google Sheets Data Sync"
+msgstr "Sincronizzazione dati Google Sheets"
+
+#: includes/wpforms-panel.php:1858
+msgid ""
+"Easily sync past form submissions to your connected Google Sheet. Choose a "
+"date range and ensure your spreadsheet stays complete and up to date."
+msgstr ""
+"Sincronizza facilmente le precedenti sottomissioni del modulo con il tuo "
+"Google Sheet connesso. Scegli un intervallo di date e assicurati che il tuo "
+"foglio di calcolo rimanga completo e aggiornato."
+
+#: includes/wpforms-panel.php:1862
+msgid "Sync to Google Sheet"
+msgstr "Sincronizza con Google Sheet"
+
+#: includes/wpforms-panel.php:1862
+msgid "Click Here"
+msgstr "Clicca Qui"
+
+#: includes/wpforms-panel.php:1867
 msgid "From Date"
 msgstr "Data Inizio"
 
-#: includes/wpforms-panel.php:1874
+#: includes/wpforms-panel.php:1869
 msgid "To Date"
 msgstr "Data Fine"
 
-#: includes/wpforms-panel.php:1881
+#: includes/wpforms-panel.php:1876
 msgid "Sync All Entries with this feed"
 msgstr "Sincronizza tutte le voci con questo feed"
 
-#: includes/wpforms-panel.php:1952
+#. translators: %d: number of entries
+#: includes/wpforms-panel.php:1881
+#, php-format
+msgid "Entries available to sync: %d"
+msgstr "Voci disponibili per la sincronizzazione: %d"
+
+#: includes/wpforms-panel.php:1883
+msgid "Add missing entries only"
+msgstr "Aggiungi solo voci mancanti"
+
+#: includes/wpforms-panel.php:1884
+msgid "Clear this sheet tab and sync all again (keeps the header row)"
+msgstr ""
+"Pulisci questo tab del foglio e sincronizza tutto di nuovo (mantiene la riga "
+"dell'intestazione)"
+
+#: includes/wpforms-panel.php:1898
+msgid "Cron Schedule"
+msgstr "Pianificazione Cron"
+
+#: includes/wpforms-panel.php:1899
+msgid ""
+"Automatically send entries that are missing from your connected Google Sheet "
+"in the background, so you do not have to click Sync manually."
+msgstr ""
+"Invia automaticamente le voci mancanti dal tuo Google Sheet connesso in "
+"background, così non devi cliccare su Sincronizza manualmente."
+
+#: includes/wpforms-panel.php:1907
+msgid "Enable Cron Schedule"
+msgstr "Abilita Cron Schedule"
+
+#: includes/wpforms-panel.php:1910
+msgid ""
+"Enable automatic background sync to insert any entries that failed to reach "
+"your connected Google Sheet, without clicking Sync manually."
+msgstr ""
+"Abilita la sincronizzazione automatica in background per inserire eventuali "
+"voci che non sono riuscite a raggiungere il tuo Google Sheet connesso, senza "
+"dover cliccare per sincronizzare manualmente."
+
+#: includes/wpforms-panel.php:1913
+msgid "Automatic Scheduling"
+msgstr "Pianificazione Automatica"
+
+#: includes/wpforms-panel.php:1914
+msgid "Not Scheduled"
+msgstr "Non Programmato"
+
+#: includes/wpforms-panel.php:1918
+msgid "Schedule Recurrence"
+msgstr "Ricorrenza Pianificata"
+
+#: includes/wpforms-panel.php:1919
+msgid "Every week on…"
+msgstr "Ogni settimana il…"
+
+#: includes/wpforms-panel.php:1920
+msgid "One time run at…"
+msgstr "Esecuzione unica il…"
+
+#: includes/wpforms-panel.php:1925
+msgid "Once Daily"
+msgstr "Una volta al giorno"
+
+#: includes/wpforms-panel.php:1997
 #, php-format
 msgid "GSheetConnector (%s)"
 msgstr "GSheetConnector (%s)"
 
-#: includes/wpforms-panel.php:1976
+#: includes/wpforms-panel.php:2021
 msgid "Enter a Feed Name"
 msgstr "Inserisci un nome per il feed"
 
-#: includes/wpforms-panel.php:1978
+#: includes/wpforms-panel.php:2023
 msgid "You must provide a googlesheet name"
 msgstr "Devi fornire un nome per il foglio Google"
 
-#: includes/wpforms-panel.php:1979
+#: includes/wpforms-panel.php:2024
 msgid "To disable all wpgs_spreadsheets use the \"Webhooks\" dropdown setting."
 msgstr ""
 "Per disattivare tutti gli wpgs_spreadsheets, usa l'impostazione a discesa "
 "\"Webhooks\"."
 
-#: includes/wpforms-panel.php:1980
+#: includes/wpforms-panel.php:2025
 msgid "Are you sure that you want to delete this googlesheet?"
 msgstr "Sei sicuro di voler eliminare questo foglio Google?"
 
-#: includes/wpforms-panel.php:1981
+#: includes/wpforms-panel.php:2026
 msgid "Unnamed Googlesheet"
 msgstr "Foglio Google senza nome"
 
-#: includes/wpforms-panel.php:1982
+#: includes/wpforms-panel.php:2027
 msgid ""
 "Your form contains required Googlesheet settings that have not been "
 "configured. Please double-check and configure these settings to complete the "
@@ -3074,11 +3612,7 @@ msgstr "https://www.gsheetconnector.com/wpforms-google-sheet-connector-pro"
 
 #. Description of the plugin/theme
 msgid "Send your WPForms data to your Google Sheets spreadsheet."
-msgstr "Invia i dati di WPForms al tuo foglio di calcolo Google Sheets."
-
-#. Author of the plugin/theme
-msgid "GSheetConnector"
-msgstr "GSheetConnector"
+msgstr "Invia i tuoi dati WPForms al foglio di lavoro di Fogli Google."
 
 #. Author URI of the plugin/theme
 msgid "https://www.gsheetconnector.com/"

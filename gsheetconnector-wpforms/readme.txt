@@ -5,7 +5,7 @@ Tags: WPForms, WPForms Google Sheets, Google Sheets Integration, WPForms Google 
 Requires at least: 5.6
 Tested up to: 7.1
 Requires PHP: 7.4 
-Stable tag: 4.2.5
+Stable tag: 4.2.6
 License: GPLv2 or later
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
 
@@ -288,6 +288,13 @@ Enable **Debug Log** and **System Status** in the plugin settings to see detaile
 
 
 == Changelog ==
+
+= 4.2.6 (01-12-2026) =
+* Added: WPForms submissions chart to the Dashboard.
+* Added: GDPR and Privacy Policy tab.
+* Added: Inactive Plugins list in System Status.
+* Added: Global Notification for Google auth.
+* Fixed: Sites updated from an older version (such as 3.4.x) now get the entries table on update, so submissions are saved in the Database tab.
 
 = 4.2.5 (12-11-2026) =
 * Fixed: Fatal error "Call to undefined method WPForms\WPForms::is_pro()" on form submission with WPForms older than 1.7.3.

@@ -8,7 +8,7 @@
  * Requires PHP:      7.4
  * Author:            GSheetConnector
  * Author URI:        https://www.gsheetconnector.com/
- * Version:           4.2.5
+ * Version:           4.2.6
  * Text Domain:       gsheetconnector-wpforms
  * License:           GPLv2
  * License URI:       http://www.gnu.org/licenses/gpl-2.0.html
@@ -25,8 +25,8 @@ if (! defined('ABSPATH')) {
 // SECTION 1: CONSTANTS & BOOTSTRAP
 // ============================================================
 
-define('WPFORMS_GOOGLESHEET_VERSION',      '4.2.5');
-define('WPFORMS_GOOGLESHEET_DB_VERSION',   '4.2.5');
+define('WPFORMS_GOOGLESHEET_VERSION',      '4.2.6');
+define('WPFORMS_GOOGLESHEET_DB_VERSION',   '4.2.6');
 define('WPFORMS_GOOGLESHEET_ROOT',         dirname(__FILE__));
 define('WPFORMS_GOOGLESHEET_URL',          plugins_url('/', __FILE__));
 define('WPFORMS_GOOGLESHEET_BASE_FILE',    basename(dirname(__FILE__)) . '/gsheetconnector-wpforms.php');
@@ -59,7 +59,7 @@ if (! function_exists('is_plugin_active')) {
 }
 
 if (is_plugin_active('gsheetconnector-wpforms-pro/gsheetconnector-wpforms-pro.php')) {
-	define('GSCWPF_FREE_PAUSED_FOR_PRO', true); // 4.2.4: tells Pro that Free is paused.
+	define('GSCWPF_FREE_PAUSED_FOR_PRO', true);// phpcs:ignore WordPress.NamingConventions.PrefixAllGlobals.NonPrefixedConstantFound  // 4.2.4: tells Pro that Free is paused.
 	return;
 }
 
@@ -222,6 +222,17 @@ if (! class_exists('Wpform_gs_Connector_role_setting')) {
 	include WPFORMS_GOOGLESHEET_ROOT . '/includes/pages/gs-wpform-role-setting.php';
 }
 
+/* @since 4.2.6 Global "Authenticate with Google" admin notice. */
+if ($gsheetconnector_wpforms_activate_the_plugin) {
+	require_once WPFORMS_GOOGLESHEET_ROOT . '/includes/pages/gs-wpform-global-notices.php';
+}
+
+/* @since 4.2.6 GDPR & Privacy Policy notices (front end + admin tab AJAX). */
+if ($gsheetconnector_wpforms_activate_the_plugin) {
+	require_once WPFORMS_GOOGLESHEET_ROOT . '/includes/class-gscwpff-privacy.php';
+	new GSCWPFF_Privacy();
+}
+
 // ============================================================
 // SECTION 6: WPFORMS-LOADED CALLBACK
 // Heavy integration files are deferred until WPForms itself is
@@ -280,6 +291,7 @@ class WPforms_Gsheet_Connector_Init
 		/* AJAX handlers. */
 		add_action('wp_ajax_wp_clear_logs',       array($this, 'wp_clear_logs'));
 		add_action('wp_ajax_wp_clear_debug_logs', array($this, 'wp_clear_debug_logs'));
+		add_action('wp_ajax_gscwpff_dashboard_stats', array($this, 'dashboard_stats'));
 
 		/* Plugin list customisation. */
 		add_filter('plugin_action_links_' . WPFORMS_GOOGLESHEET_BASE_NAME, array($this, 'wpform_gs_connector_plugin_action_links'));
@@ -410,15 +422,23 @@ class WPforms_Gsheet_Connector_Init
 	public function run_on_upgrade()
 	{
 
-		$plugin_options = get_site_option('wpform_GS_info');
+		$installed_version = $this->get_installed_version();
 
-		if ($plugin_options['version'] <= '1.3') {
+		if ($installed_version <= '1.3') {
 			$this->upgrade_database_20();
 			$this->upgrade_database_21();
-		} elseif ($plugin_options['version'] === '3.4.25') {
+		} elseif ($installed_version === '3.4.25') {
 			$this->upgrade_database_21();
-		} elseif ($plugin_options['version'] === '4.0.4') {
+		} elseif ($installed_version === '4.0.4') {
 			$this->upgrade_database_22();
+		}
+
+		// @since 4.2.6 An update does not run activation: create the entries table if this site never got it.
+		if (empty($installed_version) || WPFORMS_GOOGLESHEET_VERSION !== $installed_version) {
+			$this->upgrade_database_22();
+			if (method_exists('Wpform_gs_Connector_Utility', 'maybe_upgrade_submissions_table')) {
+				Wpform_gs_Connector_Utility::maybe_upgrade_submissions_table();
+			}
 		}
 
 		update_site_option('wpform_GS_info', array(
@@ -430,6 +450,9 @@ class WPforms_Gsheet_Connector_Init
 		if (get_option('gs_wpforms_manual_setting') === false) {
 			update_option('gs_wpforms_manual_setting', 0);
 		}
+
+		 /** GDPR / Privacy Policy / "Powered by" settings (fresh install) */
+        $this->gscwpff_maybe_seed_privacy_settings();
 
 		/** Oauth Option value migrate function
 		 * wpforms_existing = 0
@@ -523,9 +546,7 @@ class WPforms_Gsheet_Connector_Init
 			return;
 		}
 
-		$plugin_options = get_site_option('wpform_GS_info');
-
-		if ($plugin_options['version'] === '2.0') {
+		if ($this->get_installed_version() === '2.0') {
 			delete_transient('wpform_gs_upgrade_redirect');
 			wp_safe_redirect('admin.php?page=wpform-google-sheet-config&tab=integration');
 		}
@@ -592,8 +613,8 @@ class WPforms_Gsheet_Connector_Init
 
 			add_submenu_page(
 				'wpforms-overview',
-				__('Google Sheet', 'gsheetconnector-wpforms'),
-				__('Google Sheet', 'gsheetconnector-wpforms'),
+				__('Google Sheets', 'gsheetconnector-wpforms'),
+				__('Google Sheets', 'gsheetconnector-wpforms'),
 				'manage_options',
 				'wpform-google-sheet-config',
 				array($this, 'wpforms_google_sheet_config')
@@ -739,6 +760,11 @@ class WPforms_Gsheet_Connector_Init
 		foreach ($css_files as $handle => $path) {
 			wp_enqueue_style($handle, WPFORMS_GOOGLESHEET_URL . $path, [], WPFORMS_GOOGLESHEET_VERSION, 'all');
 		}
+
+		/* @since 4.2.6 GDPR & Privacy Policy tab. */
+		if ($this->is_privacy_tab()) {
+			wp_enqueue_style('gscwpff-privacy-css', WPFORMS_GOOGLESHEET_URL . 'assets/css/gscwpff-privacy.css', [], WPFORMS_GOOGLESHEET_VERSION, 'all');
+		}
 	}
 
 	/**
@@ -773,6 +799,25 @@ class WPforms_Gsheet_Connector_Init
 			foreach ($page_scripts as $handle => $path) {
 				wp_enqueue_script($handle, WPFORMS_GOOGLESHEET_URL . $path, array('jquery'), WPFORMS_GOOGLESHEET_VERSION, true);
 			}
+
+			/* @since 4.2.6 Entries chart: Dashboard tab only. */
+			if ($this->is_dashboard_tab()) {
+				wp_enqueue_script('gscwpff-chartjs', WPFORMS_GOOGLESHEET_URL . 'assets/js/chart.umd.min.js', array(), '4.5.1', true);
+				wp_enqueue_script('gscwpff-entries-chart-js', WPFORMS_GOOGLESHEET_URL . 'assets/js/gscwpff-entries-chart.js', array('gscwpff-chartjs'), WPFORMS_GOOGLESHEET_VERSION, true);
+			}
+
+			/* @since 4.2.6 GDPR & Privacy Policy tab. */
+			if ($this->is_privacy_tab()) {
+				wp_enqueue_script('gscwpff-privacy-js', WPFORMS_GOOGLESHEET_URL . 'assets/js/gscwpff-privacy.js', array('jquery'), WPFORMS_GOOGLESHEET_VERSION, true);
+				wp_localize_script('gscwpff-privacy-js', 'gscwpffPrivacy', array(
+					'ajax_url' => admin_url('admin-ajax.php'),
+					'i18n'     => array(
+						'saved'         => esc_html__('Settings saved successfully.', 'gsheetconnector-wpforms'),
+						'error'         => esc_html__('Something went wrong. Please try again.', 'gsheetconnector-wpforms'),
+						'preview_error' => esc_html__('Unable to load form preview.', 'gsheetconnector-wpforms'),
+					),
+				));
+			}
 		}
 
 		/* Notice + add-on scripts: load on all admin pages. */
@@ -780,6 +825,40 @@ class WPforms_Gsheet_Connector_Init
 			wp_enqueue_script('wpform-gs-connector-notice-js', WPFORMS_GOOGLESHEET_URL . 'assets/js/wpforms-gs-connector-notice.js', [], WPFORMS_GOOGLESHEET_VERSION, true);
 			wp_enqueue_script('wpform-gs-connector-adds-js',  WPFORMS_GOOGLESHEET_URL . 'assets/js/wpform-gs-connector-adds.js',     [], WPFORMS_GOOGLESHEET_VERSION, true);
 		}
+	}
+
+	/**
+	 * Whether the plugin page is showing its Dashboard tab. Mirrors wpforms-gs-settings.php.
+	 *
+	 * @since 4.2.6
+	 * @return bool
+	 */
+	private function is_dashboard_tab()
+	{
+		// phpcs:disable WordPress.Security.NonceVerification.Recommended -- read-only tab check used to decide whether to enqueue assets, no state change.
+		if (isset($_GET['code'])) {
+			return false; // Google OAuth callback lands on the Integration tab.
+		}
+
+		return empty($_GET['tab']) || 'wpform-dashboard' === sanitize_text_field(wp_unslash($_GET['tab']));
+		// phpcs:enable WordPress.Security.NonceVerification.Recommended
+	}
+
+	/**
+	 * Whether the plugin page is showing its GDPR & Privacy Policy tab.
+	 *
+	 * @since 4.2.6
+	 * @return bool
+	 */
+	private function is_privacy_tab()
+	{
+		// phpcs:disable WordPress.Security.NonceVerification.Recommended -- read-only tab check used to decide whether to enqueue assets, no state change.
+		if (isset($_GET['code']) || ! isset($_GET['page'], $_GET['tab']) || 'wpform-google-sheet-config' !== $_GET['page']) {
+			return false;
+		}
+
+		return 'gdpr-privacy-policy' === sanitize_text_field(wp_unslash($_GET['tab']));
+		// phpcs:enable WordPress.Security.NonceVerification.Recommended
 	}
 
 	// --------------------------------------------------------
@@ -847,6 +926,18 @@ class WPforms_Gsheet_Connector_Init
 		wp_send_json_success();
 	}
 
+	/**
+	 * Entries Dashboard numbers for the selected form (Dashboard tab).
+	 * Callback for: wp_ajax_gscwpff_dashboard_stats
+	 *
+	 * @since 4.2.6
+	 */
+	public function dashboard_stats()
+	{
+		require_once WPFORMS_GOOGLESHEET_ROOT . '/includes/class-gscwpff-entries-chart.php';
+		GSCWPFF_Entries_Chart::ajax_stats();
+	}
+
 	// --------------------------------------------------------
 	// 7.9  PRIVATE HELPERS
 	// --------------------------------------------------------
@@ -886,6 +977,23 @@ class WPforms_Gsheet_Connector_Init
 		}
 
 		$this->$method_name();
+	}
+
+	/**
+	 * Returns the plugin version stored in the database.
+	 *
+	 * @return string Empty string when no version has been stored yet.
+	 */
+	private function get_installed_version()
+	{
+
+		$plugin_options = get_site_option('wpform_GS_info');
+
+		if (! is_array($plugin_options) || ! isset($plugin_options['version'])) {
+			return '';
+		}
+
+		return (string) $plugin_options['version'];
 	}
 
 	/**
@@ -954,7 +1062,11 @@ class WPforms_Gsheet_Connector_Init
 				update_option($option, $default_value);
 			}
 		}
+
+		 /** GDPR / Privacy Policy / "Powered by" settings (fresh install) */
+        $this->gscwpff_maybe_seed_privacy_settings();
 	}
+
 
 	/**
 	 * Deletes all per-site options and post-meta on uninstall.
@@ -979,6 +1091,11 @@ class WPforms_Gsheet_Connector_Init
 				delete_option($option);
 			}
 
+			// 4.2.6: the GDPR & Privacy Policy settings are shared with Pro, so keep them while Pro is installed.
+			if (! file_exists(WP_PLUGIN_DIR . '/gsheetconnector-wpforms-pro/gsheetconnector-wpforms-pro.php')) {
+				delete_option('gscwpfp_privacy_settings');
+			}
+
 			delete_post_meta_by_key('wpform_gs_settings');
 			delete_post_meta_by_key('wpform_gs_settings_new');
 		}
@@ -997,6 +1114,57 @@ class WPforms_Gsheet_Connector_Init
 
 		delete_site_option('wpform_GS_info');
 	}
+
+	/**
+     * Make sure the GDPR notice, Privacy Policy notice and "Powered by" credit
+     * settings exist for the current site. They start enabled.
+     *
+     * Runs on fresh install (run_for_site) and on upgrade (run_on_upgrade).
+     * Only missing pieces are filled in, so anything the admin already saved
+     * is kept, and the option shared with the Pro plugin is never overwritten.
+     *
+     * @since 3.0.1
+     */
+    private function gscwpff_maybe_seed_privacy_settings()
+    {
+        $defaults = array(
+            'privacy'  => array('enabled' => 1, 'text' => '', 'page_id' => 0),
+            'gdpr'     => array('enabled' => 1, 'text' => '', 'page_id' => 0),
+            'branding' => array('enabled' => 1, 'display' => 'visible', 'nofollow' => 1),
+        );
+
+        $saved = get_option('gscwpfp_privacy_settings', false);
+
+        if (false === $saved) {
+            add_option('gscwpfp_privacy_settings', $defaults);
+            return;
+        }
+
+        if (! is_array($saved)) {
+            $saved = array();
+        }
+
+        $merged  = $saved;
+        $changed = ! is_array(get_option('gscwpfp_privacy_settings'));
+
+        foreach ($defaults as $key => $default) {
+            if (! isset($saved[$key]) || ! is_array($saved[$key])) {
+                $merged[$key] = $default;
+                $changed      = true;
+                continue;
+            }
+            $with_defaults = wp_parse_args($saved[$key], $default);
+            if ($with_defaults !== $saved[$key]) {
+                $merged[$key] = $with_defaults;
+                $changed      = true;
+            }
+        }
+
+        if ($changed) {
+            update_option('gscwpfp_privacy_settings', $merged);
+        }
+    }
+
 }
 
 // ============================================================

@@ -149,7 +149,7 @@ class wpfgsc_googlesheet
     */
    public static function api_timeout()
    {
-      return max(5, (int) apply_filters('gscwpf_google_api_timeout', 20));
+      return max(5, (int) apply_filters('gscwpf_google_api_timeout', 20));// phpcs:ignore WordPress.NamingConventions.PrefixAllGlobals.NonPrefixedHooknameFound
    }
 
    /**

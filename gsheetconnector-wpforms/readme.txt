@@ -3,9 +3,9 @@ Contributors: westerndeal, abdullah17
 Author URL: https://www.gsheetconnector.com/
 Tags: WPForms, WPForms Google Sheets, Google Sheets Integration, WPForms Google Sheets Integration, Contact Form Google Sheets
 Requires at least: 5.6
-Tested up to: 7.1
+Tested up to: 7.2
 Requires PHP: 7.4 
-Stable tag: 4.2.6
+Stable tag: 4.2.7
 License: GPLv2 or later
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
 
@@ -50,7 +50,7 @@ Every form submission is automatically synced, allowing you to:
 
 Upgrade to **[WPForms Google Sheet Connector Pro](https://www.gsheetconnector.com/wpforms-google-sheet-connector-pro?wp-repo)** to unlock full automation and advanced control:
 
-➜ Custom Google API integration (OAuth & Service Account)  
+➜ Manual Client ID and Secret key Method 
 ➜ Create new Google Sheets directly from WordPress  
 ➜ Field-to-column mapping  
 ➜ Re-order or rename Google Sheet headers  
@@ -61,7 +61,7 @@ Upgrade to **[WPForms Google Sheet Connector Pro](https://www.gsheetconnector.co
 ➜ Multiple feeds per form  
 ➜ Date-based and filtered syncing  
 
-👉 Upgrade to Pro: https://www.gsheetconnector.com/wpforms-google-sheet-connector-pro/
+👉 Upgrade to Pro: [www.gsheetconnector.com/wpforms-google-sheet-connector-pro](https://www.gsheetconnector.com/wpforms-google-sheet-connector-pro/)
 
 **Trusted by 20,000+ active installations across FREE and PRO versions. Try WPForms Google Sheet Connector now and simplify your WPForms to Google Sheets workflow.**
 
@@ -91,11 +91,11 @@ GSheetConnector also offers Google Sheets integrations for other popular WordPre
 
 • **GSheetConnector for WooCommerce** – Sync WooCommerce orders, customers, and products with Google Sheets for real-time tracking. *(Free & Pro available)*
 
+• **GSheetConnector for WordPress Core** – Import and export WordPress posts and pages using Google Sheets. *(Free & Pro available)*
+
 • **GSheetConnector for Divi Forms** – Integrate Divi form submissions with Google Sheets. *(Pro version only)*
 
 • **GSheetConnector for Avada Forms** – Send Avada form entries to Google Sheets for centralized data handling. *(Pro version only)*
-
-• **GSheetConnector for WordPress Core** – Import and export WordPress posts and pages using Google Sheets. *(Pro version only)*
 
 [Explore our Google Sheets connector plugins and access free versions where available.](https://www.gsheetconnector.com/plugins/)
 
@@ -288,6 +288,11 @@ Enable **Debug Log** and **System Status** in the plugin settings to see detaile
 
 
 == Changelog ==
+
+= 4.2.7 (19-12-2026) =
+* Added: Webhook for custom integrations, messaging platforms, automation tools and CRM platforms (JSON and WordWrap Format). 
+* Added: Feed import/export.
+* Fixed: Security: the System Status "Clear Logs" action now requires a valid nonce and an administrator, so lower-role users can no longer empty debug.log. Added capability checks to the other log-clearing, notice and Database settings handlers.
 
 = 4.2.6 (01-12-2026) =
 * Added: WPForms submissions chart to the Dashboard.

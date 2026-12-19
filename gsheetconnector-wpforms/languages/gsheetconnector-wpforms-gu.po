@@ -1,0 +1,2973 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: WPForms GSheetConnector\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-19 14:40+0530\n"
+"PO-Revision-Date: 2026-12-19 14:52+0530\n"
+"Last-Translator: POForge <noreply@poforge.com>\n"
+"Language-Team: gu <noreply@poforge.com>\n"
+"Language: gu\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Generator: Poedit 3.9\n"
+
+msgid "WPForms Google Sheet Connector Add-on requires WPForms "
+msgstr "WPForms Google Sheet Connector Add-on ને WPForms "
+
+msgid " plugin to be installed and activated."
+msgstr " plugin ઇન્સ્ટોલ અને સક્રિય કરવું આવશ્યક છે."
+
+msgid "Google Sheets"
+msgstr "ગૂગલ શીટ્સ"
+
+msgid "GSheetConnector For WPForms"
+msgstr "GSheetConnector For WPForms"
+
+msgid "Settings"
+msgstr "સેટિંગ્સ"
+
+msgid "Upgrade to PRO"
+msgstr "PRO માં અપગ્રેડ કરો"
+
+msgid "View Documentation"
+msgstr "દસ્તાવેજીકરણ જુઓ"
+
+msgid "Docs"
+msgstr "દસ્તાવેજો"
+
+msgid "Get Support"
+msgstr "સહાય મેળવો"
+
+msgid "Support"
+msgstr "સમર્થન"
+
+msgid "Settings saved successfully."
+msgstr "સેટિંગ્સ સફળતાપૂર્વક સેવ કરવામાં આવ્યા."
+
+msgid "Something went wrong. Please try again."
+msgstr "કંઈક ખોટું થયું છે. કૃપા કરીને ફરી પ્રયાસ કરો."
+
+msgid "Unable to load form preview."
+msgstr "ફોર્મ પૂર્વાવલોકન લોડ કરવામાં અસમર્થ."
+
+msgid "You do not have permission to perform this action."
+msgstr "આ ક્રિયા કરવા માટે તમારી પાસે પરવાનગી નથી."
+
+msgid "Error Log"
+msgstr "ભૂલ લોગ"
+
+msgid ""
+"Error logs are saved in the database. Please clear them regularly to avoid "
+"increasing the database size."
+msgstr ""
+"ભૂલ લોગ્સ ડેટાબેસમાં સાચવવામાં આવ્યા છે. કૃપા કરીને ડેટાબેસના કદ વધારવા ટાળવા માટે નિયમિત રીતે "
+"તેમને સાફ કરો."
+
+msgid "Clear Logs"
+msgstr "લોગ્સ સાફ કરો"
+
+msgid "Download CSV"
+msgstr "CSV ડાઉનલોડ કરો"
+
+msgid "Copy Logs"
+msgstr "લોગ્સ નકલ કરો"
+
+msgid "Date"
+msgstr "તારીખ"
+
+msgid "Error ID"
+msgstr "ભૂલ ID"
+
+msgid "Code"
+msgstr "કોડ"
+
+msgid "Message"
+msgstr "સંદેશ"
+
+msgid "Details"
+msgstr "વિગતો"
+
+msgid "No logs found"
+msgstr "કોઈ લોગ્સ મળ્યા નથી"
+
+msgid "Permission denied."
+msgstr "પરવાનગી નકારી."
+
+msgid "Entries"
+msgstr " એન્ટ્રીઓ"
+
+msgid "Read"
+msgstr "વાંચો"
+
+msgid "Unread"
+msgstr "અવાંચિત"
+
+msgid "Total"
+msgstr "કુલ"
+
+msgid "Entries Dashboard"
+msgstr "એન્ટ્રી ડેશબોર્ડ"
+
+msgid ""
+"Track how your WPForms submissions are coming in and which ones still need "
+"attention."
+msgstr ""
+"તમારા WPForms સબમિશન્સ કેવી રીતે આવતી રહી છે તે ટેક કરવો અને કયા હજુનો ધ્યાનની જરૂર છે તે દેખવું."
+
+msgid "Form"
+msgstr "ફોર્મ"
+
+msgid "All Forms (%s)"
+msgstr "બધા ફોર્મ (%s)"
+
+msgid "Total Entries"
+msgstr "કુલ એન્ટ્રીઓ"
+
+msgid "New Today"
+msgstr "આજે નવા"
+
+msgid "Entries Over Time (Last 30 Days)"
+msgstr "સમય દરમિયાન એન્ટ્રીઓ (છેલ્લા 30 દિવસ)"
+
+msgid "Entries per day for the last 30 days"
+msgstr "છેલ્લા 30 દિવસોમાં એક દિવસમાં દાખલાં"
+
+msgid "Entries by Status"
+msgstr "તાજેતરના સ્થિતિ સાથેની એન્ટ્રીઓ"
+
+msgid "Read and unread entries"
+msgstr "વાંચેલ અને ન વંચાયેલ દાખલાં"
+
+msgid "View All Entries"
+msgstr "બધી એન્ટ્રીઓ જુઓ"
+
+msgid "(no title)"
+msgstr "(કોઈ શીર્ષક નહીં)"
+
+msgid "Privacy Policy"
+msgstr "ગોપનીયતા નીતિ"
+
+msgid "GSheetConnector Privacy Policy"
+msgstr "GSheetConnector ગોપનીયતા નીતિ"
+
+msgid "Contact Form Submissions and Google Sheets Integration"
+msgstr "સંપર્ક ફોર્મની રજૂઆત અને ગૂગલ શીટ્સનું интег્રેશન"
+
+msgid ""
+"When you submit an inquiry through our website's contact forms, we collect the "
+"personal information you provide, such as your name, email address, phone number, "
+"and message details, for the purpose of processing your submission, responding to "
+"your inquiry, and providing relevant support."
+msgstr ""
+"જ્યારે તમે અમારી વેબસાઈટના સંપર્ક ફોર્મ્સ મારફત પૂછપરછ દાખલ કરો છો, ત્યારે અમે તમારા દ્વારા提供 "
+"કરવામાં આવેલી વ્યક્તિગત માહિતી, જેમ કે તમારું નામ, ઇમેલ સરનામું, ફોન નંબર, અને સંદેશ વિગતો, તમારી "
+"રજૂઆતની પ્રક્રિયા, તમારી પૂછપરછના જવાબ આપવા, અને સંબંધિત સપોર્ટ પ્રદાન કરવા માટેના ઉદ્દેશ્યથી "
+"એકત્રિત કરીએ છીએ."
+
+msgid "Use of Third-Party Services"
+msgstr "તૃતીય પક્ષની સેવાઓનો ઉપયોગ"
+
+msgid ""
+"To manage and process form submissions, we may use the following third-party "
+"services:"
+msgstr ""
+"ફોર્મની રજૂઆતને સંચાલિત અને પ્રક્રિયા કરવા માટે, અમે નીચેની તૃતીય પક્ષોની સેવાઓનો ઉપયોગ કરી "
+"શકીએ છીએ:"
+
+msgid "Google Sheets (Google LLC):"
+msgstr "ગૂગલ શીટ્સ (ગૂગલ એલએલસી):"
+
+msgid ""
+"When a form is connected to Google Sheets, the submitted information may be "
+"transmitted to and stored in the connected Google spreadsheet. This allows us to "
+"organize submissions, manage inquiries, and follow up on requests. Google's "
+"handling of personal information is described in its"
+msgstr ""
+"જ્યારે કોઈ ફોર્મ ગૂગલ શીટ્સ સાથે કનેક્ટેડ હોય છે, ત્યારે રજૂ કરવામાં આવેલી માહિતી કનેક્ટેડ ગૂગલ "
+"સ્પ્રેડશીટમાં મોકલાઈ શકે છે અને સંગ્રહિત થઈ શકે છે. આ અમને રજૂઆતોને આયોજન કરવા, પૂછપરછોને સંચાલિત "
+"કરવા, અને અરજીઓને ફોલો અપ કરવામાં મદદ કરે છે. ગૂગલ દ્વારા વ્યક્તિગત માહિતીનું હકાશંડો તેની"
+
+msgid "GSheetConnector:"
+msgstr "GSheetConnector:"
+
+msgid ""
+"We use GSheetConnector to integrate supported website forms with Google Sheets. "
+"The integration facilitates the transfer of form submission data between the "
+"website and the connected Google services. For more information about "
+"GSheetConnector's data handling practices, please review the"
+msgstr ""
+"અમે GSheetConnector નો ઉપયોગ કરીએ છીએ જે સપોર્ટેડ વેબસાઇટના ફોર્મને ગૂગલ શીટ્સ સાથે સંકલિત "
+"કરવા માટે. આ સંકલન વેબસાઇટ અને કનેક્ટ થયેલ ગૂગલ સેવાઓ વચ્ચે ફોર્મ સબમિશન ડેટાનું સ્થળાંતરણ સુલભ બનાવે "
+"છે. GSheetConnector ની ડેટા હેન્ડલિંગ પ્રસ્તુત કરે છે, કૃપા કરી સંક્ષિપ્ત કરો."
+
+msgid "Data Sharing and Retention"
+msgstr "ડેટા વહેંચાણ અને ઝેર"
+
+msgid ""
+"We do not sell personal information collected through our contact forms. Access to "
+"submitted information is limited to authorized personnel and service providers as "
+"necessary for the purposes described in this policy."
+msgstr ""
+"અમે અમારા સંપર્કના ફોર્મ દ્વારા એકત્રિત કરવામાં આવેલી વ્યક્તિગત માહિતી વેચતા નથી. રજૂ કરવામાં "
+"આવેલી માહિતીનો પ્રવેશ કেবল સત્તાધિકારિત વ્યક્તિઓ અને સેવા પ્રદાતાઓ સુધી મર્યાદિત છે જેમની જરૂર "
+"હોય ત્યારે આ નીતિમાં વર્ણવાયેલા ઉદ્દેશ્યો માટે."
+
+msgid ""
+"We retain personal information only for as long as reasonably necessary to fulfill "
+"the purpose for which it was collected, provide support, maintain relevant "
+"records, or comply with applicable legal obligations. When the information is no "
+"longer required, we take appropriate steps to delete it, subject to applicable "
+"retention requirements."
+msgstr ""
+"અમે વ્યક્તિગત માહિતી માત્ર એટલોક જ સમયથી રાખીએ છીએ જેટલો સમય તે એકત્રિત કરવામાં આવ્યું હતું, જે "
+"ઉદ્દેશ્ય દરેક પૂરી પાડવામાં આવતા ટેકનિકલ સહાય, સંબંધિત રેકોર્ડ જાળવવા, અથવા લાગુ પડતા કાનૂની "
+"ફરજીઓ સાથે છે. જ્યારે માહિતીની ఇప్పી જરૂર નથી ત્યારે અમે તેને માટી ધરાવીએ છીએ, લાગુ પડતા રાહત "
+"જરૂરિયાતો મુજબ."
+
+msgid "Your Privacy Rights"
+msgstr "તમારા ગોપનીયતા અધિકારો"
+
+msgid ""
+"Depending on your location and applicable data protection laws, you may have the "
+"right to request access to, correction of, or deletion of your personal "
+"information, or to object to or restrict certain processing activities. To "
+"exercise applicable rights or ask questions about how your information is handled, "
+"please contact us using the contact details provided on this website."
+msgstr ""
+"તમારા સ્થાન અને લાગુ પડતા ડેટા સંરક્ષણ કાયદાઓની આધાર પર, તમારે તમારી વ્યક્તિગત માહિતીની "
+"પ્રવેશ, દુરસ્તી, અથવા કાઢવાના અધિકાર માટે વિનંતી કરવાની અધિકાર હોઈ શકે છે, અથવા કેટલીક "
+"પ્રક્રિયાના પ્રવૃત્તિઓને વિરોધ કરવા કે મર્યાદિત કરવા માટે. લાગુ પડતા અધિકારોનો ઉપયોગ કરવા "
+"અથવા તમારી માહિતી કેવી રીતે കൈલ કરવામાં આવે તે અંગે પ્રશ્નો પૂછવા માટે, કૃપા કરીને અમારી સાથે "
+"સંપર્ક કરો જે આ વેબસાઈટ પર આપવામાં અમારો સંપર્ક વિગતોનો ઉપયોગ કરો."
+
+msgid ""
+"Your form submission will be securely sent to and stored in Google Sheets to help "
+"us process your request and respond to your inquiry."
+msgstr ""
+"તમારો ફોર્મ સબમિશન સુરક્ષિત રીતે ગૂગલ શીટ્સમાં મોકલવામાં આવશે અને સંગ્રહિત થશે જેથી અમે તમારી "
+"અરજીને પ્રક્રિયા કરી શકીએ અને તમારી જાણીતી માહિતીનો જવાબ આપી શકીએ."
+
+msgid "Powered by"
+msgstr "શક્તિ વડે"
+
+msgid "Invalid form ID."
+msgstr "અયોગ્ય ફોર્મ ID."
+
+msgid "WPForms form not found."
+msgstr "WPForms ફોર્મ મળ્યા નથી."
+
+msgid "WPForms Database Manager"
+msgstr "WPForms Database Manager"
+
+msgid ""
+"Store and manage WPForms submissions securely inside your WordPress dashboard. "
+"Enable database storage to keep a backup of all form entries."
+msgstr ""
+"તમારા WordPress ડેશબોર્ડમાં WPForms સબમિશન્સને સુરક્ષિત રીતે સંગ્રહો અને સંચાલિત કરો. બધી ફોર્મ "
+"એન્ટ્રીઓની બેકઅપ રાખવા માટે ડેટાબેઝ સ્ટોરેજ સક્રિય કરો."
+
+msgid "Enable Database Storage"
+msgstr "ડેટાબેઝ સ્ટોરેજ સક્રિય કરો"
+
+msgid "Automatically save all form submissions to your WordPress database."
+msgstr "બધી ફોર્મ સબમિશન્સ આપમેળે તમારા WordPress ડેટાબેઝમાં સાચવો."
+
+msgid "Data Management Guidelines"
+msgstr "ડેટા મેનેજમેન્ટ માર્ગદર્શિકા"
+
+msgid "Enable storage before launching live forms"
+msgstr "લાઇવ ફોર્મ્સ શરૂ કરતાં પહેલાં સ્ટોરેજ સક્રિય કરો"
+
+msgid "Regularly remove spam entries to maintain performance"
+msgstr "પ્રદર્શન જાળવવા માટે નિયમિત રીતે સ્પામ એન્ટ્રીઓ દૂર કરો"
+
+msgid "Delete unused form data to reduce database load"
+msgstr "ડેટાબેઝ પરનો ભાર ઘટાડવા માટે અપ્રયોગમાં આવેલા ફોર્મ ડેટા કાઢી નાખો"
+
+msgid "Save Settings"
+msgstr "સેટિંગ્સ સાચવો"
+
+msgid "Back to Forms"
+msgstr "ફોર્મ્સ પર પાછા જાઓ"
+
+msgid "Want to send entries to Google Sheets?"
+msgstr "એન્ટ્રીઓને Google Sheetsમાં મોકલવા માંગો છો?"
+
+msgid ""
+"Export and sync your form submissions directly to Google Sheets to easily "
+"organize, filter, and manage your data in one place. Unlock this feature to "
+"simplify your workflow and access your entries anytime."
+msgstr ""
+"તમારા ફોર્મ સબમિશન્સને સીધા Google Sheetsમાં એક્સપોર્ટ અને સિંક કરો જેથી એક જ જગ્યાએ તમારા "
+"ડેટાને સરળતાથી ગોઠવી, ફિલ્ટર કરી અને મેનેજ કરી શકો. તમારા વર્કફ્લોને સરળ બનાવવા અને તમારી "
+"એન્ટ્રીઓ ક્યારે પણ ઍક્સેસ કરવા માટે આ સુવિધા અનલૉક કરો."
+
+msgid "Upgrade to Unlock"
+msgstr "અનલોક કરવા માટે અપગ્રેડ કરો"
+
+msgid "Want to download your form entries?"
+msgstr "શું તમે તમારી ફોર્મ એન્ટ્રીઓ ડાઉનલોડ કરવા માંગો છો?"
+
+msgid ""
+"Export your form entries as a CSV file and use them in Sheets. You can sort, "
+"filter, and manage everything more easily."
+msgstr ""
+"તમારી ફોર્મ એન્ટ્રીઓ CSV ફાઇલ તરીકે એક્સપોર્ટ કરો અને તેમને Sheetsમાં ઉપયોગ કરો. તમે બધું વધુ "
+"સરળતાથી સૉર્ટ, ફિલ્ટર અને મેનેજ કરી શકો છો."
+
+msgid "Back to Entries"
+msgstr "એન્ટ્રીઓ પર પાછા જાઓ"
+
+msgid "Entry not found."
+msgstr "એન્ટ્રી મળી નથી."
+
+msgid "Fields"
+msgstr "ફીલ્ડ્સ"
+
+msgid "Entry Details"
+msgstr "એન્ટ્રી વિગતો"
+
+msgid "Entry ID"
+msgstr "એન્ટ્રી ID"
+
+msgid "Submitted On"
+msgstr "સબમિટ કરેલ સમય"
+
+msgid "User Email"
+msgstr "વપરાશકર્તાનો ઈમેઇલ"
+
+msgid "Remote IP"
+msgstr "દૂરસ્થ IP"
+
+msgid "User Agent"
+msgstr "વપરાશકર્તા એજન્ટ"
+
+msgid "WPForms List"
+msgstr "WPForms યાદી"
+
+msgid ""
+"View all WPForms that are currently saving submissions to the database. Select a "
+"form below to access and manage its stored entries."
+msgstr ""
+"હાલમાં ડેટાબેઝમાં સબમિશન્સ સાચવી રહેલા બધા WPForms જુઓ. તેમની સંગ્રહિત એન્ટ્રીઓ ઍક્સેસ અને મેનેજ "
+"કરવા માટે નીચેના ફોર્મમાંથી એક પસંદ કરો."
+
+msgid "No Forms Found"
+msgstr "કોઈ ફોર્મ મળ્યું નથી"
+
+msgid ""
+"There are no published WPForms yet. Once a form is published, it will appear here "
+"so you can view and manage its stored entries."
+msgstr ""
+"હવે સુધી પશ્રિત WPForms નથી. એક ફોર્મ પ્રકાશિત થયા બાદ, તે અહીં દેખાશે જેથી તમે તેને જુઓ અને તેના "
+"સાચવેલ પ્રવેશોને મેનેજ કરી શકો."
+
+msgid "Create New Form"
+msgstr "નવી ફોર્મ બનાવો"
+
+msgid "Send To SpreadSheet"
+msgstr "સ્પ્રેડશીટમાં મોકલો"
+
+msgid "Delete"
+msgstr "મિટાવો"
+
+msgid "Mark Read"
+msgstr "વાંચેલ તરીકે ચિહ્નિત કરો"
+
+msgid "Mark Unread"
+msgstr "અવાંચેલ તરીકે ચિહ્નિત કરો"
+
+msgid "Export Feed"
+msgstr "નિકાસ ફીડ"
+
+msgid "Import Feed"
+msgstr "આવટ ફીડ"
+
+msgid "Upload a GSheetConnector for WPForms feed file to import."
+msgstr "આવટ કરવા માટે WPForms ફીડ ફાઇલ માટે GSheetConnector અપલોડ કરો."
+
+msgid ""
+"Importing will replace the current feed settings for this form. This cannot be "
+"undone."
+msgstr ""
+"આવટ કરતાં વાર્તામા આ ફોર્મ માટેના વર્તમાન ફીડ સેટિંગ્સને બદલી નાખીશું. આ પાછું ફેરવી શકાયે નહિ."
+
+msgid "Import"
+msgstr "આવટ"
+
+msgid "Upload JSON File"
+msgstr "JSON ફાઇલ અપલોડ કરો"
+
+msgid "Click to select your .json file"
+msgstr ".json ફાઇલ પસંદ કરવા માટે ક્લિક કરો"
+
+msgid "Cancel"
+msgstr "રદ કરવું"
+
+msgid "OK"
+msgstr "જરૂર છે"
+
+msgid "Please choose a .json file."
+msgstr "કૃપા કરીને .json ફાઇલ પસંદ કરો."
+
+msgid "You have unsaved changes. Save the form first, then import the feed."
+msgstr "તમારા પાસે અસાચવેલા પરિવર્તન છે. પહેલાં ફોર્મ સેવ કરો, પછી ફીડ આવટ કરો."
+
+msgid ""
+"You have unsaved changes. The export contains the last saved settings of this feed."
+msgstr "તમારા પાસે અસાચવેલા પરિવર્તન છે. નિકાસમાં આ ફીડની છેલ્લી સાચવેલી સેટિંગના સમાવેશ થાય છે."
+
+msgid "Export last saved"
+msgstr "છેલ્લા સાચવેલ નિકાસ"
+
+msgid "Something went wrong. Reload the page and try again."
+msgstr "કશું જ ખોટું થયું. પેજ પુનઃ લોડ કરો અને ફરીથી પ્રયાસ કરો."
+
+msgid "Invalid security token. Reload the page and try again."
+msgstr "અમાન્ય સુરક્ષા ટોકન. પેજ પુનઃ લોડ કરો અને ફરીથી પ્રયાસ કરો."
+
+msgid "You do not have permission to edit this form."
+msgstr "તમે આ ફોર્મને સંશોધવા માટે પરવાનગી ધરાવતા નથી."
+
+msgid "The form could not be loaded. Reload the page and try again."
+msgstr "ફોર્મ લોડ કરી શક્યું નહીં. પેજ પુનઃ લોડ કરો અને ફરીથી પ્રયાસ કરો."
+
+msgid "This feed is not saved yet. Save the form, then export it."
+msgstr "આ ફીડ હજુ સાચવાયેલો નથી. ફોર્મ સેવ કરો, પછી નિકાળ કરો."
+
+msgid "Importing feeds requires WPForms ."
+msgstr "ફીડ આવટ કરવા માટે WPFormsની જરૂર છે."
+
+msgid "The import file is invalid or could not be uploaded."
+msgstr "આવટ ફાઇલ અમાન્ય છે અથવા અપલોડ કરી શકાઈ નથી."
+
+msgid ""
+"This file contains more than one feed. This plugin supports one feed per form."
+msgstr "આ ફાઇલમાં એક કરતાં વધુ ફીડ છે. આ પ્લગિન દરેક ફોર્મ માટે એક ફીડને સમર્થન આપે છે."
+
+msgid ""
+"This form has more than one feed, so there is no single feed to replace. Nothing "
+"was changed."
+msgstr "આ ફોર્મમાં વધુ એક ફીડ છે, તેથી એક પોતાનું ફીડ બદલવા માટે નથી. કશુંય બદલાય છે નથી."
+
+msgid "Imported Feed"
+msgstr "આયાત કરેલ ફિડ"
+
+msgid "The feed could not be saved. Please try again."
+msgstr "ફીડ સાચવાઈ શક્યું નથી. કૃપા કરીને ફરીથી પ્રયાસ કરો."
+
+msgid "Feed imported. The previous feed settings were replaced."
+msgstr "ફીડ આવટ થઇ ગયું. અગાઉના ફીડ સેટિંગ્સને બદલી નાખી છે."
+
+msgid "This file does not contain a Google Sheets feed."
+msgstr "આ ફાઇલમાં Google Sheets ફીડ નથી."
+
+msgid ""
+"This feed uses Automatic Google Sheets Configuration, which requires the free "
+"version."
+msgstr ""
+"આ ફીડ કમ્પલ સ્વચાલિત Google Sheets કન્ફિગરેશનનો ઉપયોગ કરે છે, જે مجانية સંસ્કરણની જરૂર છે."
+
+msgid "This file contains an invalid Spreadsheet ID or Tab ID."
+msgstr "આ ફાઇલમાં અમાન્ય સ્પ્રેડશીટ ID અથવા ટેબ ID છે."
+
+msgid ""
+"This feed was exported from a different form. Import it into the form it was "
+"exported from."
+msgstr ""
+"આ ફીડ અન્ય ફોર્મમાંથી નિકાસ કરવામાં આવી હતી. તેને તે ફોર્મમાં આવટ કરો જેમાંથી તે નિકાસ કરવામાં "
+"આવ્યું હતું."
+
+msgid "Your fields do not match this form. Missing field IDs on this form: %s"
+msgstr "તમારા ફીલ્ડ્સ આ ફોર્મને મેળ ખાતા નથી. આ ફોર્મમાં ખોવાઈ ગયેલા ફીલ્ડ ID: %s"
+
+msgid "Google Sheet Settings"
+msgstr "Google Sheet સેટિંગ્સ"
+
+msgid "Google Sheet Name"
+msgstr "Google Sheet નામ"
+
+msgid ""
+"Go to your google account and click on \"Google apps\" icon and then click "
+"\"Sheets\". Select the name of the appropriate sheet you want to link your contact "
+"form or create a new sheet."
+msgstr ""
+"તમારા Google એકાઉન્ટમાં જાઓ અને \"Google apps\" આઇકન પર ક્લિક કરો અને પછી \"Sheets\" પર "
+"ક્લિક કરો. તમે તમારા સંપર્ક ફોર્મને લિંક કરવા માંગો છો તે યોગ્ય શીટનું નામ પસંદ કરો અથવા નવી "
+"શીટ બનાવો."
+
+msgid "Google Sheet Id"
+msgstr "Google Sheet ID"
+
+msgid "You can get sheet ID from your sheet URL."
+msgstr "તમે તમારી શીટના URLમાંથી શીટ ID મેળવી શકો છો."
+
+msgid "Google Sheet Tab Name"
+msgstr "ગૂગલ શીટ ટેબ નામ"
+
+msgid ""
+"Open your Google Sheet you want to link with your contact form. You will notice "
+"tab names at the bottom. Copy the name of the tab where you want entries."
+msgstr ""
+"તમારી સંપર્ક ફોર્મ સાથે લિંક કરવા માટે જે Google Sheet જોઈએ તે ખોલો. તમને નીચે ટૅબનાં નામો "
+"દેખાશે. જ્યાં તમે એન્ટ્રીઓ ઇચ્છો છો તે ટૅબનું નામ કૉપી કરો."
+
+msgid "Google Tab Id"
+msgstr "Google ટૅબ ID"
+
+msgid "You can get the tab ID from your Google Sheet URL."
+msgstr "તમે ટૅબ ID તમારા Google Sheet URLમાંથી મેળવી શકો છો."
+
+msgid "Google Sheet Link"
+msgstr "Google Sheet લિંક"
+
+msgid "Upgrade to WPForms Google sheet Connector PRO"
+msgstr "WPForms Google sheet Connector PRO પર અપગ્રેડ કરો"
+
+msgid "Click Here Demo"
+msgstr "અહીં ક્લિક કરો ડેમો"
+
+msgid "Sheet URL (Click Here to view Sheet with submitted data.)"
+msgstr "શીટ URL (સબમિટ કરેલા ડેટા સાથે શીટ જોવા માટે અહીં ક્લિક કરો.)"
+
+msgid "WPForms Google Sheet Connector PRO Features"
+msgstr "WPForms Google Sheet Connector PRO સુવિધાઓ"
+
+msgid "Google Sheets API (Up-to date)"
+msgstr "Google Sheets API (અપ-ટુ-ડેટ)"
+
+msgid "One Click Authentication"
+msgstr "એક ક્લિક ઓથેન્ટિકેશન"
+
+msgid "Click & Fetch Sheet Automated"
+msgstr "ક્લિક કરો અને શીટ ઓટોમેટેડ મેળવો"
+
+msgid "Automated Sheet Name & Tab Name"
+msgstr "ઓટોમેટેડ શીટ નામ અને ટેબ નામ"
+
+msgid "Manually Adding Sheet Name & Tab Name"
+msgstr "હાથથી શીટ નામ અને ટેબ નામ ઉમેરવું"
+
+msgid "Supported WPForms Lite/Pro"
+msgstr "WPForms Lite/Pro સમર્થિત"
+
+msgid "Latest WordPress & PHP Support"
+msgstr "તાજેતરના વર્ડપ્રેસ અને PHP સપોર્ટ"
+
+msgid "Support WordPress Multisite"
+msgstr "WordPress Multisite સપોર્ટ"
+
+msgid "Multiple Forms to Sheet"
+msgstr "એકથી વધુ ફોર્મ્સને Sheetમાં"
+
+msgid "Roles Management"
+msgstr "ભૂમિકા વ્યવસ્થાપન"
+
+msgid "Creating New Sheet Option"
+msgstr "નવું Sheet બનાવવાની વિકલ્પ"
+
+msgid "Authenticated Email Display"
+msgstr "પ્રમાણિત ઇમેઇલ પ્રદર્શિત"
+
+msgid "Automatic Updates"
+msgstr "આવર્તક અપડેટ્સ"
+
+msgid "Using Smart Tags"
+msgstr "Smart Tags નો ઉપયોગ"
+
+msgid "Custom Ordering"
+msgstr "કસ્ટમ ઓર્ડરિંગ"
+
+msgid "Image / PDF Attachment Link"
+msgstr "છબી / PDF સંલગ્નતા લિંક"
+
+msgid "Sheet Headers Settings"
+msgstr "Sheet હેડર્સ સેટિંગ્સ"
+
+msgid "Click to Sync"
+msgstr "સિંક કરવા માટે ક્લિક કરો"
+
+msgid "Sheet Sorting"
+msgstr "શીટ સોર્ટિંગ"
+
+msgid "Excellent Priority Support"
+msgstr "ઉત્કૃષ્ટ પ્રાથમિકતા સપોર્ટ"
+
+msgid "Buy Now"
+msgstr "હવે ખરીદો"
+
+msgid "Google Sheets Integration for WPForms"
+msgstr "WPForms માટે Google Sheets એકીકરણ"
+
+msgid "Choose Google API Setting"
+msgstr "Google API સેટિંગ પસંદ કરો"
+
+msgid "Existing Client / Secret Key (Auto Setup)"
+msgstr "અસ્તિત્વમાં ક્લાયન્ટ / સિક્રેટ કી (ઓટો સેટઅપ)"
+
+msgid "Manual Client/Secret Key (Use Your Google API Configuration)"
+msgstr "મેન્યુઅલ ક્લાયન્ટ/સિક્રેટ કી (તમારી Google API કન્ફિગરેશનનો ઉપયોગ કરો)"
+
+msgid "Service Account (Recommended)"
+msgstr "સેવા ખાતું (સૂચવાયું)"
+
+msgid "Select how WPForms should authenticate with Google Sheets."
+msgstr "WPFormsએ Google Sheets સાથે કેવી રીતે authenticate કરવું તે પસંદ કરો."
+
+msgid "Save"
+msgstr "સાચવો"
+
+msgid "Google Account Connection"
+msgstr "Google ખાતા કનેક્શન"
+
+msgid "Auto Setup"
+msgstr "ઓટો સેટઅપ"
+
+msgid ""
+"Sign in with your Google account to connect WPForms with Google Sheets. Once "
+"connected, your data syncs based on your settings. Learn more in the documentation"
+msgstr ""
+"WPFormsને Google Sheets સાથે જોડવા માટે તમારા Google account વડે sign in કરો. જોડાઈ "
+"ગયા પછી, તમારો data તમારી settings મુજબ sync થશે. documentationમાં વધુ જાણો"
+
+msgid "click here"
+msgstr "અહીં ક્લિક કરો"
+
+msgid "Authenticate with Your Google Account"
+msgstr "તમારા Google એકાઉન્ટ સાથે પ્રમાણિત કરો"
+
+msgid "Click on the"
+msgstr "પર ક્લિક કરો"
+
+msgid "Sign in with Google"
+msgstr "Google સાથે સાઇન ઇન કરો"
+
+msgid " button."
+msgstr " બટન."
+
+msgid "Log in using your Google account."
+msgstr "તમારા Google ખાતાનો ઉપયોગ કરીને લોગ ઇન કરો."
+
+msgid "Select the Google account where your Sheets are stored."
+msgstr "તે Google ખાતા પસંદ કરો જ્યાં તમારી Sheets સંગ્રહિત છે."
+
+msgid "Grant access to:"
+msgstr "પ્રવેશ પરવાનગી આપો:"
+
+msgid "Google Drive"
+msgstr "ગૂગલ ડ્રાઇવ"
+
+msgid "Click"
+msgstr "પર ક્લિક કરો"
+
+msgid "Allow to finish authorization."
+msgstr "authorization પૂર્ણ કરવા માટે Allow કરો."
+
+msgid "to finish authorization."
+msgstr "authorization પૂર્ણ કરવા માટે."
+
+msgid "Save the authentication code if prompted."
+msgstr "જો સૂચવવામાં આવે તો પ્રમાણિકરણ કોડ સાચવો."
+
+msgid "This allows the plugin to securely sync your form data with Google Sheets."
+msgstr ""
+"આ પ્લગિનને તમારા ફોર્મ ડેટાને Google Sheets સાથે સુરક્ષિત રીતે સમન્વયિત કરવાની મંજૂરી આપે છે."
+
+msgid ""
+"Google Drive and Google Sheets permissions were not granted during authentication "
+"with Google."
+msgstr ""
+"Google સાથે authentication દરમિયાન Google Drive અને Google Sheets permissions આપવામાં "
+"આવી નહોતી."
+
+msgid "Refer to Step 4 in the Connection Guide shown alongside."
+msgstr "બાજુમાં દર્શાવેલી Connection Guideમાં Step 4 જુઓ."
+
+msgid ""
+"Then, deactivate the connection and re-authorize it, ensuring both Google Drive "
+"and Google Sheets permissions are enabled."
+msgstr ""
+"પછી, connection deactivate કરીને તેને ફરીથી re-authorize કરો, અને ખાતરી કરો કે Google "
+"Drive અને Google Sheets બંને permissions enabled છે."
+
+msgid "and"
+msgstr "અને"
+
+msgid "Last connected with %s"
+msgstr "છેલ્લા સમય સાથે %s જોડાયેલ"
+
+msgid ""
+"Something went wrong! Your auth code may be wrong or expired. Please deactivate "
+"auth and re-authenticate again."
+msgstr ""
+"કંઈક ખોટું થયું! તમારો auth code ખોટો અથવા expired હોઈ શકે છે. કૃપા કરીને auth deactivate "
+"કરીને ફરીથી authenticate કરો."
+
+msgid "Connected Google Account"
+msgstr "જોડાયેલ Google ખાતું"
+
+msgid "Client Token"
+msgstr "ક્લાયન્ટ ટોકન"
+
+msgid "Connect Your Google Account"
+msgstr "તમારો ગૂગલ એકાઉન્ટ કનેક્ટ કરો"
+
+msgid ""
+"Securely link your Google account to start syncing form entries automatically."
+msgstr "ફોર્મ એન્ટ્રીઓને આપમેળે સમંકલન કરવા માટે તમારા ગૂગલ એકાઉન્ટને સુરક્ષિત રીતે લિંક કરો."
+
+msgid ""
+"Last connected with %s. Sign in with the same account so your existing sheets and "
+"feeds keep working."
+msgstr ""
+"આખરી વખત %s સાથે કનેક્ટ થયેલ. તમારી મૌજ હોવાથી સંગઠિત કરવામાં આવેલ શીટ્સ અને ફીડ સાથે સાઇન "
+"ઇન કરો."
+
+msgid "Connected"
+msgstr "જોડાયેલ"
+
+msgid "Click Sign in with Google"
+msgstr "Sign in with Google પર ક્લિક કરો"
+
+msgid "Deactivate"
+msgstr "અક્ષમ કરો"
+
+msgid "Deactivate Integration"
+msgstr "એકીકરણ અક્ષમ કરો"
+
+msgid ""
+"Are you sure you want to deactivate Google Sheets integration? This will stop "
+"syncing your form entries."
+msgstr ""
+"શું તમે Google Sheets એકીકરણને નિષ્ક્રિય કરવા માંગો છો? આ તમારા ફોર્મ પ્રવેશોની સમન્વયિત થવા "
+"રોકશે."
+
+msgid ""
+"Last connected with %s Sign in with the same account so your existing sheets and "
+"feeds keep working."
+msgstr ""
+"છેલ્લા સમય સાથે %s. તે જ ખાતા સાથે Sign in કરો જેથી તમારા હાલના શીટ અને ફીડ કાર્યરત હતા."
+
+msgid "Save Client Token"
+msgstr "ક્લાયન્ટ ટોકન સાચવો"
+
+msgid "Service Account"
+msgstr "સેવા ખાતું"
+
+msgid ""
+"For better reliability, we recommend using the %1$s method. In some cases, the "
+"current method may be affected by Google API quota limits, which could cause a few "
+"entries to not sync to the sheet.<br><br>Switching to the recommended method "
+"provides a more stable connection and helps ensure all entries are synced "
+"successfully."
+msgstr ""
+"યાદી રાખવા માટે યોગ્યતા પ્રાપ્ત કરવા માટે %1$s પદ્ધતિનો ઉપયોગ કરવા માટે અમે ભલામણ કરીએ "
+"છીએ. કેટલાક કિસ્સાઓમાં, વર્તમાન પદ્ધતિ Google API ક્વોટા મર્યાદામાં અસર પેદા કરી શકે છે, જે "
+"સ્પ્રેડશીટને થોડા નોંધીઓ સમકક્ષ ન કરી શકે.<br><br> ભલામણ કરેલી પદ્ધતિમાં પરિવર્તન કરવું વધુ મજબૂત "
+"જોડાણ આપે છે અને શ્યિંગને સફળતાપૂર્વક સુનિશ્ચિત કરે છે."
+
+msgid "For better reliability, we recommend using the"
+msgstr "વધુ વિશ્વસનીયતા માટે, અમે ઉપયોગ કરવાની ભલામણ કરીએ છીએ"
+
+msgid ""
+"method. In some cases, the current method may be affected by Google API quota "
+"limits, which could cause a few entries to not sync to the sheet."
+msgstr ""
+"પદ્ધતિ. કેટલીક પરિસ્થિતિઓમાં, વર્તમાન પદ્ધતિ Google API quota મર્યાદાઓથી અસરગ્રસ્ત થઈ શકે છે, "
+"જેના કારણે કેટલીક એન્ટ્રીઓ sheet સાથે સિંક ન થઈ શકે."
+
+msgid ""
+"Switching to the recommended method provides a more stable connection and helps "
+"ensure all entries are synced successfully."
+msgstr ""
+"ભલામણ કરેલી પદ્ધતિ પર સ્વિચ કરવાથી વધુ સ્થિર જોડાણ મળે છે અને બધી એન્ટ્રીઓ સફળતાપૂર્વક સિંક થાય "
+"તે સુનિશ્ચિત કરવામાં મદદ મળે છે."
+
+msgid ""
+"We do not store any of the data from your Google account on our servers, "
+"everything is processed & stored on your server. We take your privacy extremely "
+"seriously and ensure it is never misused. Learn more in the documentation"
+msgstr ""
+"અમે તમારા ગૂગલ એકાઉન્ટમાંથી કોઈપણ ડેટા અમારી સર્વર્સ પર સંગ્રહિત નથી કરતા, બધું તમારા સર્વર પર "
+"પ્રક્રિયા અને સંગ્રહિત થાય છે. અમે તમારી ગોપનીયતા ખૂબ જ ગંભીરતાથી લેતા છીએ અને ખાતરી કરીએ છીએ "
+"કે તેનો ક્યારેય દુરૂપયોગ ન થાય. દસ્તાવેજોમાં વધુ જાણો"
+
+msgid "click here."
+msgstr "અહીં ક્લિક કરો."
+
+msgid "Connection Status & Next Steps"
+msgstr "કનેક્શન સ્થિતિ & આગામી પગલાં"
+
+msgid ""
+"Your Google account has been successfully connected. You are now ready to sync "
+"your form submissions with Google Sheets securely and automatically."
+msgstr ""
+"તમારો ગૂગલ એકાઉન્ટ સફળતાપૂર્વક જોડાયો છે. તમે હવે ગૂગલ શીટ્સ સાથે તમારા ફોર્મ સબમિશન્સને સુરક્ષિત "
+"અને આપમેળે સમંકલન કરવા માટે તૈયાર છો."
+
+msgid "Create New Feed"
+msgstr "નવું ફીડ બનાવો"
+
+msgid "Select Google Spreadsheet"
+msgstr "ગૂગલ સ્પ્રેડશીટ પસંદ કરો"
+
+msgid "Add Labels in Sheet Headers Manually"
+msgstr "શીટ હેડર્સમાં મેન્યુઅલી લેબલ્સ ઉમેરો"
+
+msgid "Enable Fields to Sync"
+msgstr "સંકલન માટે ક્ષેત્રો સક્રિય કરો"
+
+msgid "Customize the Headers Appearance"
+msgstr "હેડર્સની દેખાવને કસ્ટમાઇઝ કરો"
+
+msgid "Use Sync Settings (Past Entries)"
+msgstr "સંકલન સેટિંગ્સનો ઉપયોગ કરો (ગયા એન્ટ્રીઓ)"
+
+msgid "PRO"
+msgstr "PRO"
+
+msgid "Upgrade to unlock"
+msgstr "અનલોક કરવા માટે અપગ્રેડ કરો"
+
+msgid "Connection Guide"
+msgstr "કનેક્શન માર્ગદર્શિકા"
+
+msgid "Step-by-Step"
+msgstr "પગલું-દ્વારા-પગલું"
+
+msgid ""
+"Follow these steps to connect your Google account and start syncing your form data "
+"with Google Sheets."
+msgstr ""
+"તમારા ગૂગલ એકાઉન્ટને કનેક્ટ કરવા અને તમારા ફોર્મ ડેટાને ગૂગલ શીટ્સ સાથે સમંકલન કરવા માટે આ પગલાં "
+"અનુસરો."
+
+msgid "Step-1 Connect Your Google Account"
+msgstr "પગલું-1 તમારો ગૂગલ એકાઉન્ટ કનેક્ટ કરો"
+
+msgid ""
+"Sign in with your Google account to start the automatic Google Sheets integration."
+msgstr "આપમેળે ગૂગલ શીટ્સ ઇન્ટિગ્રેશન શરૂ કરવા માટે તમારા ગૂગલ એકાઉન્ટ સાથે સાઇન ઇન કરો."
+
+msgid "Step-2 Choose Google Account"
+msgstr "પગલું-2 ગૂગલ એકાઉન્ટ પસંદ કરો"
+
+msgid "Choose the Google account where your Sheets are stored."
+msgstr "તે ગૂગલ એકાઉન્ટ પસંદ કરો જ્યાં તમારી શીટ્સ સંગ્રહિત છે."
+
+msgid "check our detailed guideline"
+msgstr "અમારી વિગતવાર માર્ગદર્શિકા તપાસો"
+
+msgid "Step-3 Review Access Information"
+msgstr "પગલું-3 ઍક્સેસ માહિતી સમીક્ષા કરો"
+
+msgid "Google will show what information the plugin can access."
+msgstr "ગૂગલ બતાવશે કે પ્લગઇન કઈ માહિતી ઍક્સેસ કરી શકે છે."
+
+msgid "Step-4 Grant Required Permissions"
+msgstr "પગલું-4 જરૂરી પરવાનગીઓ આપો"
+
+msgid "Allow required permissions for Google Sheets and Drive access."
+msgstr "ગૂગલ શીટ્સ અને ડ્રાઈવ ઍક્સેસ માટે જરૂરી પરવાનગીઓ મંજૂર કરો."
+
+msgid "Step-5 Save Authentication Code"
+msgstr "પગલું-5 માન્યતા કોડ સાચવો"
+
+msgid "Save the authentication code to complete the Google account connection."
+msgstr "ગૂગલ એકાઉન્ટ કનેક્શન પૂર્ણ કરવા માટે માન્યતા કોડ સાચવો."
+
+msgid "Step-6 Integration Completed"
+msgstr "પગલું-6 એકીકરણ પૂર્ણ થયું"
+
+msgid "Your Google account is now successfully connected."
+msgstr "તમારો Google ખાતો હવે સફળતાપૂર્વક જોડાયો છે."
+
+msgid "Manual Google Sheets Integration"
+msgstr "હસ્તચાલિત Google Sheets એકીકરણ"
+
+msgid ""
+"Connect WPForms to Google Sheets using your own Google Cloud project. Ideal for "
+"advanced users who need full API control, custom OAuth setup, and independent "
+"credential management."
+msgstr ""
+"તમારા પોતાના Google Cloud પ્રોજેક્ટનો ઉપયોગ કરીને Google Sheets સાથે WPFormsને કનેક્ટ કરો. "
+"સંપૂર્ણ API નિયંત્રણ, કસ્ટમ OAuth સેટઅપ, અને સ્વતંત્ર ક્રેડેંશો વ્યવસ્થાપનની જરૂર ધરાવતી પહેલાંના "
+"ઉપયોગકર્તાઓ માટે આદર્શ."
+
+msgid "Custom API Credentials"
+msgstr "કસ્ટમ API પ્રમાણપત્રો"
+
+msgid ""
+"Connect using your own Google Cloud Client ID and Client Secret for full "
+"authentication control."
+msgstr ""
+"પૂર્ણ પ્રમાણિકતા નિયંત્રણ માટે તમારા પોતાના Google Cloud Client ID અને Client Secret નો "
+"ઉપયોગ કરીને જોડાઓ."
+
+msgid "Secure Authentication"
+msgstr "સુરક્ષિત પ્રમાણિકતા"
+
+msgid ""
+"Authenticate directly with Google using a secure Authentication flow without third-"
+"party dependency."
+msgstr "ત્રણમૂળ આધાર વિના સુરક્ષિત પ્રમાણિકતા પ્રવાહ સાથે સીધા Google સાથે પ્રમાણિત કરો."
+
+msgid "Advanced Configuration"
+msgstr "અદ્યતન કન્ફિગરેશન"
+
+msgid ""
+"Set custom Redirect URIs, manage scopes, and configure API settings based on your "
+"project needs."
+msgstr ""
+"તમારા પ્રોજેક્ટની જરૂરિયાતો આધારિત કસ્ટમ રીડાયરેક્ટ URI સેટ કરો, સ્કોપ્સને સંચાલિત કરો, અને API "
+"સેટિંગ્સને કન્ફિગર કરો."
+
+msgid "Priority Technical Support"
+msgstr "પ્રાથમિક ટેકનિકલ સપોર્ટ"
+
+msgid ""
+"Get fast assistance from our expert team for setup, troubleshooting, and "
+"optimization."
+msgstr "સેટઅપ, સમસ્યાનો ઉકેલ અને ઑપ્ટિમાઇઝેશન માટે અમારી નિષ્ણાત ટીમ પાસેથી ઝડપી સહાય મેળવો."
+
+msgid "View Pro Features"
+msgstr "પ્રો ફીચર્સ જુઓ"
+
+msgid "WPForms - Google Sheet Settings"
+msgstr "WPForms - Google Sheet સેટિંગ્સ"
+
+msgid "Select a form to configure the WPForms GSheetConnector integration."
+msgstr "WPForms GSheetConnector એકીકરણ રૂપરેખાંકિત કરવા માટે એક ફોર્મ પસંદ કરો."
+
+msgid "Choose WPForms"
+msgstr "WPForms પસંદ કરો"
+
+msgid "Select Form"
+msgstr "ફોર્મ પસંદ કરો"
+
+msgid "Invalid access code entered."
+msgstr "અમાન્ય એક્સેસ કોડ દાખલ કર્યો છે."
+
+msgid "Your Google Access Code is Authorized and Saved"
+msgstr "તમારો Google એક્સેસ કોડ અધિકૃત અને સાચવવામાં આવ્યો છે"
+
+msgid "Unauthorized access."
+msgstr "અનધિકૃત પ્રવેશ."
+
+msgid "Invalid authentication method."
+msgstr "અમાન્ય ઓથેન્ટિકેશન પદ્ધતિ."
+
+msgid "Authentication method saved successfully."
+msgstr "ઓથેન્ટિકેશન પદ્ધતિ સફળતાપૂર્વક સાચવાઈ ગઈ છે."
+
+msgid "JSON data is empty. Please provide valid credentials."
+msgstr "JSON ડેટા ખાલી છે. કૃપા કરીને માન્ય ક્રેડેન્શિયલ્સ આપો."
+
+msgid "Your uploaded JSON key is invalid"
+msgstr "તમારી અપલોડ કરેલી JSON કી અમાન્ય છે"
+
+msgid "Service account credentials saved successfully."
+msgstr "સર્વિસ અકાઉન્ટ ક્રેડેન્શિયલ્સ સફળતાપૂર્વક સાચવવામાં આવ્યા."
+
+msgid "Service account deactivated successfully."
+msgstr "સર્વિસ અકાઉન્ટ સફળતાપૂર્વક નિષ્ક્રિય કરવામાં આવ્યું."
+
+msgid "Error log table not found."
+msgstr "ક્લાંતિની નોંધણી ટેબલ મળી નથી."
+
+msgid "Logs are cleared."
+msgstr "લોગ્સ સાફ કરવામાં આવ્યા છે."
+
+msgid "You do not have permission to do this."
+msgstr "તમે આ કરવાની પરવાનગી ધરાવતા નથી."
+
+msgid "Please enter a Webhook name and select a WPForms form."
+msgstr "કૃપા કરીને વેબહુક નામ દાખલ કરો અને એક WPForms ફોર્મ પસંદ કરો."
+
+msgid "WPForms is not active."
+msgstr "WPForms સક્રિય નથી."
+
+msgid ""
+"The free version supports only one webhook feed. Upgrade to the Pro version to "
+"create multiple webhook feeds."
+msgstr ""
+"મફત સંસ્કરણ એક જ વેબહુક ફીડને સમર્થન આપે છે. આધારણ સંસ્કરણમાં મલ્ટીપલ વેબહુક ફીડ્સ બનાવવા માટે "
+"અપગ્રેડ કરો."
+
+msgid "The selected form does not exist."
+msgstr "પસંદ કરેલ ફોર્મ અસ્તિત્વમાં નથી."
+
+msgid "Could not save the webhook feed. Please try again."
+msgstr "વેબહુક ફીડને સાચવવામાં સફળ નથી. કૃપા કરીને ફરીથી પ્રયાસ કરો."
+
+msgid "Webhook feed saved successfully."
+msgstr "વેબહુક ફીડ સફળતાપૂર્વક સાચવાયું."
+
+msgid "Invalid webhook feed."
+msgstr "અમાન્ય વેબહુક ફીડ."
+
+msgid "Webhook feed not found."
+msgstr "વેબહુક ફીડ મળી નથી."
+
+msgid "Could not delete the webhook feed. Please try again."
+msgstr "વેબહુક ફીડને કાઢી નાખવામાં સફળ નથી. કૃપા કરીને ફરીથી પ્રયાસ કરો."
+
+msgid "Webhook feed deleted successfully."
+msgstr "વેબહુક ફીડ સફળતાપૂર્વક કાઢી નાખવામાં આવી."
+
+msgid "Set the webhook URL before enabling this webhook."
+msgstr "આ વેબહુકને સક્રિય કરવા પહેલાં વેબહુક URLને સેટ કરો."
+
+msgid "Could not update the webhook status. Please try again."
+msgstr "વેબહુક સ્થિતિને અપડેટ કરવાની સફળતા નથી. કૃપા કરીને ફરીથી પ્રયાસ કરો."
+
+msgid "Webhook name and URL are required."
+msgstr "વેબહુક નામ અને URL આવશ્યક છે."
+
+msgid "Enter a valid public https:// URL."
+msgstr "રૂપિયા એક માન્ય જાહેર https:// URL દાખલ કરો."
+
+msgid "Choose a supported webhook format."
+msgstr "ઝલજો એક સમર્થિત વેબહુક બંધારણ પસંદ કરો."
+
+msgid "The selected form has no fields to send."
+msgstr "પસંદ કરેલ ફોર્મમાં મોકલવા માટે ખેતરો નથી."
+
+msgid "Could not save the webhook. Please try again."
+msgstr "વેબહુકને સાચવવામાં સફળ નથી. કૃપા કરીને ફરીથી પ્રયાસ કરો."
+
+msgid "Webhook feed updated successfully."
+msgstr "વેબહુક ફીડ સફળતાપૂર્વક અપડેટ કરવામાં આવી."
+
+msgid "Turn on Enable Webhook Feed to send test data."
+msgstr "પરીક્ષણ ડેટા મોકલવા માટે Enable Webhook Feedને સક્રિય કરો."
+
+msgid "Sample value for %s"
+msgstr "%s માટે નમૂના કિંમત"
+
+msgid "Test data sent successfully."
+msgstr "પરીક્ષણ ડેટા સફળતાપૂર્વક મોકલાયું."
+
+msgid "Please rate"
+msgstr "કૃપા કરીને રેટ કરો"
+
+msgid "GSheetConnector for WPForms"
+msgstr "GSheetConnector for WPForms"
+
+msgid "on"
+msgstr "પર"
+
+msgid "WordPress.org"
+msgstr "WordPress.org"
+
+msgid "to help us spread the word."
+msgstr "અમને માહિતી ફેલાવવા માટે મદદ કરવા માટે."
+
+msgid "Version:"
+msgstr "આવૃત્તિ:"
+
+msgid "Plugins"
+msgstr "પ્લગઇન્સ"
+
+msgid "About GSheetConnector"
+msgstr "GSheetConnector વિશે"
+
+msgid "Built by Experts. Trusted by Thousands."
+msgstr "વિશેષજ્ઞો દ્વારા બનાવેલ. હજારો દ્વારા વિશ્વસનીય."
+
+msgid ""
+"Led by experienced developers and powered by a passionate team, GSheetConnector "
+"helps WordPress users automate their workflows with confidence."
+msgstr ""
+"અનુભવી ડેવલપર્સ દ્વારા નેતૃત્વ અને ઉત્સાહી ટીમ દ્વારા શક્તિશાળી, GSheetConnector વોર્ડપ્રેસ "
+"વપરાશકર્તાઓને તેમના કાર્યપ્રવાહને આત્મવિશ્વાસ સાથે સ્વચાલિત કરવામાં મદદ કરે છે."
+
+msgid ""
+"We focus on building tools that are fast, secure, and easy to use - so you can "
+"spend less time managing data."
+msgstr ""
+"અમે એવા સાધનો બનાવવામાં ધ્યાન કેન્દ્રિત કરીએ છીએ જે ઝડપી, સુરક્ષિત અને ઉપયોગમાં સરળ હોય - જેથી "
+"તમે ડેટા વ્યવસ્થાપનમાં ઓછો સમય વિતાવી શકો."
+
+msgid "Meet Our Core Team"
+msgstr "અમારી મુખ્ય ટીમને મળો"
+
+msgid "Our Mission"
+msgstr "અમારી મિશન"
+
+msgid ""
+"Our mission is to make form automation simple, secure, and reliable for every "
+"WordPress user - from beginners to enterprise teams."
+msgstr ""
+"અમારી મિશન એ છે કે દરેક વોર્ડપ્રેસ વપરાશકર્તા માટે ફોર્મ ઓટોમેશનને સરળ, સુરક્ષિત અને વિશ્વસનીય "
+"બનાવવું - શરુઆતથી એન્ટરપ્રાઇઝ ટીમો સુધી."
+
+msgid "Fast & Reliable Data Sync"
+msgstr "ઝડપી અને વિશ્વસનીય ડેટા સિંક"
+
+msgid "100% Secure Authentication"
+msgstr "100% સુરક્ષિત પ્રમાણપત્ર"
+
+msgid "Real-Time Google Sheets Updates"
+msgstr "વાસ્તવિક-સમય ગૂગલ શીટ્સ અપડેટ"
+
+msgid "Easy Setup & Configuration"
+msgstr "સરળ સેટઅપ અને રૂપરેખાંકન"
+
+msgid "Dedicated Support Team"
+msgstr "નિષ્ઠાવાન સપોર્ટ ટીમ"
+
+msgid "Forms Successfully Synced"
+msgstr "ફોર્મ સફળતાપૂર્વક સિંક કરાયા"
+
+msgid "Trusted by Active Users"
+msgstr "સક્રિય વપરાશકર્તાઓ દ્વારા વિશ્વસનીય"
+
+msgid "Reliable Uptime"
+msgstr "વિશ્વસનીય અપટાઇમ"
+
+msgid "Dedicated Support"
+msgstr "નિષ્ઠાવાન સપોર્ટ"
+
+msgid "Add-ons & Extensions"
+msgstr "એડ-ઓન્સ અને એક્સટેંશન્સ"
+
+msgid ""
+"Extend your Google Sheets integration with powerful add-ons. Install, manage, and "
+"activate extensions to unlock advanced features."
+msgstr ""
+"તમારા ગૂગલ શીટ્સ ઇન્ટિગ્રેશનને શક્તિશાળી એડ-ઓન્સ સાથે વિસ્તારો. સ્થાપિત કરો, વ્યવસ્થાપિત કરો અને "
+"વિસ્તરણોને સક્રિય કરો જેથી અદ્યતન સુવિધાઓ અનલોક થાય."
+
+msgid "CF7 Google Sheet Connector"
+msgstr "CF7 ગૂગલ શીટ કનેક્ટર"
+
+msgid ""
+"Easily connect Contact Form 7 to Google Sheets and automatically sync form "
+"submissions in real-time. Every entry is instantly added to your selected "
+"spreadsheet, helping you manage leads, inquiries, and customer data efficiently "
+"without manual export."
+msgstr ""
+"સહેલાઈથી કોન્ટેક્ટ ફોર્મ 7 ને ગૂગલ શીટ્સ સાથે જોડો અને વાસ્તવિક-સમયમાં ફોર્મ સબમિશન આપોઆપ સિંક "
+"કરો. દરેક પ્રવેશ તરત જ તમારી પસંદ કરેલી સ્પ્રેડશીટમાં ઉમેરવામાં આવે છે, જે તમને નેતૃત્વ, પૂછપરછ અને "
+"ગ્રાહક ડેટાને કાર્યક્ષમ રીતે વ્યવસ્થાપિત કરવામાં મદદ કરે છે."
+
+msgid "Install"
+msgstr "સ્થાપિત કરો"
+
+msgid "WPForms Google Sheet Connector"
+msgstr "WPForms ગૂગલ શીટ કનેક્ટર"
+
+msgid ""
+"Integrate WPForms with Google Sheets and send form entries directly to your "
+"spreadsheet automatically. Track leads, manage customer data, and streamline "
+"reporting with seamless Google Sheets integration and real-time sync."
+msgstr ""
+"WPForms ને ગૂગલ શીટ્સ સાથે એકીકૃત કરો અને ફોર્મ પ્રવેશોને આપોઆપ તમારા સ્પ્રેડશીટમાં મોકલો. લીડ્સને "
+"ટ્રેક કરો, ગ્રાહક ડેટાને સંચાલિત કરો, અને સરળ ગૂગલ શીટ્સ એકીકરણ અને વાસ્તવિક સમય સમન્વય સાથે "
+"અહેવાલને સરળ બનાવો."
+
+msgid "Gravity Forms Google Sheet Connector"
+msgstr "ગ્રેવિટી ફોર્મ્સ ગૂગલ શીટ કનેક્ટર"
+
+msgid ""
+"Connect Gravity Forms to Google Sheets and automatically push form submissions to "
+"your spreadsheet. Simplify data management, improve workflow automation, and keep "
+"all entries organized in one secure location."
+msgstr ""
+"ગ્રેવિટી ફોર્મ્સને ગૂગલ શીટ્સ સાથે જોડો અને આપોઆપ ફોર્મ સબમિશન્સને તમારા સ્પ્રેડશીટમાં મોકલો. ડેટા "
+"વ્યવસ્થાપનને સરળ બનાવો, વર્કફ્લો ઓટોમેશનમાં સુધારો, અને તમામ પ્રવેશોને એક સુરક્ષિત સ્થાનમાં ગોઠવો."
+
+msgid "Ninja Forms Google Sheet Connector"
+msgstr "નinja ફોર્મ્સ ગૂગલ શીટ કનેક્ટર"
+
+msgid ""
+"Automatically sync Ninja Forms submissions to Google Sheets with one-click "
+"integration. Capture leads, monitor responses, and manage data efficiently with "
+"instant spreadsheet updates and easy reporting."
+msgstr ""
+"નinja ફોર્મ્સ સબમિશન્સને ગૂગલ શીટ્સમાં એક ક્લિકના એકીકરણ સાથે આપોઆપ સમન્વયિત કરો. લીડ્સને કેચ "
+"કરો, પ્રતિસાદોને મોનિટર કરો, અને તાત્કાલિક સ્પ્રેડશીટ અપડેટ્સ અને સરળ અહેવાલ સાથે ડેટાને અસરકારક "
+"રીતે સંચાલિત કરો."
+
+msgid "Forminator Forms Google Sheet Connector"
+msgstr "ફોર્મિનેટર ફોર્મ્સ ગૂગલ શીટ કનેક્ટર"
+
+msgid ""
+"Integrate Forminator Forms with Google Sheets to automatically store form entries "
+"in your spreadsheet. Eliminate manual data entry and ensure accurate, real-time "
+"syncing for better data tracking and analysis."
+msgstr ""
+"ફોર્મિનેટર ફોર્મ્સને ગૂગલ શીટ્સ સાથે એકીકૃત કરો જેથી ફોર્મ પ્રવેશોને આપોઆપ તમારા સ્પ્રેડશીટમાં "
+"સંગ્રહિત કરી શકાય. મેન્યુઅલ ડેટા એન્ટ્રીને દૂર કરો અને વધુ સારી ડેટા ટ્રેકિંગ અને વિશ્લેષણ માટે ચોક્કસ, "
+"વાસ્તવિક સમય સમન્વય સુનિશ્ચિત કરો."
+
+msgid "Free"
+msgstr "મફત"
+
+msgid "Formidable Forms Google Sheet Connector"
+msgstr "ફોર્મિડેબલ ફોર્મ્સ ગૂગલ શીટ કનેક્ટર"
+
+msgid ""
+"Automatically sync Formidable Forms entries to Google Sheets. Manage leads, track "
+"submissions, and simplify data reporting with real-time integration."
+msgstr ""
+"ફોર્મિડેબલ ફોર્મ્સના પ્રવેશોને ગૂગલ શીટ્સમાં આપોઆપ સમન્વયિત કરો. લીડ્સને સંચાલિત કરો, સબમિશન્સને "
+"ટ્રેક કરો, અને વાસ્તવિક સમયના એકીકરણ સાથે ડેટા અહેવાલને સરળ બનાવો."
+
+msgid "Fluent Forms Google Sheet Connector"
+msgstr "ફ્લુએન્ટ ફોર્મ્સ ગૂગલ શીટ કનેક્ટર"
+
+msgid ""
+"Automatically sync Fluent Forms submissions to Google Sheets in real-time. Every "
+"form entry is instantly added to your selected spreadsheet, helping you manage "
+"leads, customer inquiries, and business data without manual export. Streamline "
+"your workflow, improve reporting accuracy, and keep all submissions organized with "
+"seamless Google Sheets integration."
+msgstr ""
+"ફ્લુએન્ટ ફોર્મ્સના સબમિશન્સને વાસ્તવિક સમયમાં ગૂગલ શીટ્સમાં આપોઆપ સમન્વયિત કરો. દરેક ફોર્મ પ્રવેશ "
+"તરત જ તમારા પસંદ કરેલા સ્પ્રેડશીટમાં ઉમેરવામાં આવે છે, જે તમને મેન્યુઅલ નિકાસ વિના લીડ્સ, ગ્રાહક "
+"પૂછપરછ અને વ્યવસાય ડેટાને સંચાલિત કરવામાં મદદ કરે છે. તમારા વર્કફ્લોને સરળ બનાવો, અહેવાલની "
+"ચોકસાઈમાં સુધારો, અને સરળ ગૂગલ શીટ્સ એકીકરણ સાથે તમામ સબમિશન્સને ગોઠવો."
+
+msgid "Elementor Forms Google Sheet Connector"
+msgstr "એલિમેન્ટર ફોર્મ્સ ગૂગલ શીટ કનેક્ટર"
+
+msgid ""
+"Sync Elementor Forms with Google Sheets instantly. Automatically add new form "
+"submissions to your spreadsheet, manage leads efficiently, and simplify reporting "
+"with real-time data synchronization."
+msgstr ""
+"એલિમેન્ટર ફોર્મ્સને ગૂગલ શીટ્સ સાથે તરત જ સમન્વયિત કરો. આપોઆપ નવા ફોર્મ સબમિશન્સને તમારા "
+"સ્પ્રેડશીટમાં ઉમેરો, લીડ્સને અસરકારક રીતે સંચાલિત કરો, અને વાસ્તવિક સમયના ડેટા સમન્વય સાથે "
+"અહેવાલને સરળ બનાવો."
+
+msgid "Avada Forms Google Sheet Connector"
+msgstr "અવાડા ફોર્મ્સ ગૂગલ શીટ કનેક્ટર"
+
+msgid ""
+"Connect Avada Forms to Google Sheets and automatically transfer form entries to "
+"your spreadsheet. Streamline lead management, automate data collection, and "
+"improve business reporting with seamless integration."
+msgstr ""
+"અવાડા ફોર્મ્સને ગૂગલ શીટ્સ સાથે જોડો અને આપોઆપ ફોર્મ પ્રવેશોને તમારા સ્પ્રેડશીટમાં ટ્રાન્સફર કરો. "
+"લીડ મેનેજમેન્ટને સરળ બનાવો, ડેટા એકત્રિત કરવા માટે ઓટોમેટ કરો, અને સરળ એકીકરણ સાથે વ્યવસાય "
+"અહેવાલમાં સુધારો."
+
+msgid "Available PRO Version"
+msgstr "ઉપલબ્ધ PRO સંસ્કરણ"
+
+msgid "Divi Forms Google Sheet Connector"
+msgstr "ડિવી ફોર્મ્સ ગૂગલ શીટ કનેક્ટર"
+
+msgid ""
+"Integrate Divi Forms with Google Sheets and automatically sync submissions in real-"
+"time. Store customer data securely, track inquiries efficiently, and eliminate "
+"manual spreadsheet updates."
+msgstr ""
+"ડિવી ફોર્મ્સને ગૂગલ શીટ્સ સાથે એકીકૃત કરો અને આપોઆપ સબમિશન્સને વાસ્તવિક સમયમાં સમન્વયિત કરો. "
+"ગ્રાહક ડેટાને સુરક્ષિત રીતે સંગ્રહિત કરો, પૂછપરછને અસરકારક રીતે ટ્રેક કરો, અને મેન્યુઅલ સ્પ્રેડશીટ "
+"અપડેટ્સને દૂર કરો."
+
+msgid "WP Core Google Sheet Connector"
+msgstr "WP કોર ગૂગલ શીટ કનેક્ટર"
+
+msgid ""
+"Automatically send WordPress core data (like comments or custom submissions) to "
+"Google Sheets. Simplify website data tracking, automate record keeping, and "
+"centralize important information in one organized spreadsheet."
+msgstr ""
+"વર્ડપ્રેસ કોર ડેટા (જેમ કે ટિપ્પણો અથવા કસ્ટમ સબમિશન્સ) ને ગૂગલ શીટ્સમાં આપોઆપ મોકલો. વેબસાઇટ "
+"ડેટા ટ્રેકિંગને સરળ બનાવો, રેકોર્ડ રાખવાની પ્રક્રિયાને ઓટોમેટ કરો, અને એક ગોઠવેલા સ્પ્રેડશીટમાં "
+"મહત્વપૂર્ણ માહિતી કેન્દ્રિત કરો."
+
+msgid "WooCommerce Google Sheet Connector"
+msgstr "વૂકોમર્સ ગૂગલ શીટ કનેક્ટર"
+
+msgid ""
+"Sync WooCommerce orders with Google Sheets automatically. Store order details, "
+"customer information, and transaction data in real-time for easy reporting, "
+"accounting, and business analysis."
+msgstr ""
+"વૂકોમર્સ ઓર્ડરોને ગૂગલ શીટ્સ સાથે આપોઆપ સમન્વયિત કરો. ઓર્ડર વિગતો, ગ્રાહક માહિતી, અને વ્યવહાર "
+"ડેટાને વાસ્તવિક સમયમાં સરળ અહેવાલ, હિસાબ, અને વ્યવસાય વિશ્લેષણ માટે સંગ્રહિત કરો."
+
+msgid "Easy Digital Downloads Google Sheet Connector"
+msgstr "ઇઝી ડિજિટલ ડાઉનલોડ્સ ગૂગલ શીટ કનેક્ટર"
+
+msgid ""
+"Automatically send Easy Digital Downloads (EDD) order details to Google Sheets. "
+"Track digital product sales, monitor transactions, and manage customer data "
+"effortlessly with real-time spreadsheet integration."
+msgstr ""
+"ઇઝી ડિજિટલ ડાઉનલોડ્સ (EDD) ઓર્ડર વિગતોને ગૂગલ શીટ્સમાં આપોઆપ મોકલો. ડિજિટલ ઉત્પાદન વેચાણને "
+"ટ્રેક કરો, વ્યવહારોને મોનિટર કરો, અને વાસ્તવિક સમયના સ્પ્રેડશીટ એકીકરણ સાથે ગ્રાહક ડેટાને "
+"સરળતાથી સંચાલિત કરો."
+
+msgid "Jetform Google Sheet Connector"
+msgstr "Jetform Google Sheet કનેક્ટર"
+
+msgid ""
+"Automatically send JetFormBuilder form submissions to Google Sheets. Sync form "
+"entries, manage submitted data, and organize your form responses with smooth "
+"Google Sheets integration."
+msgstr ""
+"JetFormBuilder ફોર્મ સબમિશન્સને Google Sheetsને આપમેળે મોકલો. ફોર્મ પ્રવેશસ્વીકૃતિ કરો, રજૂ "
+"કરેલા ડેટા સંચાલિત કરો, અને તમારા ફોર્મ પ્રતિસાદોને સરળ Google Sheets ઇન્ટિગ્રેશન સાથે આયોજન "
+"કરો."
+
+msgid "Installed & Active Plugins"
+msgstr "સ્થાપિત અને સક્રિય પ્લગઇન્સ"
+
+msgid ""
+"View and manage all currently installed and active connectors on your site. You "
+"can activate, deactivate, or upgrade plugins from here."
+msgstr ""
+"તમારી સાઇટ પર હાલમાં સ્થાપિત અને સક્રિય કનેક્ટર્સને જુઓ અને સંચાલિત કરો. તમે અહીંથી પ્લગઇન્સને "
+"સક્રિય, નિષ્ક્રિય અથવા અપગ્રેડ કરી શકો છો."
+
+msgid "Pro"
+msgstr "પ્રો"
+
+msgid "View Docs"
+msgstr "દસ્તાવેજો જુઓ"
+
+msgid "Recommended Plugins"
+msgstr "સૂચવેલ પ્લગઇન્સ"
+
+msgid ""
+"Discover recommended plugins that enhance your workflow and help you get more "
+"value from your Google Sheets integration."
+msgstr ""
+"તમારા કાર્યપ્રવાહને સુધારવા અને તમારા Google Sheets ઇન્ટિગ્રેશનમાંથી વધુ મૂલ્ય મેળવવામાં મદદ "
+"કરવા માટેની સૂચવેલ પ્લગઇન્સ શોધો."
+
+msgid "Pro Active"
+msgstr "પ્રો એક્ટિવ"
+
+msgid "Already Active"
+msgstr "અગાઉ જ સક્રિય"
+
+msgid "Activate"
+msgstr "સક્રિય કરો"
+
+msgid "Get Pro"
+msgstr "પ્રો મેળવવા"
+
+msgid "Explore More Plugins"
+msgstr "વધુ પ્લગઇન્સ શોધો"
+
+msgid "Discover the right connector for your workflow and automate data syncing."
+msgstr "તમારા કાર્યપ્રવાહ માટે યોગ્ય કનેક્ટર શોધો અને ડેટા સમન્વયને સ્વચાલિત કરો."
+
+msgid "All"
+msgstr "બધા"
+
+msgid "Forms"
+msgstr "ફોર્મ"
+
+msgid "Page Builders"
+msgstr "પેજ બિલ્ડર્સ"
+
+msgid "eCommerce"
+msgstr "ઇ-કોમર્સ"
+
+msgid "View Demo"
+msgstr "ડેમો જુઓ"
+
+msgid "Deactivate plugin"
+msgstr "પ્લગઇન નિષ્ક્રિય કરો"
+
+msgid " Are you sure you want to deactivate this plugin?"
+msgstr "શું તમે ખરેખર આ પ્લગઇન નિષ્ક્રિય કરવા માંગો છો?"
+
+msgid "Unlock Beta Version Control"
+msgstr "બેટા વર્ઝન કંટ્રોલ અનલોક કરો"
+
+msgid "Test upcoming features before official release"
+msgstr "આધિકારીક રિલીઝ પહેલાં આવનારા ફીચર્સનું પરીક્ષણ કરો"
+
+msgid "Early Access"
+msgstr "અગાઉની ઍક્સેસ"
+
+msgid "Get updates before public release"
+msgstr "જાહેર રિલીઝ પહેલાં અપડેટ્સ મેળવો"
+
+msgid "Test new features in advance"
+msgstr "નવા ફીચર્સનું પૂર્વે પરીક્ષણ કરો"
+
+msgid "Try improvements early"
+msgstr "સુધારાઓને વહેલા અજમાવો"
+
+msgid "Stay ahead with new changes"
+msgstr "નવા ફેરફારો સાથે આગળ રહો"
+
+msgid "Testing Purpose"
+msgstr "પરીક્ષણનો ઉદ્દેશ"
+
+msgid "Features may still be under testing"
+msgstr "ફીચર્સ હજુ પણ પરીક્ષણ હેઠળ હોઈ શકે છે"
+
+msgid "Some options may change later"
+msgstr "કેટલાક વિકલ્પો પછી બદલાઈ શકે છે"
+
+msgid "Minor issues may occur"
+msgstr "નાના મુદ્દા થઈ શકે છે"
+
+msgid "Used for feedback and improvements"
+msgstr "ફીડબેક અને સુધારાઓ માટે ઉપયોગમાં લેવાય છે"
+
+msgid "Safety Notice"
+msgstr "સુરક્ષા સૂચના"
+
+msgid "Recommended for staging sites"
+msgstr "સ્ટેજિંગ સાઇટ્સ માટે ભલામણ કરવામાં આવે છે"
+
+msgid "Avoid enabling on live websites"
+msgstr "લાઇવ વેબસાઇટ્સ પર સક્રિય કરવા ટાળો"
+
+msgid "Take backup before testing"
+msgstr "ટેસ્ટિંગ પહેલાં બેકઅપ લો"
+
+msgid "Disable anytime if needed"
+msgstr "જરૂર પડે ત્યારે ક્યારે પણ નિષ્ક્રિય કરો"
+
+msgid "Update Control"
+msgstr "અપડેટ નિયંત્રણ"
+
+msgid "Receive beta notifications"
+msgstr "બેટા સૂચનાઓ મેળવો"
+
+msgid "Updates are not installed automatically"
+msgstr "અપડેટ્સ આપોઆપ ઇન્સ્ટોલ નથી થાય"
+
+msgid "You control when to update"
+msgstr "તમે અપડેટ ક્યારે કરવું તે નિયંત્રિત કરો"
+
+msgid "Switch on/off anytime"
+msgstr "ક્યારે પણ ચાલુ/બંધ કરો"
+
+msgid "Beta Program Access"
+msgstr "બેટા પ્રોગ્રામ ઍક્સેસ"
+
+msgid ""
+"Get early access to upcoming features and improvements before they are officially "
+"released. Beta versions may include experimental updates and should be used for "
+"testing purposes only."
+msgstr ""
+"આગામી ફીચર્સ અને સુધારાઓ માટે સત્તાવાર રિલીઝ પહેલા વહેલી ઍક્સેસ મેળવો. બેટા વર્ઝન્સમાં પ્રયોગાત્મક "
+"અપડેટ્સ હોઈ શકે છે અને તે માત્ર ટેસ્ટિંગના હેતુઓ માટે ઉપયોગમાં લેવાય જોઈએ."
+
+msgid "Enable Beta Updates"
+msgstr "બેટા અપડેટ્સ સક્રિય કરો"
+
+msgid ""
+"Receive notifications and access to beta releases. Updates will not be installed "
+"automatically."
+msgstr "સૂચનાઓ મેળવો અને બેટા રિલીઝમાં ઍક્સેસ મેળવો. અપડેટ્સ આપોઆપ ઇન્સ્ટોલ નહીં થાય."
+
+msgid "Beta Usage Notice"
+msgstr "બેટા ઉપયોગ સૂચના"
+
+msgid "Beta versions may include unfinished or experimental features"
+msgstr "બેટા વર્ઝન્સમાં અધૂરી અથવા પ્રયોગાત્મક ફીચર્સ હોઈ શકે છે"
+
+msgid "Some features may change or be removed in future updates"
+msgstr "કેટલાક ફીચર્સ ભવિષ્યના અપડેટ્સમાં બદલાઈ શકે છે અથવા દૂર થઈ શકે છે"
+
+msgid "Minor bugs or performance issues may occur"
+msgstr "નાના બગ્સ અથવા પ્રદર્શનના મુદ્દા થઈ શકે છે"
+
+msgid "We recommend enabling beta only on test or staging sites"
+msgstr "અમે ભલામણ કરીએ છીએ કે બેટા માત્ર ટેસ્ટ અથવા સ્ટેજિંગ સાઇટ્સ પર સક્રિય કરો"
+
+msgid ""
+"Beta versions are intended for testing purposes. Do not enable on live production "
+"websites without proper backups."
+msgstr ""
+"બેટા વર્ઝન્સ ટેસ્ટિંગના હેતુઓ માટે છે. યોગ્ય બેકઅપ વિના લાઇવ પ્રોડક્શન વેબસાઇટ્સ પર સક્રિય ન કરો."
+
+msgid "Welcome To GSheetConnector"
+msgstr "GSheetConnector માં આપનું સ્વાગત છે"
+
+msgid ""
+"GSheetConnector is a powerful automation plugin that syncs WordPress data with "
+"Google Sheets in real time. It supports WooCommerce, Easy Digital Downloads, and "
+"popular form plugins such as WPForms, Contact Form 7, Elementor Forms, along with "
+"10+ additional WordPress integrations for efficient data management."
+msgstr ""
+"GSheetConnector એક શક્તિશાળી automation plugin છે જે WordPress ડેટાને Google Sheets સાથે "
+"real time માં sync કરે છે. તે WooCommerce, Easy Digital Downloads, અને WPForms, Contact "
+"Form 7, Elementor Forms જેવા લોકપ્રિય form plugins ને સપોર્ટ કરે છે, સાથે કાર્યક્ષમ ડેટા "
+"મેનેજમેન્ટ માટે 10+ વધારાના WordPress integrations પણ સપોર્ટ કરે છે."
+
+msgid "Connected Email Account"
+msgstr "જોડાયેલ ઇમેઇલ ખાતું"
+
+msgid "Form Name"
+msgstr "ફોર્મ નામ"
+
+msgid "Feed Name"
+msgstr "ફીડ નામ"
+
+msgid "Sheet Name"
+msgstr "શીટનું નામ"
+
+msgid "Not connected"
+msgstr "જોડાયેલ નથી"
+
+msgid "No Form Feeds Created Yet"
+msgstr "હજી સુધી કોઈ ફોર્મ ફીડ્સ બનાવવામાં આવ્યા નથી"
+
+msgid ""
+"Connect your form to Google Sheets to automatically sync submissions in real time. "
+"Create a feed to start sending data to your spreadsheet."
+msgstr ""
+"તમારા ફોર્મને Google Sheets સાથે જોડવા માટે સતત મૂળભૂત પ્રકાશન છે. ડેટા તમારા સ્પ્રેડશીટમાં "
+"મોકલવા માટે ફીડ બનાવો."
+
+msgid "Create Feed"
+msgstr "ફીડ બનાવો"
+
+msgid "Let's Connect"
+msgstr "ચાલો જોડાઈએ"
+
+msgid "Setup Guide & Troubleshooting"
+msgstr "સેટઅપ માર્ગદર્શિકા અને સમસ્યાનો ઉકેલ"
+
+msgid ""
+"Sync WPForms data with Google Sheets in real-time effortlessly and accurately."
+msgstr "WPForms ડેટાને Google Sheets સાથે રિયલ-ટાઈમમાં સહેલાઈથી અને ચોક્કસ રીતે સિંક કરો."
+
+msgid "Getting Started"
+msgstr "શરૂઆત કરવી"
+
+msgid "Installation Process"
+msgstr "ઇન્સ્ટોલેશન પ્રક્રિયા"
+
+msgid "Integration with Google (Existing Method)"
+msgstr "ગૂગલ સાથે ઇન્ટિગ્રેશન (હાલની પદ્ધતિ)"
+
+msgid "Integration with Google (Service Method)"
+msgstr "Google સાથે એકીકરણ (સેવા પદ્ધતિ)"
+
+msgid "Integration of WP Forms with Google Sheet"
+msgstr "WP Forms નું Google Sheet સાથે ઇન્ટિગ્રેશન"
+
+msgid "Docs & Troubleshooting"
+msgstr "દસ્તાવેજો અને સમસ્યાનો ઉકેલ"
+
+msgid "How to Enable Debugging in WordPress"
+msgstr "WordPress માં ડિબગિંગ કેવી રીતે સક્રિય કરવું"
+
+msgid "Invalid OAuth2 token"
+msgstr "અમાન્ય OAuth2 ટોકન"
+
+msgid "Change Date/Time Format and Time Zone in Google Sheets"
+msgstr "Google Sheets માં તારીખ/સમય ફોર્મેટ અને સમય ઝોન બદલવો"
+
+msgid "Additional Resources"
+msgstr "વધારાના સ્ત્રોતો"
+
+msgid "Integration with Google (Manual Method)"
+msgstr "Google સાથે એકીકરણ (હાથથી પદ્ધતિ)"
+
+msgid "Automatic Select Spreadsheet"
+msgstr "આપોઆપ સ્પ્રેડશીટ પસંદ કરો"
+
+msgid "Role Settings"
+msgstr "ભૂમિકા સેટિંગ્સ"
+
+msgid "Plugins by Category"
+msgstr "શ્રેણી દ્વારા પ્લગઇન્સ"
+
+msgid "Find the perfect connector for your WordPress workflow."
+msgstr "તમારા WordPress કાર્યપ્રવાહ માટે યોગ્ય કનેક્ટર શોધો."
+
+msgid "Contact Form Connectors"
+msgstr "સંપર્ક ફોર્મ કનેક્ટર્સ"
+
+msgid "6 plugins available"
+msgstr "6 પ્લગઇન્સ ઉપલબ્ધ"
+
+msgid "eCommerce Connectors"
+msgstr "eCommerce કનેક્ટર્સ"
+
+msgid "2 plugins available"
+msgstr "2 પ્લગઇન્સ ઉપલબ્ધ"
+
+msgid "Page Builder Forms"
+msgstr "પેજ બિલ્ડર ફોર્મ્સ"
+
+msgid "3 plugins available"
+msgstr "3 પ્લગઇન્સ ઉપલબ્ધ"
+
+msgid "WP Core Connector"
+msgstr "WP કોર કનેક્ટર"
+
+msgid "1 plugin available"
+msgstr "1 પ્લગઇન ઉપલબ્ધ"
+
+msgid "Free Plugins"
+msgstr "મફત પ્લગઇન્સ"
+
+msgid "12 plugin available"
+msgstr "12 પ્લગઇન ઉપલબ્ધ"
+
+msgid "Need more support? We're here to help."
+msgstr "વધુ સહાયની જરૂર છે? અમે અહીં મદદ કરવા માટે છીએ."
+
+msgid "Submit a Support Ticket"
+msgstr "સહાય ટિકિટ સબમિટ કરો"
+
+msgid "Our fast and friendly support team is always happy to help!"
+msgstr "અમારી ઝડપી અને મિત્રતા સહાય ટીમ હંમેશા મદદ કરવા માટે ખુશ છે!"
+
+msgid "Amazing Key Features"
+msgstr "આશ્ચર્યજનક મુખ્ય વિશેષતાઓ"
+
+msgid "Everything You Need to Sync Data"
+msgstr "ડેટા સમકક્ષ કરવા માટેની તમારી જરૂરિયાતો"
+
+msgid ""
+"Common features shared across every GSheetConnector Pro add-on built for "
+"reliability, flexibility, and scale."
+msgstr ""
+"વિશ્વસનીયતા, લવચીકતા અને સ્કેલ માટે બનાવવામાં આવેલા દરેક GSheetConnector Pro એડ-ઓનમાં શેર "
+"કરેલ સામાન્ય વિશેષતાઓ."
+
+msgid "Google Sheets API v4"
+msgstr "Google Sheets API v4"
+
+msgid "One-Click Authentication"
+msgstr "એક-ક્લિક પ્રમાણન"
+
+msgid "Click & Fetch Automation"
+msgstr "ક્લિક અને ફેચ ઓટોમેશન"
+
+msgid "Create New Spreadsheet"
+msgstr "નવી સ્પ્રેડશીટ બનાવો"
+
+msgid "Manual Sheet / Tab Name"
+msgstr "હાથથી શીટ / ટેબ નામ"
+
+msgid "Freeze & Color Headers"
+msgstr "ફ્રીઝ અને રંગ હેડર્સ"
+
+msgid "Automated Sheet & Tab"
+msgstr "ઓટોમેટેડ શીટ અને ટેબ"
+
+msgid "Multiple Feeds to Sheets"
+msgstr "બહુવિધ ફીડ્સથી શીટ્સ"
+
+msgid "Send Missed Entries to GSheet"
+msgstr "છૂટી ગયેલી એન્ટ્રીઓ GSheetમાં મોકલો"
+
+msgid " Smart Tags"
+msgstr " સ્માર્ટ ટૅગ્સ"
+
+msgid "Drag-and-Drop Column Order"
+msgstr "ડ્રેગ-એન્ડ-ડ્રોપ કૉલમ ઓર્ડર"
+
+msgid "Headers On / Off + Rename"
+msgstr "હેડર્સ ચાલુ / બંધ + નામ બદલો"
+
+msgid "Sync Past Entries"
+msgstr "ગયા એન્ટ્રીઓ સમંકલન"
+
+msgid "Role Management"
+msgstr "ભૂમિકા વ્યવસ્થાપન"
+
+msgid "Quick Configuration"
+msgstr "ઝડપી રૂપરેખાંકન"
+
+msgid "Multi-Language Support"
+msgstr "બહુભાષી સપોર્ટ"
+
+msgid "Multi-Site Support"
+msgstr "બહુસાઇટ સપોર્ટ"
+
+msgid "Latest WP & PHP Support"
+msgstr "તાજેતરના WP & PHP સપોર્ટ"
+
+msgid "Upgrade to Pro"
+msgstr "પ્રો માટે અપગ્રેડ કરો"
+
+msgid "View Full Features"
+msgstr "પૂર્ણ વિશેષતાઓ જુઓ"
+
+msgid "Processing"
+msgstr "પ્રોસેસિંગ"
+
+msgid "Sheet"
+msgstr "શીટ"
+
+msgid "Instant"
+msgstr "તાત્કાલિક"
+
+msgid "Real-time updates"
+msgstr "વાસ્તવિક સમયના અપડેટ"
+
+msgid "100%"
+msgstr "100%"
+
+msgid "Accuracy"
+msgstr "સચોટતા"
+
+msgid "Flexible"
+msgstr "લવચીક"
+
+msgid "Custom mapping"
+msgstr "કસ્ટમ મેપિંગ"
+
+msgid "Video Tutorials"
+msgstr "વિડિયો ટ્યુટોરિયલ"
+
+msgid "Back to List"
+msgstr "યાદીમાં પાછા જાઓ"
+
+msgid "This form has no fields to send."
+msgstr "આ ફોર્મમાં મોકલવા માટે ખેતરો નથી."
+
+msgid "Form Field"
+msgstr "ફોર્મ ફીલ્ડ"
+
+msgid "Webhook Key"
+msgstr "વેબહુક કી"
+
+msgid "Something went wrong. Please reload the page and try again."
+msgstr "કશું જ ખોટેું થયું. કૃપા કરીને પેજ નવલોડ કરો અને ફરીથી પ્રયાસ કરો."
+
+msgid "Edit Webhook Feed"
+msgstr "વેબહુક ફીડને સંપાદિત કરો"
+
+msgid "Choose a form and set where its entries are sent."
+msgstr "એક ફોર્મ પસંદ કરો અને કહો કે તેની પ્રવેશો ક્યાં મોકલાવાં છે."
+
+msgid "Documentation"
+msgstr "દસ્તાવેજીકરણ"
+
+msgid "Enable Webhook Feed"
+msgstr "Enable Webhook Feedને સક્રિય કરો"
+
+msgid "Turn on to send form data to the webhook URL."
+msgstr "ફોર્મના ડેટાને વેબહુક URL તરફ મોકલવા માટે સક્રિય કરો."
+
+msgid "Webhook Name"
+msgstr "વેબહુક નામ"
+
+msgid "Please fill out this field"
+msgstr "કૃપા કરીને આ ક્ષેત્ર ભરો"
+
+msgid "Webhook URL"
+msgstr "વેબહુક URL"
+
+msgid "Method"
+msgstr "પદ્ધતિ"
+
+msgid "POST"
+msgstr "POST"
+
+msgid "Select WPForms Form"
+msgstr "WPForms ફોર્મ પસંદ કરો"
+
+msgid "Form Field Mapping"
+msgstr "ફોર્મ ફીલ્ડ મેપિંગ"
+
+msgid "Every field of the selected form is sent, using its label as the webhook key."
+msgstr ""
+"પસંદ કરેલ ફોર્મના દરેક ફીલ્ડને મોકલવામાં આવે છે, જ્યારે તેની લેબલ ને વેબહુક કી તરીકે ઉપયોગ કરવામાં "
+"આવે છે."
+
+msgid "Add Field"
+msgstr "ફીલ્ડ ઉમેરો"
+
+msgid "Format"
+msgstr "ફોર્મેટ"
+
+msgid "JSON"
+msgstr "JSON"
+
+msgid "WordWrap"
+msgstr "વોર્ડરાપ"
+
+msgid "Webhook Notes"
+msgstr "વેબહુક નોંધો"
+
+msgid "Send WPForms data to external services with webhooks."
+msgstr "WPFormsના ડેટાને વૈદ્ય સેવાઓમાં વેબહુક દ્વારા મોકલવું."
+
+msgid "Keep your webhook URL private."
+msgstr "તમારી વેબહુક URL ને ખાનગી રાખો."
+
+msgid "The webhook URL must start with https://"
+msgstr "વેબહુક URL https:// થી શરૂ થાય છે."
+
+msgid "Repeater fields are sent as a list of rows, with field labels as keys."
+msgstr "રિપિટર ફીલ્ડને પંક્તિની યાદી તરીકે મોકલવામાં આવે છે, ખેતરની લેબલ કી તરીકે."
+
+msgid ""
+"Turn on Enable Webhook, or entries will not be sent. Make sure the Webhook URL is "
+"not blank, otherwise you can not turn it on."
+msgstr ""
+"Enable Webhook સહિત સક્રિય કરો, અથવા પ્રવેશો મોકલવામાં નહીં આવે. ખાતરી કરો કે વેબહુક URL "
+"ખાલી નથી, અન્યથા તમે તેને સક્રિય કરી શકતા નથી."
+
+msgid "JSON:"
+msgstr "JSON:"
+
+msgid ""
+"Sends the entry as structured data in JSON format. Use it for automation tools and "
+"CRM platforms. Do not use WordWrap with these, because the data will be sent blank."
+msgstr ""
+"પ્રવેશને JSON ફોર્મેટમાં ગોઠવાયેલ ડેટા તરીકે મોકલે છે. તેને ઓટોયમેશન સાધનો અને CRM પ્લેટફોર્મ માટે "
+"ઉપયોગ કરો. આ સાથે વોર્ડરાપનો ઉપયોગ ના કરો, કારણકે ડેટા ખાલી મોકલાશે."
+
+msgid "WordWrap:"
+msgstr "વોર્ડરાપ:"
+
+msgid ""
+"Breaks long text into shorter lines, so it is easier to read. Use it for text "
+"messages in messaging platforms."
+msgstr ""
+"લાંબી લખાણને લઘુતર પંક્તિઓમાં તોડે છે, જેથી તે વાંચવામાં સરળ બને. મેસેજિંગ પ્લેટફોર્મમાં ટેક્સ્ટ સંદેશા માટે "
+"તેનો ઉપયોગ કરો."
+
+msgid "Webhook"
+msgstr "વેબહુક"
+
+msgid "Paste a URL from"
+msgstr "ઉપયોગ કરો URL પેસ્ટ કરો"
+
+msgid "webhook.site"
+msgstr "webhook.site"
+
+msgid ", then submit the form."
+msgstr ", પછી ફોર્મ સબમિટ કરો."
+
+msgid "Sending..."
+msgstr "બેંચ કરવાનો…"
+
+msgid "Send Test Data"
+msgstr "પરીક્ષણ ડેટા મોકલો"
+
+msgid "Saving..."
+msgstr "સાચવાઈ રહ્યું છે..."
+
+msgid " Save Settings"
+msgstr "સેટિંગ્સ સાચવો"
+
+msgid "Plugin Preferences"
+msgstr "પ્લગિન પસંદગીઓ"
+
+msgid ""
+"Manage how plugin settings and data are handled when the plugin is uninstalled."
+msgstr ""
+"જ્યારે પ્લગિન અનઇન્સ્ટોલ થાય ત્યારે પ્લગિનની સેટિંગ્સ અને ડેટા કેવી રીતે સંચાલિત થાય છે તે મેનેજ કરો."
+
+msgid "Delete Plugin Data on Uninstall"
+msgstr "અનઇન્સ્ટોલ પર પ્લગિન ડેટા કાઢી નાખો"
+
+msgid "Removes all plugin data (options, metadata) when the plugin is deleted."
+msgstr "જ્યારે પ્લગિન કાઢી નાખવામાં આવે છે ત્યારે તમામ પ્લગિન ડેટા (વિકલ્પો, મેટાડેટા) દૂર કરે છે."
+
+msgid "Uninstall Data Notice"
+msgstr "અનઇન્સ્ટોલ ડેટા સૂચના"
+
+msgid "Enable this option only if you want a complete cleanup"
+msgstr "આ વિકલ્પને માત્ર ત્યારે જ સક્રિય કરો જ્યારે તમે સંપૂર્ણ સફાઈ કરવા માંગતા હો."
+
+msgid "All plugin settings and data will be permanently removed"
+msgstr "બધા પ્લગિન સેટિંગ્સ અને ડેટા શાશ્વત રીતે દૂર કરવામાં આવશે"
+
+msgid "Incorrect settings can delete all sensitive form and user data"
+msgstr "અસત્ય સેટિંગ્સ તમામ સંવેદનશીલ ફોર્મ અને યુઝર ડેટા કાઢી નાખી શકે છે"
+
+msgid "Confirm Data Deletion"
+msgstr "ડેટા કાઢી નાખવાની પુષ્ટિ કરો"
+
+msgid ""
+"Enabling this option will permanently delete all plugin data, including settings "
+"and integrations, when the plugin is uninstalled."
+msgstr ""
+"આ વિકલ્પને સક્રિય કરવાથી પ્લગિન અનઇન્સ્ટોલ કરતી વખતે તમામ પ્લગિન ડેટા, સેટિંગ્સ અને ઇન્ટિગ્રેશન્સ "
+"સહિત, શાશ્વત રીતે કાઢી નાખવામાં આવશે."
+
+msgid ""
+"If you plan to upgrade from Free to Pro, you may lose your existing configuration "
+"data."
+msgstr ""
+"જો તમે ફ્રીથી પ્રો અપગ્રેડ કરવાની યોજના બનાવતા હો, તો તમે તમારી હાલની કન્ફિગરેશન ડેટા ગુમાવી "
+"શકો છો."
+
+msgid "Proceed only if you want a complete cleanup. This action cannot be undone."
+msgstr ""
+"ફક્ત ત્યારે જ આગળ વધો જ્યારે તમે સંપૂર્ણ સફાઈ કરવા માંગતા હો. આ ક્રિયા પાછી ખેંચી શકાતી નથી."
+
+msgid "Enable Deletion"
+msgstr "કાઢી નાખવાની સક્રિયતા"
+
+msgid "GSheetConnector"
+msgstr "GSheetConnector"
+
+msgid "Your connection has expired or hasn’t been set up yet."
+msgstr "તમારો કનેક્શન સમાપ્ત થઈ ગયો છે અથવા હજુ સેટઅપ કરવામાં આવ્યો નથી."
+
+msgid ""
+"Your Google connection for <strong>GSheetConnector for WPForms</strong> is missing "
+"or expired. Please authenticate to continue syncing data without interruptions."
+msgstr ""
+"તમારું Google જોડાણ <strong>GSheetConnector for WPForms</strong> જનક છે અથવા ખત્મ થઈ "
+"ગયું છે. કૃપા કરીને નિયંત્રણ માહીતી ચાલુ રાખવા માટે ઓળખો."
+
+msgid "Authenticate Now"
+msgstr "હવે પ્રમાણિત કરો"
+
+msgid "Learn How"
+msgstr "શીખો કેવી રીતે"
+
+msgid "GDPR & Privacy Policy"
+msgstr "GDPR & ગોપનીયતા નીતિ"
+
+msgid ""
+"Manage the notices displayed on your connected forms and your website’s Privacy "
+"Policy page. Customize the messages to explain how submitted information may be "
+"used and stored."
+msgstr ""
+"તમારા કનેક્ટ થયેલા ફોર્મ્સ અને તમારી વેબસાઇટની ગોપનીયતા નીતિના પાનું પર દર્શાવતાં સૂચનાઓનું "
+"સંચાલન કરો. રજૂ થયેલી માહિતી કેવી રીતે ઉપયોગમાં લેવાઈ શકે છે અને સંગ્રહિત થાય છે તે સમજાવવાની "
+"સૂચનાને કસ્ટમાઇઝ કરો."
+
+msgid "Enable GDPR Notice"
+msgstr "GDPR સૂચના સક્રિય કરો"
+
+msgid ""
+"Display a notice below WPForms forms connected to Google Sheets through "
+"GSheetConnector."
+msgstr ""
+"GSheetConnectorનાં માધ્યમથી Google Sheets સાથે જોડાયેલ WPForms ફોર્મ્સની નીચે સૂચના બતાવો."
+
+msgid ""
+"You can customize this message using the text editor above. The notice is "
+"displayed only when this setting is enabled."
+msgstr ""
+"આ સંદેશાને ટૅકટ્સ દ્વારા જુવો કરવા માટે સમાયોજિત કરી શકો છો. આ સૂચના માત્ર ત્યારે જ દેખાય છે "
+"જ્યારે આ સેટિંગ સક્રિય હોય."
+
+msgid "Enable “Powered by GSheetConnector” credit"
+msgstr "“GSheetConnector દ્વારા શક્તિ મેળવવામાં” ક્રેડિટ સક્રિય કરો"
+
+msgid "Show a small credit link below your WPForms forms."
+msgstr "તમારા WPForms ફોર્મ ભોકવામાં નાના ક્રેડિટ લિંક બતાવો."
+
+msgid "Preview of the branding credit"
+msgstr "બ્રાંડિંગ ક્રેડિટનો પૂર્વાવલોકન"
+
+msgid "Display"
+msgstr "દિવસ"
+
+msgid "Visible beneath the form notice"
+msgstr "ફોર્મની સૂચનાના નીચે દેખાય છે"
+
+msgid "Hidden"
+msgstr "ગૂમ થવું"
+
+msgid "Add rel=\"nofollow\" to the branding link"
+msgstr "બ્રાંડિંગ લિંકને rel=\"nofollow\" ઉમેરો"
+
+msgid "Enable Privacy Policy Notice"
+msgstr "ગોપનીયતા નીતિના સૂચનાને સક્રિય કરો"
+
+msgid "Display a privacy notice on your website’s designated Privacy Policy page."
+msgstr "તમારા વેબસાઇટની નિયત પ્રાઇવસી નીતિ પૃષ્ઠ પર પ્રાઇવસી સૂચના બતાવો."
+
+msgid "Display On"
+msgstr "જે પર દર્શાવો"
+
+msgid "Shown on your website’s designated Privacy Policy page."
+msgstr "તમારી વેબસાઇટની નિર્ધારિત ગોપનીયતા નીતિ પૃષ્ઠ પર દર્શાવાય છે."
+
+msgid "View Privacy Policy Page"
+msgstr "ગોપનીયતા નીતિ પૃષ્ઠ જુઓ"
+
+msgid "No Privacy Policy page has been selected. Please configure one in %s."
+msgstr "કોઈ પ્રાઇવસી નીતિ પૃષ્ઠ પસંદ કરાયું નથી. કૃપા કરીને %sમાં એક કોન્ફિગર કરો."
+
+msgid "Settings → Privacy"
+msgstr "સેટિંગ્સ → પ્રાઇવસી"
+
+msgid ""
+"Customize this message to match your website’s data practices. It is displayed "
+"only on the Privacy Policy page, when this setting is enabled."
+msgstr ""
+"તમારા વેબસાઇટના ડેટા પ્રથાઓને અનુરૂપ આ સંદેશાને કસ્ટમાઇઝ કરો. આના સેટિંગ સક્રિય હોય ત્યારે માત્ર "
+"પ્રાઇવસી નીતિ પૃષ્ઠ પર દર્શાવાય છે."
+
+msgid "GDPR Notices"
+msgstr "GDPR સૂચનાઓ"
+
+msgid "Form Preview"
+msgstr "ફોર્મ પૂર્વાવલોકન"
+
+msgid "Form #%d"
+msgstr "ફોર્મ #%d"
+
+msgid "No forms found"
+msgstr "કોઈ ફોર્મ મળ્યું નથી"
+
+msgid "Permission Not Allowed"
+msgstr "પરવાનગી મંજૂર નથી"
+
+msgid "Unlock Role-Based Access Control"
+msgstr "રોલ આધારિત ઍક્સેસ નિયંત્રણ અનલોક કરો"
+
+msgid "Advanced options are available in PRO"
+msgstr "અદ્યતન વિકલ્પો PRO માં ઉપલબ્ધ છે"
+
+msgid "Role Permissions"
+msgstr "રોલ પરવાનગીઓ"
+
+msgid "Allow specific WordPress roles"
+msgstr "વિશિષ્ટ WordPress રોલને મંજૂરી આપો"
+
+msgid "Enable/disable integration access"
+msgstr "એકીકરણ ઍક્સેસ સક્રિય/નિષ્ક્રિય કરો"
+
+msgid "Control form feed visibility"
+msgstr "ફોર્મ ફીડ દૃશ્યતા નિયંત્રિત કરો"
+
+msgid "Restrict settings management"
+msgstr "સેટિંગ્સ મેનેજમેન્ટને પ્રતિબંધિત કરો"
+
+msgid "Security Control"
+msgstr "સુરક્ષા નિયંત્રણ"
+
+msgid "Prevent unauthorized changes"
+msgstr "અધિકૃત ફેરફારોને રોકો"
+
+msgid "Secure Google Sheet credentials"
+msgstr "ગૂગલ શીટના પ્રમાણપત્રોને સુરક્ષિત કરો"
+
+msgid "Role-based configuration control"
+msgstr "ભૂમિકા આધારિત કન્ફિગરેશન નિયંત્રણ"
+
+msgid "Protect integration settings"
+msgstr "ઇન્ટિગ્રેશન સેટિંગ્સને સુરક્ષિત કરો"
+
+msgid "Management Benefits"
+msgstr "મેનેજમેન્ટ ફાયદા"
+
+msgid "Grant access to trusted editors"
+msgstr "વિશ્વસનીય સંપાદકોને ઍક્સેસ આપો"
+
+msgid "Hide settings from subscribers"
+msgstr "સબ્સ્ક્રાઇબર્સથી સેટિંગ્સ છુપાવો"
+
+msgid "Team-based permission structure"
+msgstr "ટીમ આધારિત પરવાનગીની રચના"
+
+msgid "Improved dashboard security"
+msgstr "સુધારેલ ડેશબોર્ડ સુરક્ષા"
+
+msgid "Audit & Monitoring"
+msgstr "ઓડિટ અને મોનિટરિંગ"
+
+msgid "Track role-based changes"
+msgstr "ભૂમિકા આધારિત ફેરફારોને ટ્રેક કરો"
+
+msgid "Monitor integration access"
+msgstr "ઇન્ટિગ્રેશન ઍક્સેસને મોનિટર કરો"
+
+msgid "Review permission updates"
+msgstr "પરવાનગીના અપડેટ્સની સમીક્ષા કરો"
+
+msgid "Maintain admin accountability"
+msgstr "એડમિન જવાબદારી જાળવો"
+
+msgid "Access Management"
+msgstr "ઍક્સેસ મેનેજમેન્ટ"
+
+msgid ""
+"Control which user roles are allowed to access and manage the Google Sheets "
+"integration for your forms."
+msgstr ""
+"કંટ્રોલ કરો કે કયા યુઝર ભૂમિકાઓને તમારા ફોર્મ માટે ગૂગલ શીટ્સ ઇન્ટિગ્રેશન ઍક્સેસ અને મેનેજ કરવાની "
+"મંજૂરી છે."
+
+msgid "Plugin Access Control"
+msgstr "પ્લગિન ઍક્સેસ નિયંત્રણ"
+
+msgid "Control who can access and manage the GSheetConnector plugin settings."
+msgstr "કંટ્રોલ કરો કે કોણ GSheetConnector પ્લગિન સેટિંગ્સને ઍક્સેસ અને મેનેજ કરી શકે છે."
+
+msgid "Administrator"
+msgstr "પ્રશાસક"
+
+msgid "Permission Guidelines"
+msgstr "પરવાનગી માર્ગદર્શિકા"
+
+msgid "Control which user roles can access the GSheetConnector plugin"
+msgstr "કંટ્રોલ કરો કે કયા યુઝર ભૂમિકાઓ GSheetConnector પ્લગિનને ઍક્સેસ કરી શકે છે"
+
+msgid "Allow selected users to manage Google Sheets integration settings"
+msgstr "ચૂંટાયેલા યુઝર્સને ગૂગલ શીટ્સ ઇન્ટિગ્રેશન સેટિંગ્સને મેનેજ કરવાની મંજૂરી આપો"
+
+msgid "Restrict access to sensitive features like feeds, logs, and configurations"
+msgstr "ફીડ્સ, લોગ્સ અને કન્ફિગરેશન્સ જેવી સંવેદનશીલ સુવિધાઓને ઍક્સેસને પ્રતિબંધિત કરો"
+
+msgid "Only enabled roles will see the plugin menu in the admin panel"
+msgstr "ફક્ત સક્રિય ભૂમિકાઓને એડમિન પેનલમાં પ્લગિન મેનુ જોવા મળશે"
+
+msgid "Recommended: Allow only Administrators and trusted Editors"
+msgstr "સૂચવવામાં આવ્યું: ફક્ત એડમિનિસ્ટ્રેટર્સ અને વિશ્વસનીય સંપાદકોને મંજૂરી આપો"
+
+msgid "General Settings"
+msgstr "સામાન્ય સેટિંગ્સ"
+
+msgid "Version Control"
+msgstr "વર્ષન નિયંત્રણ"
+
+msgid "Webhooks"
+msgstr "વેબહુક"
+
+msgid "Webhooks Integrations"
+msgstr "વેબહુક ઈન્ટગ્રેશન્સ"
+
+msgid "Configure webhook feeds to send your WPForms submissions"
+msgstr "તમે તમારા WPForms સબમિશન્સ મોકલવા માટે વેબહુક ફીડ્સ ગોઠવો."
+
+msgid "Add Webhook Feed"
+msgstr "વેબહુક ફीड ઉમેરો"
+
+msgid "Close"
+msgstr "બંધ કરો"
+
+msgid ""
+"Create a webhook by entering a webhook name and selecting the WPForms you want to "
+"connect."
+msgstr "એક વેબહુક બનાવો ویبહુક નામ દાખલ કરીને અને ગુલાબી વિયોગનો પસંદ કરીને."
+
+msgid "Please select this field"
+msgstr "કૃપા કરીને આ ફીલ્ડ પસંદ કરો"
+
+msgid "WPForms Form"
+msgstr "WPForms ફોર્મ"
+
+msgid "Status"
+msgstr "સ્થિતિ"
+
+msgid "Actions"
+msgstr "ક્રિયાઓ"
+
+msgid "No webhook Feeds found."
+msgstr "કોઈ વેબહુક ફીડ મળ્યું નથી."
+
+msgid "URL not set"
+msgstr "URL સેટ નથી"
+
+msgid "Set the webhook URL to enable this webhook."
+msgstr "આ વેબહુક સક્રિય કરવા માટે વેબહુક URL સેટ કરો."
+
+msgid "Enable or disable this webhook"
+msgstr "આ વેબહુકને સક્રિય અથવા અક્ષ્રીકૃત કરો"
+
+msgid "Edit"
+msgstr "સંપાદિત કરો"
+
+msgid "%d webhook"
+msgstr "%d વેબહુક"
+
+msgid "Unlock multiple webhook feeds"
+msgstr "ઘણાં વેબહુક ફીડને અનલૉક કરો"
+
+msgid ""
+"The free version includes one webhook feed. Upgrade to Pro to connect more forms "
+"and send entries to multiple integrations services."
+msgstr ""
+"મફત સંસ્કરણમાં એક વેબહુક ફીડનો સમાવેશ થાય છે. વધુ ફોર્મ સાથે કનેક્ટ કરવા અને અનેક સંકલન સેવાઓમાં "
+"પ્રવેશ મોકલવા માટે પ્રો માટે અપગ્રેડ કરો."
+
+msgid "Delete Webhook Feed"
+msgstr "વેબહુક ફીડ કાઢી નાખો"
+
+msgid "Are you sure you want to delete this webhook Feed?"
+msgstr "શું તમે આશ્વસ્થી છો કે તમે આ વેબહુક ફીડને કાઢી નાખવા માંગો છો?"
+
+msgid "WPForms Connected with Google Sheets."
+msgstr "WPForms Google Sheets સાથે જોડાયેલ છે."
+
+msgid "Not Connected"
+msgstr "જોડાયેલ નથી"
+
+msgid "No WPForms are Connected with Google Sheets."
+msgstr "કોઈ WPForms Google Sheets સાથે જોડાયેલ નથી."
+
+msgid "Google Sheets Integration"
+msgstr "Google Sheets ઇન્ટિગ્રેશન"
+
+msgid ""
+"Connect WPForms to Google Sheets using a secure service account. Upload your JSON "
+"credentials and share your spreadsheet with the service account email to enable "
+"syncing."
+msgstr ""
+"એક સુરક્ષિત સર્વિસ એકાઉન્ટનો ઉપયોગ કરીને WPForms ને Google Sheets સાથે જોડો. સિંકિંગ સક્ષમ "
+"કરવા માટે તમારી JSON ક્રેડેન્શિયલ્સ અપલોડ કરો અને તમારો સ્પ્રેડશીટ સર્વિસ એકાઉન્ટ ઇમેલ સાથે શેર "
+"કરો."
+
+msgid "Upload or paste your JSON credentials"
+msgstr "તમારા JSON પ્રમાણપત્રો અપલોડ કરો અથવા પેસ્ટ કરો"
+
+msgid "Service Account JSON File"
+msgstr "સેવા ખાતા JSON ફાઇલ"
+
+msgid "Paste your service account JSON credentials here..."
+msgstr "તમારા service account JSON credentials અહીં પેસ્ટ કરો..."
+
+msgid "This JSON file is used for authentication and is stored securely."
+msgstr "આ JSON file authentication માટે વપરાય છે અને સુરક્ષિત રીતે સંગ્રહિત થાય છે."
+
+msgid ""
+"Choose your service account JSON file. Its contents will be auto-filled above."
+msgstr "તમારી સેવા ખાતા JSON ફાઇલ પસંદ કરો. તેની સામગ્રી ઉપર આપોઆપ ભરાશે."
+
+msgid ""
+"To enable syncing, share your Google Sheet with the service account email "
+"connected to this plugin and grant Editor access."
+msgstr ""
+"સમંકલન સક્ષમ કરવા માટે, આ પ્લગિન સાથે જોડાયેલા સેવા ખાતા ઇમેલ સાથે તમારા Google Sheet ને શેર "
+"કરો અને સંપાદકની ઍક્સેસ આપો."
+
+msgid "Service Account Email"
+msgstr "સેવા ખાતા ઇમેલ"
+
+msgid ""
+"Your Google Sheet must be shared with this service account email and granted "
+"Editor access to enable data synchronization."
+msgstr ""
+"ડેટા સમન્વય સક્રિય કરવા માટે તમારું Google Sheet આ service account email સાથે શેર કરેલું હોવું "
+"જોઈએ અને Editor access આપવામાં આવેલું હોવું જોઈએ."
+
+msgid "Share sheet for sync"
+msgstr "સમંકલન માટે શીટ શેર કરો"
+
+msgid ""
+"Follow these step-by-step instructions to create and configure your Google service "
+"account and securely connect it with WPForms."
+msgstr ""
+"તમારું Google service account બનાવવા અને ગોઠવવા તેમજ તેને WPForms સાથે સુરક્ષિત રીતે જોડવા "
+"માટે આ પગલું-દર-પગલું સૂચનાઓ અનુસરો."
+
+msgid "Step-1 Open Google Cloud > Service Accounts"
+msgstr "કદમ-1 Google Cloud ખોલો > સેવા ખાતા"
+
+msgid ""
+"Open your Google Cloud project and go to IAM & Admin > Service Accounts to manage "
+"service identities."
+msgstr ""
+"તમારા Google Cloud પ્રોજેક્ટને ખોલો અને IAM & Admin > સેવા ખાતાઓ પર જાઓ સેવા ઓળખાણો "
+"વ્યવસ્થાપિત કરવા માટે."
+
+msgid "Navigate to Service Accounts"
+msgstr "સેવા ખાતાઓ પર જાઓ"
+
+msgid "Step-2 Create a New Service Account"
+msgstr "કદમ-2 નવું સેવા ખાતું બનાવો"
+
+msgid ""
+"Click Create Service Account and enter a meaningful name like ex. WPForms GSheet."
+msgstr ""
+"Create Service Account પર ક્લિક કરો અને WPForms GSheet જેવી અર્થપૂર્ણ name દાખલ કરો."
+
+msgid "Create a Service Account"
+msgstr "સેવા ખાતું બનાવો"
+
+msgid "Step-3 Fill Service Account Details"
+msgstr "કદમ-3 સેવા ખાતા વિગતો ભરો"
+
+msgid "Add Service Account Name & ID"
+msgstr "સેવા ખાતા નામ અને ID ઉમેરો"
+
+msgid "Google Console"
+msgstr "Google Console"
+
+msgid "Step-4 Open Service Account Keys Section"
+msgstr "કદમ-4 સેવા ખાતા કી વિભાગ ખોલો"
+
+msgid ""
+"Open the created service account and switch to the Keys tab to generate "
+"credentials."
+msgstr "બનાવેલ સેવા ખાતા ખોલો અને પ્રમાણપત્રો જનરેટ કરવા માટે કી ટેબમાં સ્વિચ કરો."
+
+msgid "Go to Service Account → Keys"
+msgstr "સેવા ખાતા → કી પર જાઓ"
+
+msgid "Step-5 Download JSON Key File"
+msgstr "કદમ-5 JSON કી ફાઈલ ડાઉનલોડ કરો"
+
+msgid "Select JSON format and download the key file securely to your computer."
+msgstr "JSON ફોર્મેટ પસંદ કરો અને કી ફાઈલને સુરક્ષિત રીતે તમારા કમ્પ્યુટરમાં ડાઉનલોડ કરો."
+
+msgid "Download JSON Key File"
+msgstr "JSON કી ફાઈલ ડાઉનલોડ કરો"
+
+msgid "Step-6 Upload JSON Key in WPForms"
+msgstr "પગલું-6 WPForms માં JSON Key અપલોડ કરો"
+
+msgid ""
+"Upload or paste the downloaded JSON key into the field on the left to complete "
+"setup."
+msgstr ""
+"સેટઅપ પૂર્ણ કરવા માટે ડાઉનલોડ કરેલ JSON key ને ડાબી બાજુના field માં અપલોડ કરો અથવા પેસ્ટ "
+"કરો."
+
+msgid "Check our detailed guideline"
+msgstr "અમારી વિગતવાર માર્ગદર્શિકા તપાસો"
+
+msgid "How to Connect Google Sheets"
+msgstr "Google Sheets કેવી રીતે કનેક્ટ કરવી"
+
+msgid ""
+"This guide shows how to share your Google Sheet with the connected service account "
+"and grant editor access for seamless synchronization."
+msgstr ""
+"આ માર્ગદર્શિકા બતાવે છે કે કેવી રીતે તમારા Google Sheet ને જોડાયેલા સેવા ખાતા સાથે શેર કરવો અને "
+"સરળ સમન્વય માટે સંપાદક ઍક્સેસ આપવો."
+
+msgid "Share sheet with service account"
+msgstr "સર્વિસ એકાઉન્ટ સાથે શીટ શેર કરો"
+
+msgid ""
+"Currently connected as %s. Note this account, you will need to sign in with it "
+"again."
+msgstr "વિશેષમાં %s તરીકે કનેક્ટેડ. આ ખાતું નોંધો, પછી ફરીથી સાઇન ઇન કરવામાં જરૂર પડશે."
+
+msgid "Dashboard"
+msgstr "ડેશબોર્ડ"
+
+msgid "Integration"
+msgstr "એકીકરણ"
+
+msgid "Form Settings"
+msgstr "ફોર્મ સેટિંગ્સ"
+
+msgid "Extensions"
+msgstr "વિસ્તરણ"
+
+msgid "WPForms Database"
+msgstr "WPForms ડેટાબેઝ"
+
+msgid "System Status"
+msgstr "સિસ્ટમ સ્થિતિ"
+
+msgid "Existing"
+msgstr "અસ્તિત્વમાં"
+
+msgid "Service"
+msgstr "સેવા"
+
+msgid "Auth Required"
+msgstr "પ્રમાણિત કરવાની જરૂર છે"
+
+msgid ""
+"You`re using GSheetConnector for WPForms Lite. To unlock more features consider "
+msgstr ""
+"તમે WPForms Lite માટે GSheetConnector નો ઉપયોગ કરી રહ્યા છો. વધુ સુવિધાઓ અનલૉક કરવા માટે "
+"વિચારો "
+
+msgid "upgrading to Pro"
+msgstr "પ્રો માટે અપગ્રેડ કરવાનું"
+
+msgid ""
+"Please reauthenticate with your google account to continue syncing data without "
+"interruptions."
+msgstr ""
+"કૃપા કરીને તમારી google એકાઉન્ટ સાથે પુનઃપ્રમાણિત કરો જેથી ડેટા વિના વિક્ષેપો સાથે સમંકલન ચાલુ "
+"રાખી શકો."
+
+msgid "Enjoying the Plugin?"
+msgstr "પ્લગિનનો આનંદ માણી રહ્યા છો?"
+
+msgid ""
+"If you are enjoying the plugin, please consider leaving a 5-star review. Your "
+"support helps us improve and grow."
+msgstr ""
+"જો તમે પ્લગિનનો આનંદ માણી રહ્યા છો, તો કૃપા કરીને 5-તારાની સમીક્ષા છોડી દેવા પર વિચાર કરો. "
+"તમારો સમર્થન અમને સુધારવા અને વધારવામાં મદદ કરે છે."
+
+msgid "Ok, you deserve it!"
+msgstr "બરાબર, તમે આને હકદાર છો!"
+
+msgid "I already did"
+msgstr "મેં પહેલેથી જ કર્યું"
+
+msgid "I need help"
+msgstr "મને મદદની જરૂર છે"
+
+msgid "Maybe Later"
+msgstr "શાયદ પછી"
+
+msgid " Enhance Your Setup"
+msgstr "તમારો સેટઅપ વધારવો"
+
+msgid "Extend your workflow with our add-ons."
+msgstr "અમારા એડ-ઓન સાથે તમારા વર્કફ્લોને વિસ્તૃત કરો."
+
+msgid "Discover tools that integrate seamlessly and help you get more done."
+msgstr "સુગમ રીતે એકીકૃત થતી સાધનો શોધો અને વધુ કાર્ય કરો."
+
+msgid "View Details"
+msgstr "વિગતો જુઓ"
+
+msgid "Unlock Advance Features of WPForms Pro version 🚀"
+msgstr "WPForms Pro version 🚀 ની અદ્યતન સુવિધાઓ અનલૉક કરો"
+
+msgid ""
+"Use advanced features like Manual Authentication and automatic field mapping, no "
+"need to create columns in Google Sheets manually."
+msgstr ""
+"હેન્ડલ ઓથન્ટિકેશન અને સ્વચાલિત ફીલ્ડ મેપિંગ જેવી અદ્યતન ફીચર્સનો ઉપયોગ કરો, ગૂગલ શીટ્સમાં કૉલમ "
+"બનાવવાની જરૂર નથી."
+
+msgid ""
+"Choose only the fields you need with simple toggles, use advanced tags, sync past "
+"form entries, and get priority support."
+msgstr ""
+"સરળ ટોગલ્સ સાથે ફક્ત તમને જરૂરી ફીલ્ડ્સ પસંદ કરો, અદ્યતન ટેગ્સનો ઉપયોગ કરો, ભૂતકાળના ફોર્મ "
+"એન્ટ્રીઝને સમંકલન કરો, અને પ્રાથમિકતા સપોર્ટ મેળવો."
+
+msgid "View License Types"
+msgstr "લાઇસન્સ પ્રકારો જુઓ"
+
+msgid "Compare Features"
+msgstr "ફીચર્સની તુલના કરો"
+
+msgid "v"
+msgstr "v"
+
+msgid "Google Sheet"
+msgstr "ગૂગલ શીટ"
+
+msgid "Advanced Tools for Easy Spreadsheet Control"
+msgstr "સરળ સ્પ્રેડશીટ નિયંત્રણ માટે અદ્યતન સાધનો"
+
+msgid ""
+"Improve your sheet management with smart automation and flexible customization "
+"features."
+msgstr "સ્માર્ટ ઓટોમેશન અને લવચીક કસ્ટમાઇઝેશન ફીચર્સ સાથે તમારા શીટ મેનેજમેન્ટને સુધારો."
+
+msgid "You do not have permission to access this page."
+msgstr "આ પૃષ્ઠ પર ઍક્સેસ કરવાની તમારી પાસે પરવાનગી નથી."
+
+msgid "System Information"
+msgstr "સિસ્ટમ માહિતી"
+
+msgid ""
+"View detailed information about your plugin, server, and WordPress setup for "
+"troubleshooting and support."
+msgstr ""
+"તમારા પ્લગિન, સર્વર અને વોર્ડપ્રેસ સેટઅપ વિશેની વિગતવાર માહિતી જુઓ, સમસ્યાઓના નિરાકરણ અને "
+"સપોર્ટ માટે."
+
+msgid "Copy System Info"
+msgstr "સિસ્ટમ માહિતી નકલ કરો"
+
+msgid "Authenticated Using Existing Method"
+msgstr "હાલની પદ્ધતિનો ઉપયોગ કરીને પ્રમાણિત થયું"
+
+msgid "Google Sheet Permission"
+msgstr "ગૂગલ શીટ પરવાનગી"
+
+msgid "Active Plugins"
+msgstr "સક્રિય પ્લગઇન્સ"
+
+msgid "No inactive plugins"
+msgstr "કોઈ નોન-એક્ટિવ પ્લગઇન્સ નથી"
+
+msgid "Debug Log"
+msgstr "ડિબગ લોગ"
+
+msgid "copied successfully"
+msgstr "સફળતાપૂર્વક કૉપિ થયું"
+
+msgid "Enter Column Name Upgrade To Pro &hellip;"
+msgstr "કૉલમનું નામ દાખલ કરો Pro &hellip; પર અપગ્રેડ કરો"
+
+msgid "Field #%s"
+msgstr "ખેતર #%s"
+
+msgid "The webhook URL returned HTTP status %d."
+msgstr "વેબહુક URLએ HTTP સ્થિતિ %d પાછું આપ્યું."
+
+msgid "Publishing processing stopped by conditional logic."
+msgstr "શરતી તર્ક દ્વારા પ્રકાશન પ્રક્રિયા અટકાવવામાં આવી."
+
+msgid "GSheetConnector Feed Settings"
+msgstr "GSheetConnector ફીડ સેટિંગ્સ"
+
+msgid "Google Sheets Setup Required"
+msgstr "ગૂગલ શીટ્સ સેટઅપ જરૂરી છે"
+
+msgid "Your selected method is: "
+msgstr "તમારી પસંદ કરેલી પદ્ધતિ છે: "
+
+msgid ""
+"To start sending form entries to Google Sheets, please connect your Google account "
+"first."
+msgstr ""
+"ગૂગલ શીટ્સમાં ફોર્મ એન્ટ્રીઓ મોકલવાનું શરૂ કરવા માટે, કૃપા કરીને પહેલા તમારા ગૂગલ ખાતાને કનેક્ટ કરો."
+
+msgid "✔ Click on the Sign in with Google button"
+msgstr "✔ ગૂગલ સાથે સાઇન ઇન બટન પર ક્લિક કરો"
+
+msgid "✔ Log in using your Google account"
+msgstr "✔ તમારા ગૂગલ ખાતાનો ઉપયોગ કરીને લોગ ઇન કરો"
+
+msgid "✔ Select the Google account where your Sheets are stored"
+msgstr "✔ તે ગૂગલ ખાતા પસંદ કરો જ્યાં તમારી શીટ્સ સંગ્રહિત છે"
+
+msgid "✔ Grant access to: Google Drive & Google Sheets"
+msgstr "✔ ઍક્સેસ આપો: ગૂગલ ડ્રાઇવ & ગૂગલ શીટ્સ"
+
+msgid "✔ Save the authentication code if prompted"
+msgstr "✔ જો સૂચવવામાં આવે તો ઓથેન્ટિકેશન કોડ સાચવો"
+
+msgid "Go to Integration Setup"
+msgstr "ઇન્ટિગ્રેશન સેટઅપ પર જાઓ"
+
+msgid "To connect Google Sheets using Service Account:"
+msgstr "સેવા ખાતાનો ઉપયોગ કરીને Google Sheets જોડવા માટે:"
+
+msgid "✔ Go to Google Cloud Console"
+msgstr "✔ Google ક્લાઉડ કન્સોલ પર જાઓ"
+
+msgid "✔ Create or select a project"
+msgstr "✔ પ્રોજેક્ટ બનાવો અથવા પસંદ કરો"
+
+msgid "✔ Enable Google Sheets & Drive APIs"
+msgstr "✔ Google Sheets & Drive APIs સક્રિય કરો"
+
+msgid "✔ Create a Service Account"
+msgstr "✔ સેવા ખાતું બનાવો"
+
+msgid "✔ Generate and download the JSON key"
+msgstr "✔ JSON કી જનરેટ કરો અને ડાઉનલોડ કરો"
+
+msgid "✔ Upload the JSON file here"
+msgstr "✔ અહીં JSON ફાઇલ અપલોડ કરો"
+
+msgid "✔ Share your Google Sheet with the Service Account email"
+msgstr "✔ તમારી Google Sheet ને સેવા ખાતા ઇમેઇલ સાથે શેર કરો"
+
+msgid "Enable Settings"
+msgstr "સેટિંગ્સ સક્રિય કરો"
+
+msgid "On"
+msgstr "ચાલુ"
+
+msgid "Off"
+msgstr "બંધ"
+
+msgid " Connected"
+msgstr " જોડાયેલ"
+
+msgid "Integration Mode"
+msgstr "ઇન્ટિગ્રેશન મોડ"
+
+msgid "Manual Google Sheets Configuration"
+msgstr "મેન્યુઅલ ગૂગલ શીટ્સ રૂપરેખાંકન"
+
+msgid "Automatic Google Sheets Configuration (Upgrade To Pro)"
+msgstr "સ્વચાલિત Google Sheets રૂપરેખાંકન (Pro પર અપગ્રેડ કરો)"
+
+msgid "Selection of chosing google sheet for data submission."
+msgstr "ડેટા સબમિશન માટે Google Sheet પસંદ કરવાની પસંદગી."
+
+msgid "Spreadsheet Name"
+msgstr "સ્પ્રેડશીટનું નામ"
+
+msgid "Enter the exact name of your Google Spreadsheet (as shown in Google Sheets)."
+msgstr ""
+"તમારા Google Spreadsheet નું ચોક્કસ નામ દાખલ કરો (જેમ કે Google Sheets માં દર્શાવેલ છે)."
+
+msgid "Spreadsheet ID"
+msgstr "સ્પ્રેડશીટ ID"
+
+msgid "Spreadsheet ID "
+msgstr "સ્પ્રેડશીટ ID "
+
+msgid "Enter the Spreadsheet ID from your Google Sheet URL. (Example: %s)"
+msgstr "તમારા Google Sheet URL માંથી Spreadsheet ID દાખલ કરો. (ઉદાહરણ: %s)"
+
+msgid "Tab Name"
+msgstr "ટેબનું નામ"
+
+msgid ""
+"Enter the exact sheet tab name (e.g., Sheet1) from the bottom of your Google "
+"Spreadsheet."
+msgstr ""
+"તમારા Google Spreadsheet ની તળિયેના ચોક્કસ શીટ ટેબનું નામ દાખલ કરો (જેમ કે, Sheet1)."
+
+msgid "Tab ID"
+msgstr "ટેબ ID"
+
+msgid "Get the Tab ID from your sheet URL after gid="
+msgstr "gid= પછી તમારા શીટ URL માંથી ટૅબ ID મેળવો"
+
+msgid "View SpreadSheets"
+msgstr "SpreadSheets જુઓ"
+
+msgid "Download CSV (PRO)"
+msgstr "CSV ડાઉનલોડ કરો (PRO)"
+
+msgid ""
+"Your Google Spreadsheet is securely connected and ready to receive form "
+"submissions in real time."
+msgstr ""
+"તમારી Google સ્પ્રેડશીટ સુરક્ષિત રીતે જોડાઈ ગઈ છે અને વાસ્તવિક સમયમાં ફોર્મ સબમિશન પ્રાપ્ત કરવા "
+"માટે તૈયાર છે."
+
+msgid ""
+"Please share your Google Spreadsheet with the following service account to enable "
+"automatic syncing."
+msgstr ""
+"કૃપા કરીને આ સ્વયંસંચાલન સક્રિય કરવા માટે નીચેના સેવા ખાતા સાથે તમારી Google સ્પ્રેડશીટ શેર કરો."
+
+msgid " Green email means the spreadsheet  is shared correctly."
+msgstr " લીલો email એટલે spreadsheet યોગ્ય રીતે શેર કરવામાં આવી છે."
+
+msgid " Red email means the spreadsheet is not yet shared — please grant access."
+msgstr " લાલ email એટલે spreadsheet હજી શેર કરવામાં આવી નથી — કૃપા કરીને access આપો."
+
+msgid "Unlock Advanced Features with Form Feeds"
+msgstr "ફોર્મ ફીડ્સ સાથે અદ્યતન ફીચર્સ અનલોક કરો"
+
+msgid "Get Advanced Features"
+msgstr "અદ્યતન સુવિધાઓ મેળવો"
+
+msgid "Automatic Google Sheets Configuration"
+msgstr "આટોમેટિક Google Sheets કન્ફિગરેશન"
+
+msgid "Auto fetch Google Sheets list"
+msgstr "ગૂગલ શીટ્સની યાદી આપોઆપ મેળવો"
+
+msgid "Auto detect sheet tabs"
+msgstr "શીટ ટેબ આપોઆપ શોધો"
+
+msgid "One-click configuration"
+msgstr "એક-ક્લિક રૂપરેખાંકન"
+
+msgid "Real-time entry sync"
+msgstr "વાસ્તવિક-સમયની એન્ટ્રી સમન્વય"
+
+msgid "Select Fields to Sync"
+msgstr "સંકલન કરવા માટે ક્ષેત્રો પસંદ કરો"
+
+msgid "Drag & drop field reordering"
+msgstr "ફીલ્ડ ફરીથી ઓર્ડર કરવા માટે ખેંચો અને છોડો"
+
+msgid "Rename column headers"
+msgstr "કોલમ હેડર્સનું નામ બદલો"
+
+msgid "Select specific fields to sync"
+msgstr "સંકલન કરવા માટે ચોક્કસ ક્ષેત્રો પસંદ કરો"
+
+msgid "Conditional Logic"
+msgstr "શરતી તર્ક"
+
+msgid "Apply rules based on form values"
+msgstr "ફોર્મ મૂલ્યોના આધારે નિયમો લાગુ કરો"
+
+msgid "Sync data only when conditions match"
+msgstr "શરતો મેળ ખાતી હોય ત્યારે જ ડેટા સિંક કરો"
+
+msgid "Filter unwanted or incomplete entries"
+msgstr "અનિચ્છનીય અથવા અધૂરી એન્ટ્રીઓ ફિલ્ટર કરો"
+
+msgid "Create dynamic workflows automatically"
+msgstr "આપમેળે ડાયનેમિક વર્કફ્લો બનાવો"
+
+msgid "Map data conditionally to sheet columns"
+msgstr "ડેટાને શરતી રીતે શીટ કૉલમ્સમાં મેપ કરો"
+
+msgid "Support multiple conditions"
+msgstr "એકથી વધુ શરતોને સપોર્ટ કરો"
+
+msgid "Improve accuracy and reduce extra data"
+msgstr "ચોકસાઈ સુધારો અને વધારાના ડેટાને ઘટાડો"
+
+msgid "Header Settings"
+msgstr "હેડર સેટિંગ્સ"
+
+msgid "Freeze header row"
+msgstr "હેડર પંક્તિ જમાવવી"
+
+msgid "Custom font styling"
+msgstr "કસ્ટમ ફૉન્ટ શૈલી"
+
+msgid "Header & row color control"
+msgstr "હેડર અને પંક્તિ રંગ નિયંત્રણ"
+
+msgid "Sort by any column"
+msgstr "કોઈપણ કૉલમ દ્વારા ક્રમબદ્ધ કરો"
+
+msgid "Download spreadsheet as file"
+msgstr "ફાઇલ તરીકે સ્પ્રેડશીટ ડાઉનલોડ કરો"
+
+msgid "Show Features ▼"
+msgstr "ફીચર્સ બતાવો ▼"
+
+msgid "Hide Features ▲"
+msgstr "ફીચર્સ છુપાવો ▲"
+
+msgid ""
+"Automatic configure your Google Sheet and start syncing form submissions in real "
+"time."
+msgstr ""
+"તમારી Google Sheet ને આપમેળે કન્ફિગર કરો અને ફોર્મ સબમિશન્સને રિયલ ટાઇમમાં સિંક કરવાનું શરૂ કરો."
+
+msgid "Select google spreadsheet from your google account."
+msgstr "તમારા Google accountમાંથી Google spreadsheet પસંદ કરો."
+
+msgid "Select tab from above chosen google sheet Tab."
+msgstr "ઉપર પસંદ કરેલી Google sheet tabમાંથી tab પસંદ કરો."
+
+msgid "Enable the fields and rename columns if needed."
+msgstr "ક્ષેત્રો સક્ષમ કરો અને જરૂર હોય તો કૉલમના નામ બદલો."
+
+msgid " Check All "
+msgstr " બધી પસંદ કરો "
+
+msgid "Can't find the field you added recently?"
+msgstr "તમે તાજેતરમાં ઉમેરેલું ક્ષેત્ર નથી મળી રહ્યું?"
+
+msgid "Click here to save and reload"
+msgstr "સાચવવા અને ફરી લોડ કરવા માટે અહીં ક્લિક કરો"
+
+msgid "Save and reload the form to view new fields."
+msgstr "નવા ક્ષેત્રો જોવા માટે ફોર્મ સાચવો અને ફરી લોડ કરો."
+
+msgid "Smart Tags"
+msgstr "સ્માર્ટ ટૅગ્સ"
+
+msgid "Insert dynamic values from your forms"
+msgstr "તમારા ફોર્મમાંથી ગતિશીલ મૂલ્યો દાખલ કરો"
+
+msgid "Column Behavior"
+msgstr "કોલમ વલણ"
+
+msgid "Freeze Column "
+msgstr "કોલમને બરફ કરો"
+
+msgid ""
+"Enable this option to freeze the first column in your connected Google Sheet so it "
+"stays visible while scrolling horizontally."
+msgstr ""
+"આ વિકલ્પ સક્રિય કરો જેથી તમારા જોડાયેલા Google Sheetમાં પ્રથમ કોલમ બરફ થઈ જાય અને તે આડી "
+"રીતે સ્ક્રોલ કરતી વખતે દેખાય."
+
+msgid ""
+"Customize the appearance and behavior of your sheet headers and rows for better "
+"readability and organization."
+msgstr ""
+"તમારા શીટના હેડર અને પંક્તિઓની દેખાવ અને વર્તનને કસ્ટમાઇઝ કરો જેથી વધુ વાંચનીયતા અને આયોજન થાય."
+
+msgid "Header Behavior"
+msgstr "હેડર વર્તન"
+
+msgid "Freeze Header "
+msgstr "હેડર સ્થિર કરો "
+
+msgid "if you want to freeze first row considered as header."
+msgstr "જો તમે હેડર તરીકે ગણાતી પ્રથમ પંક્તિને સ્થિર કરવા માંગતા હો."
+
+msgid "Header and Rows Style"
+msgstr "હેડર અને પંક્તિઓની શૈલી"
+
+msgid "Alternate Colors "
+msgstr "વૈકલ્પિક રંગો "
+
+msgid ""
+"Control background colors of odd even rows as well as background color of header "
+"row."
+msgstr "વિષમ અને સમ પંક્તિઓના પૃષ્ઠભૂમિ રંગ તેમજ હેડર પંક્તિનો પૃષ્ઠભૂમિ રંગ નિયંત્રિત કરો."
+
+msgid "Header Color"
+msgstr "હેડર રંગ"
+
+msgid "Odd Color"
+msgstr "વિષમ રંગ"
+
+msgid "Even Color"
+msgstr "સમ રંગ"
+
+msgid "Header Appearance"
+msgstr "હેડર દેખાવ"
+
+msgid "Header - Font Settings "
+msgstr "હેડર - ફોન્ટ સેટિંગ્સ "
+
+msgid "Control Header setting"
+msgstr "હેડર સેટિંગ નિયંત્રિત કરો"
+
+msgid "Font Size"
+msgstr "ફૉન્ટ કદ"
+
+msgid "Font Style"
+msgstr "ફૉન્ટ શૈલી"
+
+msgid "Bold"
+msgstr "બોલ્ડ"
+
+msgid "Italic"
+msgstr "ઈટાલિક"
+
+msgid "Normal"
+msgstr "સામાન્ય"
+
+msgid "Font Color"
+msgstr "ફૉન્ટ રંગ"
+
+msgid "Row Appearance"
+msgstr "પંક્તિ દેખાવ"
+
+msgid "Row - Font Settings "
+msgstr "પંક્તિ - ફોન્ટ સેટિંગ્સ "
+
+msgid "Control row setting"
+msgstr "પંક્તિ સેટિંગ નિયંત્રિત કરો"
+
+msgid "Sort Sheet "
+msgstr "શીટને સૉર્ટ કરો "
+
+msgid ""
+"Set up this field if you want data to be sorted automatically upon the submission "
+"based on column."
+msgstr ""
+"જો તમે કૉલમના આધારે સબમિશન પછી ડેટાને આપમેળે સૉર્ટ કરાવવા માંગતા હો, તો આ ફિલ્ડ સેટ કરો."
+
+msgid "Enable Conditional Logic "
+msgstr "શરતી તર્ક સક્રિય કરો "
+
+msgid "Enable Conditional Logic"
+msgstr "શરતી તર્ક સક્રિય કરો"
+
+msgid ""
+"Click here to sync all the entries to the above selected Google Sheet. Make sure "
+"it will add all the form entries filled till now. If find duplicate then remove it "
+"manually or select the new spreadsheet or a new tab in same sheet."
+msgstr ""
+"ઉપર પસંદ કરેલી Google Sheet સાથે બધી એન્ટ્રીઓ સમન્વય કરવા માટે અહીં ક્લિક કરો. ખાતરી કરો કે "
+"તે અત્યાર સુધી ભરાયેલી બધી ફોર્મ એન્ટ્રીઓ ઉમેરશે. જો ડુપ્લિકેટ મળે તો તેને હસ્તચાલિત રીતે દૂર કરો "
+"અથવા નવી spreadsheet કે તે જ sheetમાં નવું tab પસંદ કરો."
+
+msgid "Google Sheets Data Sync"
+msgstr "ગૂગલ શીટ્સ ડેટા સિંક"
+
+msgid ""
+"Easily sync past form submissions to your connected Google Sheet. Choose a date "
+"range and ensure your spreadsheet stays complete and up to date."
+msgstr ""
+"તમારા જોડાયેલા ગૂગલ શીટમાં ભૂતકાળની ફોર્મ સબમિશન સરળતાથી સિંક કરો. તારીખ શ્રેણી પસંદ કરો અને "
+"ખાતરી કરો કે તમારી સ્પ્રેડશીટ સંપૂર્ણ અને અપડેટ રહે."
+
+msgid "Sync to Google Sheet"
+msgstr "Google Sheet સાથે સમન્વય કરો"
+
+msgid "Click Here"
+msgstr "અહીં ક્લિક કરો"
+
+msgid "From Date"
+msgstr "તારીખથી"
+
+msgid "To Date"
+msgstr "તારીખ સુધી"
+
+msgid "Sync All Entries with this feed"
+msgstr "આ ફીડ સાથે તમામ એન્ટ્રીઓ સિંક કરો"
+
+msgid "Entries available to sync: %d"
+msgstr "સિંક માટે ઉપલબ્ધ એન્ટ્રીઓ: %d"
+
+msgid "Add missing entries only"
+msgstr "ગુમાવેલ એન્ટ્રીઓને જ ઉમેરો"
+
+msgid "Clear this sheet tab and sync all again (keeps the header row)"
+msgstr "આ શીટ ટેબને સાફ કરો અને ફરીને તમામને સુધારો (હેડર પંકતી જ રાખે છે)"
+
+msgid "Cron Schedule"
+msgstr "ક્રોન શેડ્યુલ"
+
+msgid ""
+"Automatically send entries that are missing from your connected Google Sheet in "
+"the background, so you do not have to click Sync manually."
+msgstr ""
+"તમારા જોડાયેલા Google Sheetમાં ગુવાં પ્રવેશોને બેકગ્રાઉન્ડમાં આપમેળે મોકલવા માટે, જેથી તમે માની "
+"ત્યારથી હાસ્ય થવાની જરૂર નહીં રાખો."
+
+msgid "Enable Cron Schedule"
+msgstr "ક્રોન શેડ્યુલ સક્રિય કરો"
+
+msgid ""
+"Enable automatic background sync to insert any entries that failed to reach your "
+"connected Google Sheet, without clicking Sync manually."
+msgstr ""
+"ક્લિક કર્યા વગર તમારો જોડાયેલ Google Sheetમાં પહોંચવાથી અટકેલા કોઈપણ પ્રવેશો દાખલ કરવા માટે "
+"આપમેળે બેકગ્રાઉન્ડ પર સુયોજિત કરો."
+
+msgid "Automatic Scheduling"
+msgstr "આપમેળે શેડ્યુલ કરવું"
+
+msgid "Not Scheduled"
+msgstr "શેડ્યુલ્ડ નહી"
+
+msgid "Schedule Recurrence"
+msgstr "શેડ્યુલ પુનરાવર્તન"
+
+msgid "Every week on…"
+msgstr "દર અઠવાડિયે…"
+
+msgid "One time run at…"
+msgstr "એક વાર… પર ચલાવવા"
+
+msgid "Once Daily"
+msgstr "દરરોજ એકવાર"
+
+msgid "GSheetConnector (%s)"
+msgstr "GSheetConnector (%s)"
+
+msgid "Enter a Feed Name"
+msgstr "ફીડનું નામ દાખલ કરો"
+
+msgid "You must provide a googlesheet name"
+msgstr "તમારે googlesheet નામ આપવું જરૂરી છે"
+
+msgid "To disable all wpgs_spreadsheets use the \"Webhooks\" dropdown setting."
+msgstr ""
+"બધા wpgs_spreadsheets નિષ્ક્રિય કરવા માટે \"Webhooks\" ડ્રોપડાઉન સેટિંગનો ઉપયોગ કરો."
+
+msgid "Are you sure that you want to delete this googlesheet?"
+msgstr "શું તમે ખાતરી કરો છો કે તમે આ googlesheet કાઢી નાખવા માંગો છો?"
+
+msgid "Unnamed Googlesheet"
+msgstr "નામ ન આપેલ Googlesheet"
+
+msgid ""
+"Your form contains required Googlesheet settings that have not been configured. "
+"Please double-check and configure these settings to complete the connection setup."
+msgstr ""
+"તમારા ફોર્મમાં જરૂરી Googlesheet સેટિંગ્સ છે જે હજી રૂપરેખાંકિત કરવામાં આવી નથી. કૃપા કરીને "
+"કનેક્શન સેટઅપ પૂર્ણ કરવા માટે આ સેટિંગ્સને ફરી ચકાસો અને રૂપરેખાંકિત કરો."
+
+msgid "display"
+msgstr "પ્રદર્શિત કરો"
+
+msgid "https://www.gsheetconnector.com/wpforms-google-sheet-connector-pro"
+msgstr "https://www.gsheetconnector.com/wpforms-google-sheet-connector-pro"
+
+msgid "Send your WPForms data to your Google Sheets spreadsheet."
+msgstr "તમારો WPForms ડેટા તમારા Google Sheets સ્પ્રેડશીટમાં મોકલો."
+
+msgid "https://www.gsheetconnector.com/"
+msgstr "https://www.gsheetconnector.com/"

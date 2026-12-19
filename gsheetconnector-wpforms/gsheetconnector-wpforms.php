@@ -8,7 +8,7 @@
  * Requires PHP:      7.4
  * Author:            GSheetConnector
  * Author URI:        https://www.gsheetconnector.com/
- * Version:           4.2.6
+ * Version:           4.2.7
  * Text Domain:       gsheetconnector-wpforms
  * License:           GPLv2
  * License URI:       http://www.gnu.org/licenses/gpl-2.0.html
@@ -25,8 +25,8 @@ if (! defined('ABSPATH')) {
 // SECTION 1: CONSTANTS & BOOTSTRAP
 // ============================================================
 
-define('WPFORMS_GOOGLESHEET_VERSION',      '4.2.6');
-define('WPFORMS_GOOGLESHEET_DB_VERSION',   '4.2.6');
+define('WPFORMS_GOOGLESHEET_VERSION',      '4.2.7');
+define('WPFORMS_GOOGLESHEET_DB_VERSION',   '4.2.7');
 define('WPFORMS_GOOGLESHEET_ROOT',         dirname(__FILE__));
 define('WPFORMS_GOOGLESHEET_URL',          plugins_url('/', __FILE__));
 define('WPFORMS_GOOGLESHEET_BASE_FILE',    basename(dirname(__FILE__)) . '/gsheetconnector-wpforms.php');
@@ -42,7 +42,7 @@ define('WPFORMS_GOOGLESHEET_CURRENT_THEME', get_stylesheet_directory());
  *
  * @since 4.2.5
  */
-function gscwpff_wpforms_is_pro() {
+function gscwpff_wpforms_is_free() {
 	if (! function_exists('wpforms')) {
 		return false;
 	}
@@ -59,6 +59,7 @@ if (! function_exists('is_plugin_active')) {
 }
 
 if (is_plugin_active('gsheetconnector-wpforms-pro/gsheetconnector-wpforms-pro.php')) {
+	// phpcs:ignore WordPress.NamingConventions.PrefixAllGlobals.NonPrefixedConstantFound
 	define('GSCWPF_FREE_PAUSED_FOR_PRO', true);// phpcs:ignore WordPress.NamingConventions.PrefixAllGlobals.NonPrefixedConstantFound  // 4.2.4: tells Pro that Free is paused.
 	return;
 }
@@ -82,7 +83,7 @@ load_plugin_textdomain(
 // SECTION 2: WPFORMS DEPENDENCY CHECK
 // Sets $activate_the_plugin = true if WPForms is available
 // in any supported install scenario.
-// ============================================================
+// ============================================================ 
 
 global $gsheetconnector_wpforms_activate_the_plugin;
 $gsheetconnector_wpforms_activate_the_plugin = false;
@@ -232,6 +233,13 @@ if ($gsheetconnector_wpforms_activate_the_plugin) {
 	require_once WPFORMS_GOOGLESHEET_ROOT . '/includes/class-gscwpff-privacy.php';
 	new GSCWPFF_Privacy();
 }
+
+/* Feed export / import. */
+ require_once WPFORMS_GOOGLESHEET_ROOT . '/includes/class-wpforms-feed-export-import.php';
+
+
+/* Webhook feeds. */
+require_once WPFORMS_GOOGLESHEET_ROOT . '/includes/webhook/webhook-loader.php';
 
 // ============================================================
 // SECTION 6: WPFORMS-LOADED CALLBACK
@@ -895,6 +903,10 @@ class WPforms_Gsheet_Connector_Init
 
 		check_ajax_referer('gs-ajax-nonce', 'security');
 
+		if (! current_user_can('manage_options')) {
+			wp_send_json_error(esc_html__('You do not have permission to perform this action.', 'gsheetconnector-wpforms'), 403);
+		}
+
 		$wp_filesystem    = $this->get_wp_filesystem();
 		$existDebugFile   = get_option('wpf_gs_debug_log_file');
 		$clear_file_msg   = '';
@@ -917,6 +929,10 @@ class WPforms_Gsheet_Connector_Init
 	{
 
 		check_ajax_referer('gs-ajax-nonce', 'security');
+
+		if (! current_user_can('manage_options')) {
+			wp_send_json_error(esc_html__('You do not have permission to perform this action.', 'gsheetconnector-wpforms'), 403);
+		}
 
 		$wp_filesystem = $this->get_wp_filesystem();
 		$log_file      = WP_CONTENT_DIR . '/debug.log';
@@ -1108,7 +1124,9 @@ class WPforms_Gsheet_Connector_Init
 	private static function run_on_uninstall()
 	{
 
-		if (! defined('ABSPATH') || ! defined('WP_UNINSTALL_PLUGIN')) {
+		// WP_UNINSTALL_PLUGIN is only defined for uninstall.php; WordPress does not define it
+		// when the cleanup runs through register_uninstall_hook(), so only ABSPATH is checked.
+		if (! defined('ABSPATH')) {
 			exit();
 		}
 
@@ -1128,9 +1146,9 @@ class WPforms_Gsheet_Connector_Init
     private function gscwpff_maybe_seed_privacy_settings()
     {
         $defaults = array(
-            'privacy'  => array('enabled' => 1, 'text' => '', 'page_id' => 0),
-            'gdpr'     => array('enabled' => 1, 'text' => '', 'page_id' => 0),
-            'branding' => array('enabled' => 1, 'display' => 'visible', 'nofollow' => 1),
+            'privacy'  => array('enabled' => 0, 'text' => '', 'page_id' => 0),
+            'gdpr'     => array('enabled' => 0, 'text' => '', 'page_id' => 0),
+            'branding' => array('enabled' => 0, 'display' => 'visible', 'nofollow' => 1),
         );
 
         $saved = get_option('gscwpfp_privacy_settings', false);

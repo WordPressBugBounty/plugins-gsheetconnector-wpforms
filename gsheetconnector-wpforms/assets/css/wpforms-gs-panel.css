@@ -1233,3 +1233,88 @@ a.wpforms-builder-settings-block-name-edit-cancel {
   color: #8c8f94;
   cursor: not-allowed;
 }
+
+/* Import Feed upload box (the popup is outside the builder panel) */
+.gscwpff-upload {
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  margin: 20px 0 10px;
+  padding: 16px;
+  text-align: left;
+  border: 2px dashed #cbd5e1;
+  border-radius: 12px;
+  background: #f9fafb;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+.gscwpff-upload:hover {
+  background: #f3f4f6;
+  border-color: #0d6efd;
+}
+.gscwpff-upload:focus-within {
+  border-color: #0d6efd;
+}
+/* Hidden but still focusable, so the keyboard works. */
+.gscwpff-upload input.gscwpff-upload__file {
+  position: absolute;
+  bottom: 0;
+  left: 50%;
+  width: 1px;
+  height: 1px;
+  opacity: 0;
+}
+.gscwpff-json__icon {
+  flex-shrink: 0;
+  color: #0d6efd;
+}
+.gscwpff-upload__text strong {
+  display: block;
+  font-size: 14px;
+  font-weight: 600;
+  color: #111827;
+}
+.gscwpff-upload__name {
+  font-size: 13px;
+  color: #6b7280;
+  word-break: break-all;
+}
+
+.gscwpff-import-warning {
+  font-weight: 600;
+  color: #9a3412;
+}
+
+/* Import / Export popup messages */
+.gscwpff-popup-msg {
+  margin: 12px 0 0;
+  padding: 10px 20px;
+  font-size: 15px;
+  text-align: center;
+  color: #000;
+}
+.gscwpff-popup-msg:empty {
+  display: none;
+}
+.gscwpff-popup-msg.is-success {
+  background: rgba(25, 148, 54, 0.2);
+}
+.gscwpff-popup-msg.is-error {
+  background: rgba(148, 25, 25, 0.2);
+}
+
+button.btn.gsc-import-confirm-btn {
+  background-color: #0399ed !important;
+  color: #ffff !important;
+  border-color: #0399ed !important;
+}
+
+.loading {
+    background-image: url(../img/ajax-loader.gif);
+    background-position: 50% 80%;
+    background-repeat: no-repeat;
+    width: 14px;
+    display: inline-block;
+    height: 14px;
+}

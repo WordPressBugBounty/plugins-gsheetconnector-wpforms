@@ -193,7 +193,7 @@ if (!class_exists('GSCWPFF_Entries_Chart')) {
          */
         private function entry_links($form_id)
         {
-            if (gscwpff_wpforms_is_pro()) {
+            if (gscwpff_wpforms_is_free()) {
                 if (!$form_id) {
                     $url = admin_url('admin.php?page=wpforms-entries');
                     return array('total' => $url, 'unread' => $url);
@@ -356,7 +356,7 @@ if (!class_exists('GSCWPFF_Entries_Chart')) {
             $pro_table = $wpdb->prefix . 'wpforms_entries';
             $own_table = $wpdb->prefix . 'gscwpforms_submissions';
 
-            if (gscwpff_wpforms_is_pro() && $this->table_exists($pro_table)) {
+            if (gscwpff_wpforms_is_free() && $this->table_exists($pro_table)) {
                 $this->source = array(
                     'table'  => $pro_table,
                     'date'   => 'date',

@@ -148,6 +148,10 @@ class GS_WPFORMDB
          return;
       }
 
+      if ( ! current_user_can( 'manage_options' ) ) {
+         return;
+      }
+
       $enabled = isset($_POST['gsc_wpforms_db_enabled']) ? 1 : 0;
       update_option('gsc_wpforms_db_enabled', $enabled);
    }
@@ -171,7 +175,7 @@ class GS_WPFORMDB
 	public function gsc_save_wpforms_submission( $fields, $entry, $form_data, $entry_id ) {
 
     /* @since 4.2.4 WPForms Lite only; Pro entries are copied by wpgs_sync_wpforms_entries_incremental(). */
-    if ( ! function_exists( 'wpforms' ) || gscwpff_wpforms_is_pro() ) {
+    if ( ! function_exists( 'wpforms' ) || gscwpff_wpforms_is_free() ) {
         return false;
     }
 
@@ -229,7 +233,7 @@ class GS_WPFORMDB
 		if ( $upgraded ) {
 			$row_id = (int) $wpdb->insert_id;
 			// phpcs:ignore WordPress.DB.DirectDatabaseQuery.DirectQuery -- $wpdb->update() is the WP-blessed write API; no core equivalent exists for this custom table.
-			$wpdb->update( $table_name, array( 'entry_id' => $row_id ), array( 'id' => $row_id ), array( '%d' ), array( '%d' ) );
+			$wpdb->update( $table_name, array( 'entry_id' => $row_id ), array( 'id' => $row_id ), array( '%d' ), array( '%d' ) );// phpcs:ignore WordPress.DB.DirectDatabaseQuery.NoCaching
 			Wpform_gs_Connector_Utility::set_lite_entry_id( $form_data['id'] ?? 0, $row_id );
 			update_option( 'gscwpf_lite_entries_pending', 1 );
 		}

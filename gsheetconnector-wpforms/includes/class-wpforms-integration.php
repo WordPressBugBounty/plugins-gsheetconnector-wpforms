@@ -30,8 +30,8 @@ class WPforms_Googlesheet_Services
 
         /*  save entry with posted data */
         add_action('wpforms_process_entry_save', array($this, 'entry_save'), 20, 4);
-        add_action('wp_ajax_set_upgrade_notification_interval', array($this, 'set_upgrade_notification_interval'));
-        add_action('wp_ajax_close_upgrade_notification_interval', array($this, 'close_upgrade_notification_interval'));
+        /* Removed: wp_ajax_set/close_upgrade_notification_interval pointed to methods that do not exist
+           (a request fatal-errored) and no screen renders the notice buttons that call them. */
 
         /* Install wp Forms plugin */
         add_action('wp_ajax_gscwpform_install_plugin', array($this, 'gscwpform_install_plugin'));
@@ -54,9 +54,7 @@ class WPforms_Googlesheet_Services
         /* snooze notitiacation  */
         add_action('wp_ajax_gscwpff_snooze_notice', array($this, 'gscwpff_snooze_notice_callback'));
 
-
         add_action('wp_ajax_dismiss_wpfpro_notice', array($this, 'gsheet_dismiss_wpfpro_notice'));
-
 
         add_action('wp_ajax_gscwpff_save_uninstall_settings_ajax_free', array($this, 'gscwpff_wpforms_uninstall_settings_free'));
 
@@ -65,7 +63,24 @@ class WPforms_Googlesheet_Services
 
         /**Clear error log */
         add_action('wp_ajax_gscwpff_clear_error_logs', array($this, 'gscwpff_clear_error_logs'));
-        
+
+        /** create webhook feed */
+        add_action('wp_ajax_wpforms_free_save_webhook_feed', array($this, 'wpforms_free_save_webhook_feed'));
+
+        /** Delete webhook feed */
+        add_action('wp_ajax_gsc_wpforms_free_delete_webhook', array($this, 'gsc_wpforms_free_delete_webhook'));
+
+        /** Enable/disable webhook feed */
+        add_action('wp_ajax_gsc_wpforms_free_toggle_webhook', array($this, 'gsc_wpforms_free_toggle_webhook'));
+
+        /** Save the Edit Webhook Feed page */
+        add_action('wp_ajax_gsc_wpforms_free_update_webhook', array($this, 'gsc_wpforms_free_update_webhook'));
+
+        /** Send test data from the Edit Webhook Feed page */
+        add_action('wp_ajax_gsc_wpforms_free_test_webhook', array($this, 'gsc_wpforms_free_test_webhook'));
+
+        /** Keep webhook feeds when the form is saved in the WPForms builder */
+        add_filter('wpforms_save_form_args', array($this, 'gsc_wpforms_free_keep_webhook_feeds'));
     }
 
 
@@ -344,7 +359,7 @@ class WPforms_Googlesheet_Services
 
             <h3><?php esc_html_e('Google Sheet Settings', 'gsheetconnector-wpforms'); ?>
                 <strong class="gs-info-wpform">( Fetch your sheets automatically using PRO <a
-                        href="https://www.gsheetconnector.com/wpforms-google-sheet-connector-pro?gsheetconnector-ref=17"
+                        href="https://www.gsheetconnector.com/wpforms-google-sheet-connector-pro"
                         target="_blank">Upgrade to PRO</a> )</strong>
             </h3>
 
@@ -445,7 +460,7 @@ class WPforms_Googlesheet_Services
                                 rel="noopener"><label><?php echo esc_html(__('Sheet URL (Click Here to view Sheet with submitted data.)', 'gsheetconnector-wpforms')); ?></label></a>
                         </p>
 
-                        <a href="https://www.gsheetconnector.com/wpforms-google-sheet-connector-pro?gsheetconnector-ref=17"
+                        <a href="https://www.gsheetconnector.com/wpforms-google-sheet-connector-pro"
                             target="_blank">
                             <h3><?php echo esc_html(__('WPForms Google Sheet Connector PRO Features', 'gsheetconnector-wpforms')); ?>
                             </h3>
@@ -489,7 +504,7 @@ class WPforms_Googlesheet_Services
                         </div>
                         <p>
                             <a class="wpform_pro_link_buy"
-                                href="https://www.gsheetconnector.com/wpforms-google-sheet-connector-pro?gsheetconnector-ref=17"
+                                href="https://www.gsheetconnector.com/wpforms-google-sheet-connector-pro"
                                 target="_blank"
                                 rel="noopener"><label><?php echo esc_html(__('Buy Now', 'gsheetconnector-wpforms')); ?></label></a>
                         </p>
@@ -1635,6 +1650,10 @@ class WPforms_Googlesheet_Services
             wp_send_json_error('Invalid nonce');
         }
 
+        if (!current_user_can('manage_options')) {
+            wp_send_json_error(null, 403);
+        }
+
         // phpcs:ignore WordPress.Security.ValidatedSanitizedInput.MissingUnslash
         if (!isset($_POST['key'])) {
             wp_send_json_error('Missing key');
@@ -1691,6 +1710,13 @@ class WPforms_Googlesheet_Services
 
     public function gscwpff_clear_debug_logs()
     {
+        /*  Nonce sent by the System Status tab (assets/js/system-debug.js). */
+        check_ajax_referer('gscwpff-ajax-nonce', 'security');
+
+        /*  Only administrators may truncate wp-content/debug.log. */
+        if (! current_user_can('manage_options')) {
+            wp_send_json_error(esc_html__('You do not have permission to perform this action.', 'gsheetconnector-wpforms'), 403);
+        }
 
         /*  Initialize the WP_Filesystem global */
         global $wp_filesystem;
@@ -1734,6 +1760,12 @@ class WPforms_Googlesheet_Services
             ));
         }
 
+        if (! current_user_can('manage_options')) {
+            wp_send_json_error(array(
+                'message' => esc_html__('You do not have permission to perform this action.', 'gsheetconnector-wpforms')
+            ), 403);
+        }
+
         global $wpdb;
         $table = esc_sql($wpdb->prefix . 'gscwpf_error_logs');
         // phpcs:ignore WordPress.DB.DirectDatabaseQuery.DirectQuery, WordPress.DB.DirectDatabaseQuery.NoCaching -- Checking for custom table existence; no core caching API exists for this. Request is already nonce-verified above.
@@ -1749,5 +1781,365 @@ class WPforms_Googlesheet_Services
         wp_send_json_success(array('message' => esc_html__('Logs are cleared.', 'gsheetconnector-wpforms')));
 
     }
+
+    public function wpforms_free_save_webhook_feed(){
+
+    check_ajax_referer('wpf-webhook-ajax-nonce', 'security');
+
+        if (! current_user_can('manage_options')) {
+            wp_send_json_error(__('You do not have permission to do this.', 'gsheetconnector-wpforms'), 403);
+        }
+
+        $webhook_name = isset($_POST['webhook_name'])
+            ? sanitize_text_field(wp_unslash($_POST['webhook_name']))
+            : '';
+
+        $wpformsid = isset($_POST['wpformsid'])
+            ? absint(wp_unslash($_POST['wpformsid']))
+            : 0;
+
+        if ('' === $webhook_name || empty($wpformsid)) {
+            wp_send_json_error(__('Please enter a Webhook name and select a WPForms form.', 'gsheetconnector-wpforms'));
+        }
+
+        if (! function_exists('wpforms')) {
+            wp_send_json_error(__('WPForms is not active.', 'gsheetconnector-wpforms'));
+        }
+
+        // Enforced here too, so the limit cannot be bypassed by calling the AJAX action directly.
+        if (GSC_WPForms_Free_Webhook_AddOn::count_feeds() >= GSC_WPForms_Free_Webhook_AddOn::FREE_FEED_LIMIT) {
+            wp_send_json_error(__('The free version supports only one webhook feed. Upgrade to the Pro version to create multiple webhook feeds.', 'gsheetconnector-wpforms'));
+        }
+
+        // WPForms 1.8+ uses obj(); older versions expose ->form directly.
+        $form_api = method_exists(wpforms(), 'obj') ? wpforms()->obj('form') : wpforms()->form;
+
+        // Form data as stored, so saving it back changes nothing but the webhook feeds.
+        $form_data = GSC_WPForms_Free_Webhook_AddOn::read_form($wpformsid);
+
+        if (empty($form_data)) {
+            wp_send_json_error(__('The selected form does not exist.', 'gsheetconnector-wpforms'));
+        }
+
+        $feeds = isset($form_data['settings']['gsc_wpforms_webhook_feed']) && is_array($form_data['settings']['gsc_wpforms_webhook_feed'])
+            ? $form_data['settings']['gsc_wpforms_webhook_feed']
+            : array();
+
+        // Next free feed ID inside this form.
+        $webhook_id = empty($feeds) ? 1 : (max(array_map('absint', array_keys($feeds))) + 1);
+
+        $feeds[$webhook_id] = array(
+            'feedName'      => wp_slash($webhook_name),
+            'wpformsid'     => $wpformsid,   // replaces gravityformsid
+            'webhookURL'    => '',           // set later on the edit screen
+            'format'        => 'json',       // use the same default your Gravity add-on uses
+            'enabled'       => 0,            // stays off until a URL is added
+            'field_mapping' => array(),      // filled in when the settings are saved
+        );
+        $form_data['settings']['gsc_wpforms_webhook_feed'] = $feeds;
+
+        // Save the form with the new feed.
+        $updated = GSC_WPForms_Free_Webhook_AddOn::save_form($wpformsid, $form_data);
+
+        if (! $updated) {
+            wp_send_json_error(__('Could not save the webhook feed. Please try again.', 'gsheetconnector-wpforms'));
+        }
+
+        wp_send_json_success(array(
+            'webhook_id' => $webhook_id,
+            'form_id'    => $wpformsid,
+            'message'    => __('Webhook feed saved successfully.', 'gsheetconnector-wpforms'),
+        ));
+    }
+
+    /**
+     * Verify a webhook list AJAX request and load the requested feed.
+     *
+     * Feed IDs are only unique inside one form, so both form_id and webhook_id are required.
+     * Sends a JSON error and exits when anything is wrong.
+     *
+     * @return array [ form ID, webhook ID, form data as stored ]
+     */
+    private function gsc_wpforms_free_get_listed_webhook()
+    {
+        check_ajax_referer('gsc-wpforms-free-webhook-list-nonce', 'security');
+
+        if (! current_user_can('manage_options')) {
+            wp_send_json_error(array('message' => __('You do not have permission to do this.', 'gsheetconnector-wpforms')), 403);
+        }
+
+        $webhook_id = isset($_POST['webhook_id'])
+            ? absint(wp_unslash($_POST['webhook_id']))
+            : 0;
+
+        $wpformsid = isset($_POST['form_id'])
+            ? absint(wp_unslash($_POST['form_id']))
+            : 0;
+
+        if (empty($webhook_id) || empty($wpformsid)) {
+            wp_send_json_error(array('message' => __('Invalid webhook feed.', 'gsheetconnector-wpforms')));
+        }
+
+        if (! function_exists('wpforms')) {
+            wp_send_json_error(array('message' => __('WPForms is not active.', 'gsheetconnector-wpforms')));
+        }
+
+        $form_data = GSC_WPForms_Free_Webhook_AddOn::read_form($wpformsid);
+
+        if (empty($form_data)) {
+            wp_send_json_error(array('message' => __('The selected form does not exist.', 'gsheetconnector-wpforms')));
+        }
+
+        if (! isset($form_data['settings']['gsc_wpforms_webhook_feed'][$webhook_id])) {
+            wp_send_json_error(array('message' => __('Webhook feed not found.', 'gsheetconnector-wpforms')));
+        }
+
+        return array($wpformsid, $webhook_id, $form_data);
+    }
+
+    public function gsc_wpforms_free_delete_webhook(){
+
+    list($wpformsid, $webhook_id, $form_data) = $this->gsc_wpforms_free_get_listed_webhook();
+
+        // The key stays (possibly empty) so gsc_wpforms_free_keep_webhook_feeds() does not restore the feed.
+        unset($form_data['settings']['gsc_wpforms_webhook_feed'][$webhook_id]);
+
+        // Save the form without the deleted feed.
+        if (! GSC_WPForms_Free_Webhook_AddOn::save_form($wpformsid, $form_data)) {
+            wp_send_json_error(array('message' => __('Could not delete the webhook feed. Please try again.', 'gsheetconnector-wpforms')));
+        }
+
+        wp_send_json_success(array(
+            'message' => __('Webhook feed deleted successfully.', 'gsheetconnector-wpforms'),
+        ));
+
+    }
+
+    /**
+     * AJAX: enable or disable a webhook feed from the listing.
+     */
+    public function gsc_wpforms_free_toggle_webhook()
+    {
+        list($wpformsid, $webhook_id, $form_data) = $this->gsc_wpforms_free_get_listed_webhook();
+
+        // phpcs:ignore WordPress.Security.NonceVerification.Missing -- Nonce is verified in gsc_wpforms_free_get_listed_webhook().
+        $enabled = isset($_POST['enabled']) && '1' === sanitize_text_field(wp_unslash($_POST['enabled'])) ? 1 : 0;
+
+        if ($enabled && empty($form_data['settings']['gsc_wpforms_webhook_feed'][$webhook_id]['webhookURL'])) {
+            wp_send_json_error(array('message' => __('Set the webhook URL before enabling this webhook.', 'gsheetconnector-wpforms')));
+        }
+
+        $form_data['settings']['gsc_wpforms_webhook_feed'][$webhook_id]['enabled'] = $enabled;
+
+        if (! GSC_WPForms_Free_Webhook_AddOn::save_form($wpformsid, $form_data)) {
+            wp_send_json_error(array('message' => __('Could not update the webhook status. Please try again.', 'gsheetconnector-wpforms')));
+        }
+
+        wp_send_json_success();
+    }
+
+    /**
+     * Verify an editor request and validate the posted settings.
+     * Sends a JSON error and stops when anything is wrong.
+     */
+    private function gsc_wpforms_free_get_webhook_editor_data()
+    {
+        $webhook_id     = isset($_POST['webhook_id']) ? absint(wp_unslash($_POST['webhook_id'])) : 0;
+        $source_form_id = isset($_POST['source_form_id']) ? absint(wp_unslash($_POST['source_form_id'])) : 0;
+
+        check_ajax_referer('gsc_edit_webhook_' . $source_form_id . '_' . $webhook_id, 'security');
+
+        if (!current_user_can('manage_options')) {
+            wp_send_json_error(array('message' => __('You do not have permission to do this.', 'gsheetconnector-wpforms')), 403);
+        }
+
+        if (!function_exists('wpforms')) {
+            wp_send_json_error(array('message' => __('WPForms is not active.', 'gsheetconnector-wpforms')));
+        }
+
+        $source = GSC_WPForms_Free_Webhook_AddOn::read_form($source_form_id);
+
+        if (!$webhook_id || !isset($source['settings'][GSC_WPForms_Free_Webhook_AddOn::FEEDS_KEY][$webhook_id])) {
+            wp_send_json_error(array('message' => __('Webhook feed not found.', 'gsheetconnector-wpforms')));
+        }
+
+        $form_id = isset($_POST['form_id']) ? absint(wp_unslash($_POST['form_id'])) : 0;
+        $target  = $source;
+
+        if ($form_id !== $source_form_id) {
+            $target = GSC_WPForms_Free_Webhook_AddOn::read_form($form_id);
+        }
+
+        if (!$target) {
+            wp_send_json_error(array('message' => __('The selected form does not exist.', 'gsheetconnector-wpforms')));
+        }
+
+        $name   = isset($_POST['feed_name']) ? sanitize_text_field(wp_unslash($_POST['feed_name'])) : '';
+        $url    = isset($_POST['webhook_url']) ? esc_url_raw(trim(wp_unslash($_POST['webhook_url']))) : ''; // phpcs:ignore WordPress.Security.ValidatedSanitizedInput.InputNotSanitized -- esc_url_raw() sanitizes; sanitize_text_field() would damage %xx in URLs.
+        $format = isset($_POST['format']) ? sanitize_key(wp_unslash($_POST['format'])) : '';
+
+        if ('' === $name || '' === $url) {
+            wp_send_json_error(array('message' => __('Webhook name and URL are required.', 'gsheetconnector-wpforms')));
+        }
+
+        if ('https' !== wp_parse_url($url, PHP_URL_SCHEME) || !wp_http_validate_url($url)) {
+            wp_send_json_error(array('message' => __('Enter a valid public https:// URL.', 'gsheetconnector-wpforms')));
+        }
+
+        if (!in_array($format, array('json', 'wordwrap'), true)) {
+            wp_send_json_error(array('message' => __('Choose a supported webhook format.', 'gsheetconnector-wpforms')));
+        }
+
+        // The mapping is fixed, so nothing is read from the request. Stored for the Pro plugin.
+        $mapping = array();
+        foreach (GSC_WPForms_Free_Webhook_AddOn::get_default_mapping(wp_unslash($target)) as $row) {
+            $mapping[] = array('field_id' => $row['field_id'], 'key' => $row['key']);
+        }
+
+        if (empty($mapping)) {
+            wp_send_json_error(array('message' => __('The selected form has no fields to send.', 'gsheetconnector-wpforms')));
+        }
+
+        return array(
+            'webhook_id'     => $webhook_id,
+            'source_form_id' => $source_form_id,
+            'source'         => $source,
+            'form_id'        => $form_id,
+            'target'         => $target,
+            'feed'           => array(
+                'feedName'      => $name,
+                'wpformsid'     => $form_id,
+                'webhookURL'    => $url,
+                'format'        => $format,
+                'enabled'       => isset($_POST['enabled']) && '1' === sanitize_text_field(wp_unslash($_POST['enabled'])) ? 1 : 0,
+                'field_mapping' => $mapping,
+            ),
+        );
+    }
+
+    /**
+     * AJAX: "Save Settings". Choosing another form moves the feed to that form.
+     */
+    public function gsc_wpforms_free_update_webhook()
+    {
+        $data       = $this->gsc_wpforms_free_get_webhook_editor_data();
+        $webhook_id = $data['webhook_id'];
+        $target     = $data['target'];
+        $moved      = $data['form_id'] !== $data['source_form_id'];
+
+        $feeds = isset($target['settings'][GSC_WPForms_Free_Webhook_AddOn::FEEDS_KEY]) && is_array($target['settings'][GSC_WPForms_Free_Webhook_AddOn::FEEDS_KEY])
+            ? $target['settings'][GSC_WPForms_Free_Webhook_AddOn::FEEDS_KEY]
+            : array();
+
+        // Feed IDs are only unique inside one form: a moved feed takes the next free ID there.
+        $new_id = $moved ? (empty($feeds) ? 1 : max(array_map('absint', array_keys($feeds))) + 1) : $webhook_id;
+
+        $feeds[$new_id] = wp_slash($data['feed']);
+        $target['settings'][GSC_WPForms_Free_Webhook_AddOn::FEEDS_KEY] = $feeds;
+
+        $error = __('Could not save the webhook. Please try again.', 'gsheetconnector-wpforms');
+
+        if (!GSC_WPForms_Free_Webhook_AddOn::save_form($data['form_id'], $target)) {
+            wp_send_json_error(array('message' => $error));
+        }
+
+        if ($moved) {
+            $source = $data['source'];
+            unset($source['settings'][GSC_WPForms_Free_Webhook_AddOn::FEEDS_KEY][$webhook_id]);
+
+            if (!GSC_WPForms_Free_Webhook_AddOn::save_form($data['source_form_id'], $source)) {
+                // Take the copy back out, so the webhook is not sent from both forms.
+                unset($target['settings'][GSC_WPForms_Free_Webhook_AddOn::FEEDS_KEY][$new_id]);
+                GSC_WPForms_Free_Webhook_AddOn::save_form($data['form_id'], $target);
+                wp_send_json_error(array('message' => $error));
+            }
+        }
+
+        $response = array('message' => __('Webhook feed updated successfully.', 'gsheetconnector-wpforms'));
+
+        if ($moved) {
+            $response['redirect'] = add_query_arg(
+                array(
+                    'page'       => 'wpform-google-sheet-config',
+                    'tab'        => 'inner-settings',
+                    'sub_tab'    => 'webhook',
+                    'webhook_id' => $new_id,
+                    'form_id'    => $data['form_id'],
+                ),
+                admin_url('admin.php')
+            );
+        }
+
+        wp_send_json_success($response);
+    }
+
+    /**
+     * AJAX: "Send Test Data". Sends sample values using the unsaved editor settings.
+     */
+    public function gsc_wpforms_free_test_webhook()
+    {
+        $data = $this->gsc_wpforms_free_get_webhook_editor_data();
+
+        if (empty($data['feed']['enabled'])) {
+            wp_send_json_error(array('message' => __('Turn on Enable Webhook Feed to send test data.', 'gsheetconnector-wpforms')));
+        }
+
+        $form_data = wp_unslash($data['target']);
+        $fields    = array();
+
+        // Shaped like a submission, so the same code builds the data.
+        foreach ((array) ($form_data['fields'] ?? array()) as $id => $field) {
+            $fields[$id] = array(
+                'id'    => $id,
+                'type'  => $field['type'] ?? '',
+                'name'  => $field['label'] ?? '',
+                /* translators: %s: form field label. */
+                'value' => sprintf(__('Sample value for %s', 'gsheetconnector-wpforms'), GSC_WPForms_Free_Webhook_AddOn::get_field_label($field + array('id' => $id))),
+            );
+        }
+
+        $result = GSC_WPForms_Free_Webhook_AddOn::send_webhook($data['feed'], GSC_WPForms_Free_Webhook_AddOn::build_json_body($form_data, $fields), $form_data);
+
+        if (is_wp_error($result)) {
+            wp_send_json_error(array('message' => $result->get_error_message()));
+        }
+
+        wp_send_json_success(array('message' => __('Test data sent successfully.', 'gsheetconnector-wpforms')));
+    }
+
+    /**
+     * The WPForms builder only submits its own fields, so copy the stored webhook feeds
+     * back into the form data when they are missing from it.
+     *
+     * @param array $form Post data about to be saved.
+     * @return array
+     */
+    public function gsc_wpforms_free_keep_webhook_feeds($form)
+    {
+        $stored_form = ! empty($form['ID']) ? get_post(absint($form['ID'])) : null;
+
+        if (! $stored_form || empty($form['post_content'])) {
+            return $form;
+        }
+
+        // Not wpforms_decode(): it strips backslashes from the stored feeds.
+        $stored_data = json_decode($stored_form->post_content, true);
+
+        if (empty($stored_data['settings']['gsc_wpforms_webhook_feed'])) {
+            return $form;
+        }
+
+        $form_data = json_decode(stripslashes($form['post_content']), true);
+
+        if (! is_array($form_data) || isset($form_data['settings']['gsc_wpforms_webhook_feed'])) {
+            return $form;
+        }
+
+        $form_data['settings']['gsc_wpforms_webhook_feed'] = $stored_data['settings']['gsc_wpforms_webhook_feed'];
+        $form['post_content'] = wpforms_encode($form_data);
+
+        return $form;
+    }
+
 }
 $wpforms_service = new WPforms_Googlesheet_Services();

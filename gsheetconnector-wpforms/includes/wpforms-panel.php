@@ -12,7 +12,7 @@ if (!defined('ABSPATH')) {
  */
 class WPGS_FormBuilder
 {
-
+	use WPGS_Feed_Transfer;
 
 	public $_wpgs_googlesheet = false;
 	/**
@@ -54,10 +54,22 @@ class WPGS_FormBuilder
 
 		add_filter('wpforms_save_form_args', [$this, 'save_form_args'], 11, 3);
 
-		
+		$this->feed_transfer_hooks();
 	}
 
-	
+	/**
+	 * Form builder URL of the form's Google Sheets settings.
+	 *
+	 * @since 4.2.7
+	 *
+	 * @param int $form_id Form ID.
+	 *
+	 * @return string
+	 */
+	public static function feed_settings_url($form_id)
+	{
+		return admin_url('admin.php?page=wpforms-builder&view=settings&section=wf_googlesheets&form_id=' . absint($form_id));
+	}
 
 
 	public function entry_save($fields, $entry, $form_id, $form_data = '')
@@ -289,6 +301,11 @@ class WPGS_FormBuilder
 	 */
 	public function save_form_args($form, $data, $args)
 	{
+		// Adding or changing a webhook saves the form too: no sheet setting changed, so Google is not called.
+		if (class_exists('GSC_WPForms_Free_Webhook_AddOn', false) && GSC_WPForms_Free_Webhook_AddOn::is_saving()) {
+			return $form;
+		}
+
 		$token = get_option('wpform_gs_access_code');
 		$service_token = get_option('gs_wpformspro_service_account_json');
 
@@ -659,6 +676,16 @@ class WPGS_FormBuilder
 			if (!empty($email_account)) {
 				
 				$wpforms_gs_sheetId = $this->get_spreadsheet_options();
+
+				/* Importing adds a feed, which needs WPForms Pro. */
+				if (gscwpff_wpforms_is_free()) {
+					?>
+					<div class="wpforms-panel-content-section-title gscwpforms-panel-content-section-title">
+						<?php esc_html_e('GSheetConnector Feed Settings', 'gsheetconnector-wpforms'); ?>
+						<?php $this->render_import_feed_button($builder_panel_settings); ?>
+					</div>
+					<?php
+				}
 						// phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- get_enable_control_html() delegates to WPForms core's own wpforms_panel_field() helper, which escapes its own output.
 				echo $this->get_enable_control_html($wpgs_spreadsheets, $builder_panel_settings);
 						// phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- get_fields_html() builds its HTML via get_fields_block(), which escapes each dynamic value at concatenation time.
@@ -830,7 +857,8 @@ class WPGS_FormBuilder
 		<div class="<?php echo esc_attr($block_classes); ?>" data-block-type="googlesheet" data-block-id="<?php echo absint($wpgs_feed_id); ?>">
 			<div class="wpforms-builder-settings-block-header">
 				<div class="wpforms-builder-settings-block-actions">
-					<button type="button" class="wpforms-builder-settings-block-edit" data-id="<?php echo absint($wpgs_feed_id); ?>"><i class="fa fa-pencil"></i></button> 
+					<button type="button" class="wpforms-builder-settings-block-edit" data-id="<?php echo absint($wpgs_feed_id); ?>"><i class="fa fa-pencil"></i></button>
+					<?php $this->render_export_feed_button(); ?>
 					<button type="button" class="wpforms-builder-settings-block-toggle"><?php echo wp_kses_post($toggle_state); ?></button>
 				</div>
 

@@ -1308,14 +1308,14 @@ jQuery(document).ready(function ($) {
   $(document).on("click", "#gscwpff-free-csv", function (e) {
     e.preventDefault();
 
-    $("#gscwpff-free-pro-csv").removeClass("d-none");
+    $("#gscwpff-free-free-csv").removeClass("d-none");
   });
 
 
-  $(document).on("click", ".gsc-pro-close", function (e) {
+  $(document).on("click", ".gsc-free-close", function (e) {
     e.preventDefault();
 
-    $("#gscwpff-free-pro-csv").addClass("d-none");
+    $("#gscwpff-free-free-csv").addClass("d-none");
   });
   
 
@@ -1328,7 +1328,7 @@ jQuery(document).ready(function ($) {
     $("#gscwpff-send-csv-free-pro").removeClass("d-none");
   });
 
-  $(document).on("click", ".gscwpff-sts-pro-close", function (e) {
+  $(document).on("click", ".gscwpff-sts-free-close", function (e) {
     e.preventDefault();
 
     $("#gscwpff-send-csv-free-pro").addClass("d-none");
@@ -1376,4 +1376,408 @@ jQuery(document).on("click", ".clear-error-logs-wpformfree", function () {
       }, 1000);
     }
   });
+});
+
+
+/* Hide the close-feed button initially */
+jQuery(document).ready(function () {
+  jQuery("#wpf-free-close-feed").hide();
+  jQuery(".wpf-free-webhook").hide();
+  /*  Show the add-feed form and toggle buttons*/
+  jQuery(document).on("click", "#add-gscwpff-new-webhook", function () {
+    /* Free version: one webhook feed only. Show the upgrade popup instead of the form. */
+    if (String(jQuery(this).attr("data-limit-reached")) === "1") {
+      jQuery(".gsc-wpforms-free-webhook-list__limit-popup").removeClass("d-none");
+      return;
+    }
+    jQuery(".wpf-free-webhook").show();
+    jQuery("#add-gscwpff-new-webhook").hide();
+    jQuery("#wpf-free-close-feed").show();
+  });
+
+  jQuery(document).on("click", ".gsc-wpforms-free-webhook-list__limit-close", function () {
+    jQuery(".gsc-wpforms-free-webhook-list__limit-popup").addClass("d-none");
+  });
+
+  /* A click on the dark overlay (outside the dialog) closes it. */
+  jQuery(document).on("click", ".gsc-wpforms-free-webhook-list__limit-popup", function (event) {
+    if (event.target === this) {
+      jQuery(this).addClass("d-none");
+    }
+  });
+
+  jQuery(document).on("keydown", function (event) {
+    if ("Escape" === event.key) {
+      jQuery(".gsc-wpforms-free-webhook-list__limit-popup").addClass("d-none");
+    }
+  });
+
+  // Hide the add-feed form and toggle buttons
+  jQuery(document).on("click", "#wpf-free-close-feed", function (event) {
+    event.preventDefault(); // Prevent default link behavior
+    jQuery("#add-gscwpff-new-webhook").show();
+    jQuery("#wpf-free-close-feed").hide();
+    jQuery(".wpf-free-webhook").hide();
+  });
+});
+
+
+jQuery(document).on("click", ".gsc-wpforms-free-webhook-btn", function (e) {
+  e.preventDefault();
+  var $name = jQuery(".wpforms_free_webhookname");
+  var $form = jQuery(".gsc_wpforms_free_webhook_form_ids");
+  var webhook_name = $name.val().trim();
+  var wpformsid = $form.val();
+
+  // Hide old messages
+  jQuery(".wpf-free-webhook-success-message").hide().html("");
+  jQuery(".wpf-free-webhook-error-message").hide().html("");
+
+  // Show the error under each empty field.
+  $name.siblings(".input-msg").toggleClass("d-none", webhook_name !== "");
+  $form.siblings(".input-msg").toggleClass("d-none", wpformsid !== "");
+
+  if (webhook_name !== "" && wpformsid !== "") {
+    // Show loader
+    jQuery(".wpforms-free-fetch-load").addClass("loading");
+
+    jQuery.post(
+      ajaxurl,
+      {
+        action: "wpforms_free_save_webhook_feed",
+        security: jQuery("#wpf-webhook-ajax-nonce").val(),
+        webhook_name: webhook_name,
+        wpformsid: wpformsid,
+      },
+      function (response) {
+        // Hide loader
+        jQuery(".wpforms-free-fetch-load").removeClass("loading");
+
+        if (response.success) {
+          //  SUCCESS MESSAGE SHOW
+          jQuery(".wpf-free-webhook-success-message")
+            .text(response.data.message)
+            .fadeIn(200);
+
+          // Reset fields
+          jQuery(".wpforms_free_webhookname").val("");
+          jQuery(".gsc_wpforms_free_webhook_form_ids").val("");
+
+          // Reload to list the new feed.
+          setTimeout(function () {
+            location.reload();
+          }, 300);
+        } else {
+          jQuery(".wpf-free-webhook-error-message").html(response.data).fadeIn(200);
+
+          setTimeout(function () {
+            jQuery(".wpf-free-webhook-error-message").fadeOut(300);
+          }, 2000);
+        }
+      },
+      "json",
+    );
+  }
+});
+
+
+
+/* Webhook listing: enable/disable and delete. */
+jQuery(function ($) {
+  function showWebhookError($list, response) {
+    var message =
+      response && response.data && response.data.message
+        ? response.data.message
+        : $list.data("error");
+
+    $list
+      .find(".gsc-wpforms-free-webhook-list__message")
+      .addClass("notice notice-error")
+      .text(message);
+  }
+
+  function setWebhookStatus($toggle, isEnabled) {
+    $toggle.prop("checked", isEnabled);
+  }
+
+  $(document).on("change", ".gsc-wpforms-free-webhook-list__toggle", function () {
+    var $toggle = $(this);
+    var $list = $toggle.closest(".gsc-wpforms-free-webhook-list");
+    var isEnabled = $toggle.is(":checked");
+
+    $list
+      .find(".gsc-wpforms-free-webhook-list__message")
+      .removeClass("notice notice-error")
+      .empty();
+    $toggle.prop("disabled", true);
+
+    $.post(
+      ajaxurl,
+      {
+        action: "gsc_wpforms_free_toggle_webhook",
+        security: $list.data("nonce"),
+        webhook_id: $toggle.data("webhook-id"),
+        form_id: $toggle.data("form-id"),
+        enabled: isEnabled ? 1 : 0,
+      },
+      null,
+      "json",
+    )
+      .done(function (response) {
+        if (response && response.success) {
+          setWebhookStatus($toggle, isEnabled);
+        } else {
+          setWebhookStatus($toggle, !isEnabled);
+          showWebhookError($list, response);
+        }
+      })
+      .fail(function (xhr) {
+        setWebhookStatus($toggle, !isEnabled);
+        showWebhookError($list, xhr.responseJSON);
+      })
+      .always(function () {
+        $toggle.prop("disabled", false);
+      });
+  });
+
+  function closeDeletePopup($list) {
+    $list.find(".gsc-wpforms-free-webhook-list__popup").addClass("d-none");
+    $list.find(".gsc-wpforms-webhook-list__popup-confirm").prop("disabled", false);
+  }
+
+  /* Open the confirmation popup for the clicked webhook. */
+  $(document).on("click", ".gsc-wpforms-free-webhook-list__button--delete", function () {
+    var $button = $(this);
+    var $popup = $button
+      .closest(".gsc-wpforms-free-webhook-list")
+      .find(".gsc-wpforms-free-webhook-list__popup");
+
+    $popup
+      .data("webhook-id", $button.data("webhook-id"))
+      .data("form-id", $button.data("form-id"))
+      .removeClass("d-none");
+    $popup.find(".gsc-wpforms-webhook-list__popup-cancel").trigger("focus");
+  });
+
+  $(document).on("click", ".gsc-wpforms-webhook-list__popup-cancel", function () {
+    closeDeletePopup($(this).closest(".gsc-wpforms-free-webhook-list"));
+  });
+
+  $(document).on("keydown", function (e) {
+    if ("Escape" === e.key) {
+      closeDeletePopup($(".gsc-wpforms-free-webhook-list"));
+    }
+  });
+
+  $(document).on("click", ".gsc-wpforms-webhook-list__popup-confirm", function () {
+    var $confirm = $(this);
+    var $list = $confirm.closest(".gsc-wpforms-free-webhook-list");
+    var $popup = $list.find(".gsc-wpforms-free-webhook-list__popup");
+    var webhookId = $popup.data("webhook-id");
+    var formId = $popup.data("form-id");
+
+    /* Show the loader only on the row of the webhook being deleted. */
+    var $loader = $list
+      .find(".gsc-wpforms-free-webhook-list__button--delete")
+      .filter(function () {
+        return (
+          String($(this).data("webhook-id")) === String(webhookId) &&
+          String($(this).data("form-id")) === String(formId)
+        );
+      })
+      .closest(".gsc-wpforms-free-webhook-list__actions")
+      .find(".gscwpfp-loading-webhook");
+
+    /* Close the popup right away; the id is already captured above. */
+    closeDeletePopup($list);
+    $loader.addClass("loading");
+
+    $.post(
+      ajaxurl,
+      {
+        action: "gsc_wpforms_free_delete_webhook",
+        security: $list.data("nonce"),
+        webhook_id: webhookId,
+        form_id: formId,
+      },
+      null,
+      "json",
+    )
+      .done(function (response) {
+        if (response && response.success) {
+          $loader.removeClass("loading");
+          /* .webhook-success-message lives in the hidden create form, so use the list's own message area. */
+          $list
+            .find(".gsc-wpforms-free-webhook-list__message")
+            .removeClass("notice notice-error")
+            .addClass("gsc-msg gsc-success fw-400 text-dark text-center")
+            .text("Webhook Feed deleted successfully.");
+          /* Give the user time to read the message before reloading. */
+          setTimeout(function () {
+            window.location.reload();
+          }, 1500);
+          return;
+        }
+        $loader.removeClass("loading");
+        showWebhookError($list, response);
+      })
+      .fail(function (xhr) {
+        $loader.removeClass("loading");
+        showWebhookError($list, xhr.responseJSON);
+      });
+  });
+});
+
+/**
+ * Webhook editor: Settings > Webhooks > Edit.
+ *
+ * @since 4.2.7
+ */
+jQuery(function ($) {
+  var $editor = $(".gsc-webhook-editor__card");
+  if (!$editor.length) {
+    return;
+  }
+
+  var $rows = $editor.find(".gsc-webhook-editor__mapping-rows");
+  var template = document.getElementById("gsc-webhook-editor__row-template");
+  var $message = $editor.find(".gsc-webhook-editor__ajax-message");
+
+  /* The webhook can only be enabled while both its name and URL are filled in. */
+  function syncEnableState() {
+    var $toggle = $editor.find('input[name="enabled"]');
+    var $label = $toggle.closest(".gsc-webhook-editor__enable");
+    var ready =
+      $.trim($editor.find('[name="feed_name"]').val()) !== "" &&
+      $.trim($editor.find('[name="webhook_url"]').val()) !== "";
+
+    if (!ready) {
+      $toggle.prop("checked", false);
+    }
+
+    $toggle.prop("disabled", !ready);
+    $label.toggleClass("is-locked", !ready);
+    $label.attr("title", ready ? "" : $label.data("locked-title"));
+    syncTestButton();
+  }
+
+  /* Send Test Data only works while Enable Webhook Feed is on. */
+  function syncTestButton() {
+    $editor
+      .find(".gsc-free-webhook-editor__test")
+      .prop("disabled", !$editor.find('input[name="enabled"]').is(":checked"));
+  }
+
+  /* Show the fields of the selected form. The rows are read only. */
+  $editor.on("change", '[name="form_id"]', function () {
+    var mapping = $editor.data("forms")[$(this).val()] || [];
+
+    $rows.empty();
+    mapping.forEach(function (row) {
+      var $row = $(template.innerHTML.trim());
+
+      $row.find("select").append(new Option(row.label, row.field_id));
+      $row.find("input").val(row.key);
+      $rows.append($row);
+    });
+    if (!mapping.length) {
+      $rows.append($("<tr></tr>").append($('<td colspan="3"></td>').text($rows.data("empty"))));
+    }
+    $message.removeClass("gsc-success gsc-error").empty();
+  });
+
+  $editor.on("input change", '[name="feed_name"], [name="webhook_url"]', function () {
+    if ($.trim($(this).val()) !== "") {
+      $(this).siblings(".input-msg").addClass("d-none");
+    }
+    syncEnableState();
+  });
+
+  $editor.on("change", 'input[name="enabled"]', syncTestButton);
+
+  /* The editor is only sent through AJAX, never submitted by the browser. */
+  $editor.on("submit", function (e) {
+    e.preventDefault();
+  });
+
+  function send($button, action) {
+    var $buttons = $editor.find("button.gsc-webhook-editor__button");
+    var $loader = $editor.find(".wpforms-fetch-load");
+    var label = $button.text();
+    var $empty = $editor.find('[name="feed_name"], [name="webhook_url"]').filter(function () {
+      var isEmpty = $.trim($(this).val()) === "";
+      $(this).siblings(".input-msg").toggleClass("d-none", !isEmpty);
+      return isEmpty;
+    });
+
+    clearTimeout($message.data("hideTimer"));
+    $message.removeClass("gsc-success gsc-error").empty();
+
+    if ($empty.length) {
+      $empty.first().trigger("focus");
+      return;
+    }
+
+    var data = $editor.serializeArray();
+    data.push({ name: "action", value: action });
+    data.push({ name: "security", value: $editor.find('[name="gsc_webhook_nonce"]').val() });
+
+    function showMessage(isSuccess, response) {
+      var text =
+        response && response.data && response.data.message
+          ? response.data.message
+          : $editor.data("error");
+
+      $message.addClass(isSuccess ? "gsc-success" : "gsc-error").text(text);
+    }
+
+    $buttons.prop("disabled", true);
+    $button.text($button.data("busy-label"));
+    $loader.addClass("loading");
+
+    $.ajax({ url: ajaxurl, type: "POST", dataType: "json", data: data })
+      .done(function (response) {
+        var isSuccess = !!(response && response.success);
+        showMessage(isSuccess, response);
+
+        if (!isSuccess) {
+          return;
+        }
+        /* The feed moved to another form: its address changed. */
+        if (response.data.redirect) {
+          setTimeout(function () {
+            window.location.href = response.data.redirect;
+          }, 1000);
+          return;
+        }
+        $message.data(
+          "hideTimer",
+          setTimeout(function () {
+            $message.removeClass("gsc-success gsc-error").empty();
+          }, 3000)
+        );
+      })
+      .fail(function (xhr) {
+        showMessage(false, xhr.responseJSON);
+      })
+      .always(function (result) {
+        $loader.removeClass("loading");
+        $button.text(label);
+        /* Keep the buttons off while a moved feed reloads. */
+        if (!(result && result.data && result.data.redirect)) {
+          $buttons.prop("disabled", false);
+          syncTestButton();
+        }
+      });
+  }
+
+  $editor.on("click", ".gsc-free-edit-webhook", function () {
+    send($(this), "gsc_wpforms_free_update_webhook");
+  });
+
+  $editor.on("click", ".gsc-free-webhook-editor__test", function () {
+    send($(this), "gsc_wpforms_free_test_webhook");
+  });
+
+  syncEnableState();
 });

@@ -1,0 +1,3074 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: WPForms GSheetConnector\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-19 14:40+0530\n"
+"PO-Revision-Date: 2026-12-19 14:52+0530\n"
+"Last-Translator: POForge <noreply@poforge.com>\n"
+"Language-Team: ru_RU <noreply@poforge.com>\n"
+"Language: ru_RU\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && n%10<=4 && "
+"(n%100<10 || n%100>=20) ? 1 : 2);\n"
+"X-Generator: Poedit 3.9\n"
+
+msgid "WPForms Google Sheet Connector Add-on requires WPForms "
+msgstr "WPForms Google Sheet Connector Add-on требует, чтобы плагин WPForms был"
+
+msgid " plugin to be installed and activated."
+msgstr " установлен и активирован."
+
+msgid "Google Sheets"
+msgstr "Google Таблицы"
+
+msgid "GSheetConnector For WPForms"
+msgstr "GSheetConnector For WPForms"
+
+msgid "Settings"
+msgstr "Настройки"
+
+msgid "Upgrade to PRO"
+msgstr "Обновить до PRO"
+
+msgid "View Documentation"
+msgstr "Просмотреть документацию"
+
+msgid "Docs"
+msgstr "Документы"
+
+msgid "Get Support"
+msgstr "Получить поддержку"
+
+msgid "Support"
+msgstr "Поддержка"
+
+msgid "Settings saved successfully."
+msgstr "Настройки успешно сохранены."
+
+msgid "Something went wrong. Please try again."
+msgstr "Что-то пошло не так. Пожалуйста, попробуйте еще раз."
+
+msgid "Unable to load form preview."
+msgstr "Не удалось загрузить предварительный просмотр формы."
+
+msgid "You do not have permission to perform this action."
+msgstr "У вас нет разрешения на выполнение этого действия."
+
+msgid "Error Log"
+msgstr "Журнал ошибок"
+
+msgid ""
+"Error logs are saved in the database. Please clear them regularly to avoid "
+"increasing the database size."
+msgstr ""
+"Логи ошибок сохраняются в базе данных. Пожалуйста, очищайте их регулярно, чтобы "
+"избежать увеличения размера базы данных."
+
+msgid "Clear Logs"
+msgstr "Очистить логи"
+
+msgid "Download CSV"
+msgstr "Скачать CSV"
+
+msgid "Copy Logs"
+msgstr "Копировать логи"
+
+msgid "Date"
+msgstr "Дата"
+
+msgid "Error ID"
+msgstr "ID ошибки"
+
+msgid "Code"
+msgstr "Код"
+
+msgid "Message"
+msgstr "Сообщение"
+
+msgid "Details"
+msgstr "Детали"
+
+msgid "No logs found"
+msgstr "Логи не найдены"
+
+msgid "Permission denied."
+msgstr "Доступ запрещен."
+
+msgid "Entries"
+msgstr "Записи"
+
+msgid "Read"
+msgstr "Прочитано"
+
+msgid "Unread"
+msgstr "Непрочитано"
+
+msgid "Total"
+msgstr "Всего"
+
+msgid "Entries Dashboard"
+msgstr "Приборная панель записей"
+
+msgid ""
+"Track how your WPForms submissions are coming in and which ones still need "
+"attention."
+msgstr ""
+"Отслеживайте, как поступают ваши отправления WPForms и какие из них все еще "
+"нуждаются в внимании."
+
+msgid "Form"
+msgstr "Форма"
+
+msgid "All Forms (%s)"
+msgstr "Все формы (%s)"
+
+msgid "Total Entries"
+msgstr "Всего записей"
+
+msgid "New Today"
+msgstr "Новые сегодня"
+
+msgid "Entries Over Time (Last 30 Days)"
+msgstr "Записи за время (последние 30 дней)"
+
+msgid "Entries per day for the last 30 days"
+msgstr "Записи за день за последние 30 дней"
+
+msgid "Entries by Status"
+msgstr "Записи по статусу"
+
+msgid "Read and unread entries"
+msgstr "Прочитанные и непрочитанные записи"
+
+msgid "View All Entries"
+msgstr "Посмотреть все записи"
+
+msgid "(no title)"
+msgstr "(без названия)"
+
+msgid "Privacy Policy"
+msgstr "Политика конфиденциальности"
+
+msgid "GSheetConnector Privacy Policy"
+msgstr "Политика конфиденциальности GSheetConnector"
+
+msgid "Contact Form Submissions and Google Sheets Integration"
+msgstr "Интеграция отправок форм обратной связи и Google Sheets"
+
+msgid ""
+"When you submit an inquiry through our website's contact forms, we collect the "
+"personal information you provide, such as your name, email address, phone number, "
+"and message details, for the purpose of processing your submission, responding to "
+"your inquiry, and providing relevant support."
+msgstr ""
+"Когда вы отправляете запрос через контактные формы на нашем сайте, мы собираем "
+"личную информацию, которую вы предоставляете, такую как ваше имя, адрес "
+"электронной почты, номер телефона и детали сообщения, с целью обработки вашей "
+"отправки, ответа на ваш запрос и предоставления соответствующей поддержки."
+
+msgid "Use of Third-Party Services"
+msgstr "Использование сторонних сервисов"
+
+msgid ""
+"To manage and process form submissions, we may use the following third-party "
+"services:"
+msgstr ""
+"Для управления и обработки отправок форм мы можем использовать следующие сторонние "
+"сервисы:"
+
+msgid "Google Sheets (Google LLC):"
+msgstr "Google Sheets (Google LLC):"
+
+msgid ""
+"When a form is connected to Google Sheets, the submitted information may be "
+"transmitted to and stored in the connected Google spreadsheet. This allows us to "
+"organize submissions, manage inquiries, and follow up on requests. Google's "
+"handling of personal information is described in its"
+msgstr ""
+"Когда форма подключена к Google Sheets, отправленная информация может быть "
+"передана и сохранена в подключенной таблице Google. Это позволяет нам "
+"организовывать отправки, управлять запросами и следить за запросами. Обработка "
+"личной информации Google описана в его"
+
+msgid "GSheetConnector:"
+msgstr "GSheetConnector:"
+
+msgid ""
+"We use GSheetConnector to integrate supported website forms with Google Sheets. "
+"The integration facilitates the transfer of form submission data between the "
+"website and the connected Google services. For more information about "
+"GSheetConnector's data handling practices, please review the"
+msgstr ""
+"Мы используем GSheetConnector для интеграции поддерживаемых форм сайта с Google "
+"Sheets. Интеграция упрощает передачу данных отправки форм между веб-сайтом и "
+"подключенными сервисами Google. Для получения дополнительной информации о практике "
+"обработки данных GSheetConnector, пожалуйста, ознакомьтесь с"
+
+msgid "Data Sharing and Retention"
+msgstr "Обмен данными и удержание"
+
+msgid ""
+"We do not sell personal information collected through our contact forms. Access to "
+"submitted information is limited to authorized personnel and service providers as "
+"necessary for the purposes described in this policy."
+msgstr ""
+"Мы не продаем личную информацию, собранную через наши контактные формы. Доступ к "
+"отправленной информации ограничен уполномоченным персоналом и сервисными "
+"провайдерами по мере необходимости для целей, описанных в этой политике."
+
+msgid ""
+"We retain personal information only for as long as reasonably necessary to fulfill "
+"the purpose for which it was collected, provide support, maintain relevant "
+"records, or comply with applicable legal obligations. When the information is no "
+"longer required, we take appropriate steps to delete it, subject to applicable "
+"retention requirements."
+msgstr ""
+"Мы храним личную информацию только на тот срок, который разумно необходим для "
+"выполнения цели, для которой она была собрана, предоставления поддержки, ведения "
+"соответствующих записей или соблюдения соответствующих юридических обязательств. "
+"Когда информация больше не требуется, мы предпринимаем соответствующие меры для ее "
+"удаления, в соответствии с применимыми требованиями хранения."
+
+msgid "Your Privacy Rights"
+msgstr "Ваши права на конфиденциальность"
+
+msgid ""
+"Depending on your location and applicable data protection laws, you may have the "
+"right to request access to, correction of, or deletion of your personal "
+"information, or to object to or restrict certain processing activities. To "
+"exercise applicable rights or ask questions about how your information is handled, "
+"please contact us using the contact details provided on this website."
+msgstr ""
+"В зависимости от вашего местоположения и применимых законов о защите данных, вы "
+"можете иметь право на запрос доступа к вашей личной информации, исправления или "
+"удаления вашей личной информации, или на возражение или ограничение определенных "
+"видов обработки. Чтобы осуществить применимые права или задать вопросы о том, как "
+"обрабатывается ваша информация, пожалуйста, свяжитесь с нами, используя контактные "
+"данные, указанные на этом сайте."
+
+msgid ""
+"Your form submission will be securely sent to and stored in Google Sheets to help "
+"us process your request and respond to your inquiry."
+msgstr ""
+"Ваша отправка формы будет надежно отправлена и сохранена в Google Sheets, чтобы "
+"помочь нам обработать ваш запрос и ответить на ваш вопрос."
+
+msgid "Powered by"
+msgstr "С мощностью"
+
+msgid "Invalid form ID."
+msgstr "Недействительный ID формы."
+
+msgid "WPForms form not found."
+msgstr "Форма WPForms не найдена."
+
+msgid "WPForms Database Manager"
+msgstr "WPForms Database Manager"
+
+msgid ""
+"Store and manage WPForms submissions securely inside your WordPress dashboard. "
+"Enable database storage to keep a backup of all form entries."
+msgstr ""
+"Надёжно храните и управляйте отправками WPForms прямо в панели управления "
+"WordPress. Включите хранение в базе данных, чтобы сохранять резервную копию всех "
+"записей формы."
+
+msgid "Enable Database Storage"
+msgstr "Включить хранение в базе данных"
+
+msgid "Automatically save all form submissions to your WordPress database."
+msgstr "Автоматически сохраняйте все отправки форм в вашей базе данных WordPress."
+
+msgid "Data Management Guidelines"
+msgstr "Руководство по управлению данными"
+
+msgid "Enable storage before launching live forms"
+msgstr "Включите хранение перед запуском живых форм"
+
+msgid "Regularly remove spam entries to maintain performance"
+msgstr "Регулярно удаляйте спам-записи для поддержания производительности"
+
+msgid "Delete unused form data to reduce database load"
+msgstr "Удалите неиспользуемые данные формы, чтобы уменьшить нагрузку на базу данных"
+
+msgid "Save Settings"
+msgstr "Сохранить настройки"
+
+msgid "Back to Forms"
+msgstr "Назад к формам"
+
+msgid "Want to send entries to Google Sheets?"
+msgstr "Хотите отправлять записи в Google Sheets?"
+
+msgid ""
+"Export and sync your form submissions directly to Google Sheets to easily "
+"organize, filter, and manage your data in one place. Unlock this feature to "
+"simplify your workflow and access your entries anytime."
+msgstr ""
+"Экспортируйте и синхронизируйте отправленные данные формы напрямую с Google "
+"Sheets, чтобы легко упорядочивать, фильтровать и управлять данными в одном месте. "
+"Разблокируйте эту функцию, чтобы упростить рабочий процесс и получать доступ к "
+"записям в любое время."
+
+msgid "Upgrade to Unlock"
+msgstr "Обновите, чтобы разблокировать"
+
+msgid "Want to download your form entries?"
+msgstr "Хотите скачать записи формы?"
+
+msgid ""
+"Export your form entries as a CSV file and use them in Sheets. You can sort, "
+"filter, and manage everything more easily."
+msgstr ""
+"Экспортируйте записи формы в виде CSV-файла и используйте их в Sheets. Вы сможете "
+"проще сортировать, фильтровать и управлять всем."
+
+msgid "Back to Entries"
+msgstr "Назад к записям"
+
+msgid "Entry not found."
+msgstr "Запись не найдена."
+
+msgid "Fields"
+msgstr "Поля"
+
+msgid "Entry Details"
+msgstr "Детали записи"
+
+msgid "Entry ID"
+msgstr "Идентификатор записи"
+
+msgid "Submitted On"
+msgstr "Дата отправки"
+
+msgid "User Email"
+msgstr "Email пользователя"
+
+msgid "Remote IP"
+msgstr "Удалённый IP"
+
+msgid "User Agent"
+msgstr "User Agent"
+
+msgid "WPForms List"
+msgstr "Список WPForms"
+
+msgid ""
+"View all WPForms that are currently saving submissions to the database. Select a "
+"form below to access and manage its stored entries."
+msgstr ""
+"Просмотрите все WPForms, которые в данный момент сохраняют отправленные данные в "
+"базу данных. Выберите форму ниже, чтобы получить доступ к сохранённым записям и "
+"управлять ими."
+
+msgid "No Forms Found"
+msgstr "Формы не найдены"
+
+msgid ""
+"There are no published WPForms yet. Once a form is published, it will appear here "
+"so you can view and manage its stored entries."
+msgstr ""
+"Пока нет опубликованных WPForms. Как только форма будет опубликована, она появится "
+"здесь, чтобы вы могли просмотреть и управлять её сохранёнными записями."
+
+msgid "Create New Form"
+msgstr "Создать новую форму"
+
+msgid "Send To SpreadSheet"
+msgstr "Отправить в таблицу"
+
+msgid "Delete"
+msgstr "Удалить"
+
+msgid "Mark Read"
+msgstr "Пометить как прочитанное"
+
+msgid "Mark Unread"
+msgstr "Пометить как непрочитанное"
+
+msgid "Export Feed"
+msgstr "Экспортировать фид"
+
+msgid "Import Feed"
+msgstr "Импортировать фид"
+
+msgid "Upload a GSheetConnector for WPForms feed file to import."
+msgstr "Загрузите файл фида GSheetConnector для WPForms для импорта."
+
+msgid ""
+"Importing will replace the current feed settings for this form. This cannot be "
+"undone."
+msgstr ""
+"Импортирование заменит текущие настройки фида для этой формы. Это нельзя отменить."
+
+msgid "Import"
+msgstr "Импорт"
+
+msgid "Upload JSON File"
+msgstr "Загрузить файл JSON"
+
+msgid "Click to select your .json file"
+msgstr "Нажмите, чтобы выбрать ваш файл .json"
+
+msgid "Cancel"
+msgstr "Отмена"
+
+msgid "OK"
+msgstr "ОК"
+
+msgid "Please choose a .json file."
+msgstr "Пожалуйста, выберите файл .json."
+
+msgid "You have unsaved changes. Save the form first, then import the feed."
+msgstr ""
+"У вас есть несохранённые изменения. Сначала сохраните форму, затем импортируйте "
+"фид."
+
+msgid ""
+"You have unsaved changes. The export contains the last saved settings of this feed."
+msgstr ""
+"У вас есть несохранённые изменения. Экспорт содержит последние сохранённые "
+"настройки этого фида."
+
+msgid "Export last saved"
+msgstr "Экспортировать последние сохранённые настройки"
+
+msgid "Something went wrong. Reload the page and try again."
+msgstr "Что-то пошло не так. Перезагрузите страницу и попробуйте снова."
+
+msgid "Invalid security token. Reload the page and try again."
+msgstr ""
+"Недействительный токен безопасности. Перезагрузите страницу и попробуйте снова."
+
+msgid "You do not have permission to edit this form."
+msgstr "У вас нет разрешения редактировать эту форму."
+
+msgid "The form could not be loaded. Reload the page and try again."
+msgstr "Форма не может быть загружена. Перезагрузите страницу и попробуйте снова."
+
+msgid "This feed is not saved yet. Save the form, then export it."
+msgstr "Этот фид ещё не сохранён. Сохраните форму, затем экспортируйте её."
+
+msgid "Importing feeds requires WPForms ."
+msgstr "Импорт фидов требует WPForms."
+
+msgid "The import file is invalid or could not be uploaded."
+msgstr "Импортируемый файл недействителен или не может быть загружен."
+
+msgid ""
+"This file contains more than one feed. This plugin supports one feed per form."
+msgstr ""
+"Этот файл содержит более чем один фид. Этот плагин поддерживает один фид на форму."
+
+msgid ""
+"This form has more than one feed, so there is no single feed to replace. Nothing "
+"was changed."
+msgstr ""
+"У этой формы есть более чем один фид, поэтому замены фида нет. Ничего не "
+"изменилось."
+
+msgid "Imported Feed"
+msgstr "Импортированная лента"
+
+msgid "The feed could not be saved. Please try again."
+msgstr "Фид не может быть сохранён. Пожалуйста, попробуйте снова."
+
+msgid "Feed imported. The previous feed settings were replaced."
+msgstr "Фид импортирован. Предыдущие настройки фида были заменены."
+
+msgid "This file does not contain a Google Sheets feed."
+msgstr "Этот файл не содержит фид из Google Таблиц."
+
+msgid ""
+"This feed uses Automatic Google Sheets Configuration, which requires the free "
+"version."
+msgstr ""
+"Этот фид использует Автоматическую Конфигурацию Google Таблиц, которая требует "
+"бесплатной версии."
+
+msgid "This file contains an invalid Spreadsheet ID or Tab ID."
+msgstr "Этот фид содержит недействительный ID таблицы или ID вкладки."
+
+msgid ""
+"This feed was exported from a different form. Import it into the form it was "
+"exported from."
+msgstr ""
+"Этот фид был экспортирован из другой формы. Импортируйте его в форму, из которой "
+"он был экспортирован."
+
+msgid "Your fields do not match this form. Missing field IDs on this form: %s"
+msgstr ""
+"Ваши поля не соответствуют этой форме. Отсутствующие ID полей для этой формы: %s"
+
+msgid "Google Sheet Settings"
+msgstr "Настройки Google Sheet"
+
+msgid "Google Sheet Name"
+msgstr "Имя Google Sheet"
+
+msgid ""
+"Go to your google account and click on \"Google apps\" icon and then click "
+"\"Sheets\". Select the name of the appropriate sheet you want to link your contact "
+"form or create a new sheet."
+msgstr ""
+"Перейдите в свой аккаунт Google, нажмите на значок «Google apps», затем выберите "
+"«Sheets». Выберите название нужной таблицы, которую хотите связать с вашей "
+"контактной формой, или создайте новую таблицу."
+
+msgid "Google Sheet Id"
+msgstr "Идентификатор таблицы Google"
+
+msgid "You can get sheet ID from your sheet URL."
+msgstr "Вы можете получить ID таблицы из её URL."
+
+msgid "Google Sheet Tab Name"
+msgstr "Название вкладки Google Таблицы"
+
+msgid ""
+"Open your Google Sheet you want to link with your contact form. You will notice "
+"tab names at the bottom. Copy the name of the tab where you want entries."
+msgstr ""
+"Откройте свою Google Sheet, которую хотите связать с контактной формой. Внизу вы "
+"увидите названия вкладок. Скопируйте название вкладки, куда хотите отправлять "
+"записи."
+
+msgid "Google Tab Id"
+msgstr "ID вкладки Google"
+
+msgid "You can get the tab ID from your Google Sheet URL."
+msgstr "Вы можете получить ID вкладки из URL вашей Google Sheet."
+
+msgid "Google Sheet Link"
+msgstr "Ссылка на Google Sheet"
+
+msgid "Upgrade to WPForms Google sheet Connector PRO"
+msgstr "Обновитесь до WPForms Google sheet Connector PRO"
+
+msgid "Click Here Demo"
+msgstr "Нажмите здесь для демонстрации"
+
+msgid "Sheet URL (Click Here to view Sheet with submitted data.)"
+msgstr ""
+"URL таблицы (Нажмите здесь, чтобы просмотреть таблицу с отправленными данными.)"
+
+msgid "WPForms Google Sheet Connector PRO Features"
+msgstr "Возможности WPForms Google Sheet Connector PRO"
+
+msgid "Google Sheets API (Up-to date)"
+msgstr "Google Sheets API (актуальная версия)"
+
+msgid "One Click Authentication"
+msgstr "Аутентификация в один клик"
+
+msgid "Click & Fetch Sheet Automated"
+msgstr "Нажмите и получите автоматизированный лист"
+
+msgid "Automated Sheet Name & Tab Name"
+msgstr "Автоматизированное имя листа и имя вкладки"
+
+msgid "Manually Adding Sheet Name & Tab Name"
+msgstr "Ручное добавление имени листа и имени вкладки"
+
+msgid "Supported WPForms Lite/Pro"
+msgstr "Поддержка WPForms Lite/Pro"
+
+msgid "Latest WordPress & PHP Support"
+msgstr "Поддержка последних версий WordPress и PHP"
+
+msgid "Support WordPress Multisite"
+msgstr "Поддержка WordPress Multisite"
+
+msgid "Multiple Forms to Sheet"
+msgstr "Несколько форм в одну таблицу"
+
+msgid "Roles Management"
+msgstr "Управление ролями"
+
+msgid "Creating New Sheet Option"
+msgstr "Создание новой таблицы"
+
+msgid "Authenticated Email Display"
+msgstr "Отображение аутентифицированного email"
+
+msgid "Automatic Updates"
+msgstr "Автоматические обновления"
+
+msgid "Using Smart Tags"
+msgstr "Использование Smart Tags"
+
+msgid "Custom Ordering"
+msgstr "Пользовательский порядок"
+
+msgid "Image / PDF Attachment Link"
+msgstr "Ссылка на изображение / PDF-вложение"
+
+msgid "Sheet Headers Settings"
+msgstr "Настройки заголовков таблицы"
+
+msgid "Click to Sync"
+msgstr "Нажмите для синхронизации"
+
+msgid "Sheet Sorting"
+msgstr "Сортировка листа"
+
+msgid "Excellent Priority Support"
+msgstr "Отличная приоритетная поддержка"
+
+msgid "Buy Now"
+msgstr "Купить сейчас"
+
+msgid "Google Sheets Integration for WPForms"
+msgstr "Интеграция Google Sheets для WPForms"
+
+msgid "Choose Google API Setting"
+msgstr "Выберите настройки Google API"
+
+msgid "Existing Client / Secret Key (Auto Setup)"
+msgstr "Существующий клиент / Секретный ключ (Автонастройка)"
+
+msgid "Manual Client/Secret Key (Use Your Google API Configuration)"
+msgstr "Ручной клиент/секретный ключ (используйте вашу конфигурацию Google API)"
+
+msgid "Service Account (Recommended)"
+msgstr "Сервисный аккаунт (рекомендуется)"
+
+msgid "Select how WPForms should authenticate with Google Sheets."
+msgstr "Выберите, как WPForms должен проходить аутентификацию в Google Sheets."
+
+msgid "Save"
+msgstr "Сохранить"
+
+msgid "Google Account Connection"
+msgstr "Подключение к Google Account"
+
+msgid "Auto Setup"
+msgstr "Автонастройка"
+
+msgid ""
+"Sign in with your Google account to connect WPForms with Google Sheets. Once "
+"connected, your data syncs based on your settings. Learn more in the documentation"
+msgstr ""
+"Войдите в свой аккаунт Google, чтобы подключить WPForms к Google Sheets. После "
+"подключения ваши данные будут синхронизироваться в соответствии с вашими "
+"настройками. Подробнее в документации"
+
+msgid "click here"
+msgstr "нажмите здесь"
+
+msgid "Authenticate with Your Google Account"
+msgstr "Аутентификация с вашей учетной записью Google"
+
+msgid "Click on the"
+msgstr "Нажмите на"
+
+msgid "Sign in with Google"
+msgstr "Войти с помощью Google"
+
+msgid " button."
+msgstr " кнопку."
+
+msgid "Log in using your Google account."
+msgstr "Войдите, используя свою учетную запись Google."
+
+msgid "Select the Google account where your Sheets are stored."
+msgstr "Выберите учетную запись Google, где хранятся ваши таблицы."
+
+msgid "Grant access to:"
+msgstr "Предоставьте доступ к:"
+
+msgid "Google Drive"
+msgstr "Google Диск"
+
+msgid "Click"
+msgstr "Нажмите"
+
+msgid "Allow to finish authorization."
+msgstr "Разрешить, чтобы завершить авторизацию."
+
+msgid "to finish authorization."
+msgstr "чтобы завершить авторизацию."
+
+msgid "Save the authentication code if prompted."
+msgstr "Сохраните код аутентификации, если будет предложено."
+
+msgid "This allows the plugin to securely sync your form data with Google Sheets."
+msgstr ""
+"Это позволяет плагину безопасно синхронизировать ваши данные формы с Google Sheets."
+
+msgid ""
+"Google Drive and Google Sheets permissions were not granted during authentication "
+"with Google."
+msgstr ""
+"Разрешения Google Drive и Google Sheets не были предоставлены во время "
+"аутентификации через Google."
+
+msgid "Refer to Step 4 in the Connection Guide shown alongside."
+msgstr "См. шаг 4 в руководстве по подключению, показанном рядом."
+
+msgid ""
+"Then, deactivate the connection and re-authorize it, ensuring both Google Drive "
+"and Google Sheets permissions are enabled."
+msgstr ""
+"Затем отключите соединение и повторно авторизуйте его, убедившись, что разрешения "
+"для Google Drive и Google Sheets включены."
+
+msgid "and"
+msgstr "и"
+
+msgid "Last connected with %s"
+msgstr "Последнее подключение с %s"
+
+msgid ""
+"Something went wrong! Your auth code may be wrong or expired. Please deactivate "
+"auth and re-authenticate again."
+msgstr ""
+"Что-то пошло не так! Возможно, ваш код аутентификации неверный или срок его "
+"действия истёк. Пожалуйста, отключите аутентификацию и выполните повторную "
+"аутентификацию."
+
+msgid "Connected Google Account"
+msgstr "Подключенная учетная запись Google"
+
+msgid "Client Token"
+msgstr "Клиентский токен"
+
+msgid "Connect Your Google Account"
+msgstr "Подключите свою учетную запись Google"
+
+msgid ""
+"Securely link your Google account to start syncing form entries automatically."
+msgstr ""
+"Безопасно свяжите свою учетную запись Google, чтобы начать автоматическую "
+"синхронизацию записей формы."
+
+msgid ""
+"Last connected with %s. Sign in with the same account so your existing sheets and "
+"feeds keep working."
+msgstr ""
+"Последнее подключение с %s. Войдите с тем же аккаунтом, чтобы ваши существующие "
+"таблицы и ленты продолжали работать."
+
+msgid "Connected"
+msgstr "Подключено"
+
+msgid "Click Sign in with Google"
+msgstr "Нажмите «Войти через Google»"
+
+msgid "Deactivate"
+msgstr "Деактивировать"
+
+msgid "Deactivate Integration"
+msgstr "Деактивировать интеграцию"
+
+msgid ""
+"Are you sure you want to deactivate Google Sheets integration? This will stop "
+"syncing your form entries."
+msgstr ""
+"Вы уверены, что хотите деактивировать интеграцию Google Sheets? Это остановит "
+"синхронизацию ваших записей форм."
+
+msgid ""
+"Last connected with %s Sign in with the same account so your existing sheets and "
+"feeds keep working."
+msgstr ""
+"Последнее подключение с %s Войдите с той же учетной записью, чтобы ваши "
+"существующие листы и ленты продолжали работать."
+
+msgid "Save Client Token"
+msgstr "Сохранить токен клиента"
+
+msgid "Service Account"
+msgstr "Служебная учетная запись"
+
+msgid ""
+"For better reliability, we recommend using the %1$s method. In some cases, the "
+"current method may be affected by Google API quota limits, which could cause a few "
+"entries to not sync to the sheet.<br><br>Switching to the recommended method "
+"provides a more stable connection and helps ensure all entries are synced "
+"successfully."
+msgstr ""
+"Для лучшей надежности мы рекомендуем использовать метод %1$s. В некоторых случаях "
+"текущий метод может быть затронут ограничениями квоты Google API, что может "
+"привести к тому, что некоторые записи не будут синхронизированы с таблицей."
+"<br><br>Переход на рекомендуемый метод обеспечивает более стабильное соединение и "
+"помогает гарантировать, что все записи успешно синхронизированы."
+
+msgid "For better reliability, we recommend using the"
+msgstr "Для большей надёжности мы рекомендуем использовать"
+
+msgid ""
+"method. In some cases, the current method may be affected by Google API quota "
+"limits, which could cause a few entries to not sync to the sheet."
+msgstr ""
+"method. В некоторых случаях на текущий метод могут влиять ограничения квоты Google "
+"API, из-за чего несколько записей могут не синхронизироваться с таблицей."
+
+msgid ""
+"Switching to the recommended method provides a more stable connection and helps "
+"ensure all entries are synced successfully."
+msgstr ""
+"Переход на рекомендуемый метод обеспечивает более стабильное соединение и помогает "
+"гарантировать успешную синхронизацию всех записей."
+
+msgid ""
+"We do not store any of the data from your Google account on our servers, "
+"everything is processed & stored on your server. We take your privacy extremely "
+"seriously and ensure it is never misused. Learn more in the documentation"
+msgstr ""
+"Мы не храним никаких данных из вашей учетной записи Google на наших серверах, все "
+"обрабатывается и хранится на вашем сервере. Мы очень серьезно относимся к вашей "
+"конфиденциальности и гарантируем, что она никогда не будет использована "
+"неправомерно. Узнайте больше в документации"
+
+msgid "click here."
+msgstr "нажмите здесь."
+
+msgid "Connection Status & Next Steps"
+msgstr "Статус соединения и следующие шаги"
+
+msgid ""
+"Your Google account has been successfully connected. You are now ready to sync "
+"your form submissions with Google Sheets securely and automatically."
+msgstr ""
+"Ваша учетная запись Google успешно подключена. Теперь вы готовы безопасно и "
+"автоматически синхронизировать свои отправки форм с Google Sheets."
+
+msgid "Create New Feed"
+msgstr "Создать новый поток"
+
+msgid "Select Google Spreadsheet"
+msgstr "Выбрать Google Таблицу"
+
+msgid "Add Labels in Sheet Headers Manually"
+msgstr "Добавить метки в заголовки таблиц вручную"
+
+msgid "Enable Fields to Sync"
+msgstr "Включить поля для синхронизации"
+
+msgid "Customize the Headers Appearance"
+msgstr "Настроить внешний вид заголовков"
+
+msgid "Use Sync Settings (Past Entries)"
+msgstr "Использовать настройки синхронизации (прошлые записи)"
+
+msgid "PRO"
+msgstr "ПРО"
+
+msgid "Upgrade to unlock"
+msgstr "Обновите, чтобы разблокировать"
+
+msgid "Connection Guide"
+msgstr "Руководство по подключению"
+
+msgid "Step-by-Step"
+msgstr "Пошагово"
+
+msgid ""
+"Follow these steps to connect your Google account and start syncing your form data "
+"with Google Sheets."
+msgstr ""
+"Следуйте этим шагам, чтобы подключить свою учетную запись Google и начать "
+"синхронизацию данных формы с Google Sheets."
+
+msgid "Step-1 Connect Your Google Account"
+msgstr "Шаг-1 Подключите свою учетную запись Google"
+
+msgid ""
+"Sign in with your Google account to start the automatic Google Sheets integration."
+msgstr ""
+"Войдите в свою учетную запись Google, чтобы начать автоматическую интеграцию с "
+"Google Sheets."
+
+msgid "Step-2 Choose Google Account"
+msgstr "Шаг-2 Выберите учетную запись Google"
+
+msgid "Choose the Google account where your Sheets are stored."
+msgstr "Выберите учетную запись Google, где хранятся ваши таблицы."
+
+msgid "check our detailed guideline"
+msgstr "посмотрите наши подробные рекомендации"
+
+msgid "Step-3 Review Access Information"
+msgstr "Шаг-3 Просмотр информации о доступе"
+
+msgid "Google will show what information the plugin can access."
+msgstr "Google покажет, к какой информации может получить доступ плагин."
+
+msgid "Step-4 Grant Required Permissions"
+msgstr "Шаг-4 Предоставление необходимых разрешений"
+
+msgid "Allow required permissions for Google Sheets and Drive access."
+msgstr "Разрешите необходимые разрешения для доступа к Google Sheets и Drive."
+
+msgid "Step-5 Save Authentication Code"
+msgstr "Шаг-5 Сохранение кода аутентификации"
+
+msgid "Save the authentication code to complete the Google account connection."
+msgstr "Сохраните код аутентификации для завершения подключения к аккаунту Google."
+
+msgid "Step-6 Integration Completed"
+msgstr "Шаг-6 Интеграция завершена"
+
+msgid "Your Google account is now successfully connected."
+msgstr "Ваш аккаунт Google теперь успешно подключен."
+
+msgid "Manual Google Sheets Integration"
+msgstr "Ручная интеграция Google Sheets"
+
+msgid ""
+"Connect WPForms to Google Sheets using your own Google Cloud project. Ideal for "
+"advanced users who need full API control, custom OAuth setup, and independent "
+"credential management."
+msgstr ""
+"Подключите WPForms к Google Sheets, используя свой собственный проект Google "
+"Cloud. Идеально подходит для опытных пользователей, которым нужен полный контроль "
+"над API, настройка пользовательского OAuth и независимое управление учетными "
+"данными."
+
+msgid "Custom API Credentials"
+msgstr "Пользовательские учетные данные API"
+
+msgid ""
+"Connect using your own Google Cloud Client ID and Client Secret for full "
+"authentication control."
+msgstr ""
+"Подключитесь, используя свой собственный идентификатор клиента и секрет клиента "
+"Google Cloud для полного контроля аутентификации."
+
+msgid "Secure Authentication"
+msgstr "Безопасная аутентификация"
+
+msgid ""
+"Authenticate directly with Google using a secure Authentication flow without third-"
+"party dependency."
+msgstr ""
+"Аутентифицируйтесь напрямую с Google, используя безопасный процесс аутентификации "
+"без зависимости от третьих сторон."
+
+msgid "Advanced Configuration"
+msgstr "Расширенная конфигурация"
+
+msgid ""
+"Set custom Redirect URIs, manage scopes, and configure API settings based on your "
+"project needs."
+msgstr ""
+"Настройте пользовательские URI перенаправления, управляйте областями и "
+"настраивайте параметры API в зависимости от потребностей вашего проекта."
+
+msgid "Priority Technical Support"
+msgstr "Приоритетная техническая поддержка"
+
+msgid ""
+"Get fast assistance from our expert team for setup, troubleshooting, and "
+"optimization."
+msgstr ""
+"Получите быструю помощь от нашей команды экспертов по настройке, устранению "
+"неполадок и оптимизации."
+
+msgid "View Pro Features"
+msgstr "Посмотреть функции Pro"
+
+msgid "WPForms - Google Sheet Settings"
+msgstr "WPForms — настройки Google Sheet"
+
+msgid "Select a form to configure the WPForms GSheetConnector integration."
+msgstr "Выберите форму для настройки интеграции WPForms GSheetConnector."
+
+msgid "Choose WPForms"
+msgstr "Выбрать WPForms"
+
+msgid "Select Form"
+msgstr "Выбрать форму"
+
+msgid "Invalid access code entered."
+msgstr "Введен недействительный код доступа."
+
+msgid "Your Google Access Code is Authorized and Saved"
+msgstr "Ваш код доступа Google авторизован и сохранен"
+
+msgid "Unauthorized access."
+msgstr "Несанкционированный доступ."
+
+msgid "Invalid authentication method."
+msgstr "Недопустимый метод аутентификации."
+
+msgid "Authentication method saved successfully."
+msgstr "Метод аутентификации успешно сохранен."
+
+msgid "JSON data is empty. Please provide valid credentials."
+msgstr "JSON-данные пусты. Пожалуйста, укажите действительные учетные данные."
+
+msgid "Your uploaded JSON key is invalid"
+msgstr "Ваш загруженный JSON-ключ недействителен"
+
+msgid "Service account credentials saved successfully."
+msgstr "Учетные данные сервисного аккаунта успешно сохранены."
+
+msgid "Service account deactivated successfully."
+msgstr "Сервисный аккаунт успешно деактивирован."
+
+msgid "Error log table not found."
+msgstr "Таблица журнала ошибок не найдена."
+
+msgid "Logs are cleared."
+msgstr "Логи очищены."
+
+msgid "You do not have permission to do this."
+msgstr "У вас нет разрешения на это."
+
+msgid "Please enter a Webhook name and select a WPForms form."
+msgstr "Пожалуйста, введите название Webhook и выберите форму WPForms."
+
+msgid "WPForms is not active."
+msgstr "WPForms не активен."
+
+msgid ""
+"The free version supports only one webhook feed. Upgrade to the Pro version to "
+"create multiple webhook feeds."
+msgstr ""
+"Бесплатная версия поддерживает только один вебхук фид. Обновите до Pro-версии, "
+"чтобы создать несколько вебхук фидов."
+
+msgid "The selected form does not exist."
+msgstr "Выбранная форма не существует."
+
+msgid "Could not save the webhook feed. Please try again."
+msgstr "Не удалось сохранить вебхук фид. Пожалуйста, попробуйте снова."
+
+msgid "Webhook feed saved successfully."
+msgstr "Webhook фид успешно сохранён."
+
+msgid "Invalid webhook feed."
+msgstr "Недействительный вебхук фид."
+
+msgid "Webhook feed not found."
+msgstr "Лента вебхука не найдена."
+
+msgid "Could not delete the webhook feed. Please try again."
+msgstr "Не удалось удалить вебхук фид. Пожалуйста, попробуйте снова."
+
+msgid "Webhook feed deleted successfully."
+msgstr "Webhook фид успешно удалён."
+
+msgid "Set the webhook URL before enabling this webhook."
+msgstr "Установите URL вебхука перед активацией этого вебхука."
+
+msgid "Could not update the webhook status. Please try again."
+msgstr "Не удалось обновить статус вебхука. Пожалуйста, попробуйте снова."
+
+msgid "Webhook name and URL are required."
+msgstr "Имя вебхука и URL обязательны."
+
+msgid "Enter a valid public https:// URL."
+msgstr "Введите корректный публичный https:// URL."
+
+msgid "Choose a supported webhook format."
+msgstr "Выберите поддерживаемый формат вебхука."
+
+msgid "The selected form has no fields to send."
+msgstr "У выбранной формы нет полей для отправки."
+
+msgid "Could not save the webhook. Please try again."
+msgstr "Не удалось сохранить вебхук. Пожалуйста, попробуйте снова."
+
+msgid "Webhook feed updated successfully."
+msgstr "Webhook фид успешно обновлён."
+
+msgid "Turn on Enable Webhook Feed to send test data."
+msgstr "Включите вебхук фид, чтобы отправить тестовые данные."
+
+msgid "Sample value for %s"
+msgstr "Пример значения для %s"
+
+msgid "Test data sent successfully."
+msgstr "Тестовые данные успешно отправлены."
+
+msgid "Please rate"
+msgstr "Пожалуйста, оцените"
+
+msgid "GSheetConnector for WPForms"
+msgstr "GSheetConnector для WPForms"
+
+msgid "on"
+msgstr "на"
+
+msgid "WordPress.org"
+msgstr "WordPress.org"
+
+msgid "to help us spread the word."
+msgstr "чтобы помочь нам распространить информацию."
+
+msgid "Version:"
+msgstr "Версия:"
+
+msgid "Plugins"
+msgstr "Плагины"
+
+msgid "About GSheetConnector"
+msgstr "О GSheetConnector"
+
+msgid "Built by Experts. Trusted by Thousands."
+msgstr "Создано экспертами. Доверяют тысячам."
+
+msgid ""
+"Led by experienced developers and powered by a passionate team, GSheetConnector "
+"helps WordPress users automate their workflows with confidence."
+msgstr ""
+"Возглавляемая опытными разработчиками и поддерживаемая увлеченной командой, "
+"GSheetConnector помогает пользователям WordPress автоматизировать свои рабочие "
+"процессы с уверенностью."
+
+msgid ""
+"We focus on building tools that are fast, secure, and easy to use - so you can "
+"spend less time managing data."
+msgstr ""
+"Мы сосредоточены на создании инструментов, которые быстры, безопасны и просты в "
+"использовании - чтобы вы могли тратить меньше времени на управление данными."
+
+msgid "Meet Our Core Team"
+msgstr "Познакомьтесь с нашей основной командой"
+
+msgid "Our Mission"
+msgstr "Наша миссия"
+
+msgid ""
+"Our mission is to make form automation simple, secure, and reliable for every "
+"WordPress user - from beginners to enterprise teams."
+msgstr ""
+"Наша миссия - сделать автоматизацию форм простой, безопасной и надежной для "
+"каждого пользователя WordPress - от новичков до корпоративных команд."
+
+msgid "Fast & Reliable Data Sync"
+msgstr "Быстрая и надежная синхронизация данных"
+
+msgid "100% Secure Authentication"
+msgstr "100% Безопасная аутентификация"
+
+msgid "Real-Time Google Sheets Updates"
+msgstr "Обновления Google Sheets в реальном времени"
+
+msgid "Easy Setup & Configuration"
+msgstr "Легкая настройка и конфигурация"
+
+msgid "Dedicated Support Team"
+msgstr "Посвященная команда поддержки"
+
+msgid "Forms Successfully Synced"
+msgstr "Формы успешно синхронизированы"
+
+msgid "Trusted by Active Users"
+msgstr "Доверие активных пользователей"
+
+msgid "Reliable Uptime"
+msgstr "Надежное время работы"
+
+msgid "Dedicated Support"
+msgstr "Посвященная поддержка"
+
+msgid "Add-ons & Extensions"
+msgstr "Дополнения и расширения"
+
+msgid ""
+"Extend your Google Sheets integration with powerful add-ons. Install, manage, and "
+"activate extensions to unlock advanced features."
+msgstr ""
+"Расширьте свою интеграцию с Google Sheets мощными дополнениями. Установите, "
+"управляйте и активируйте расширения, чтобы разблокировать расширенные функции."
+
+msgid "CF7 Google Sheet Connector"
+msgstr "CF7 Google Sheet Connector"
+
+msgid ""
+"Easily connect Contact Form 7 to Google Sheets and automatically sync form "
+"submissions in real-time. Every entry is instantly added to your selected "
+"spreadsheet, helping you manage leads, inquiries, and customer data efficiently "
+"without manual export."
+msgstr ""
+"Легко подключите Contact Form 7 к Google Sheets и автоматически синхронизируйте "
+"отправки форм в реальном времени. Каждая запись мгновенно добавляется в вашу "
+"выбранную таблицу, помогая вам эффективно управлять лидами, запросами и данными "
+"клиентов без ручного экспорта."
+
+msgid "Install"
+msgstr "Установить"
+
+msgid "WPForms Google Sheet Connector"
+msgstr "WPForms Google Sheet Connector"
+
+msgid ""
+"Integrate WPForms with Google Sheets and send form entries directly to your "
+"spreadsheet automatically. Track leads, manage customer data, and streamline "
+"reporting with seamless Google Sheets integration and real-time sync."
+msgstr ""
+"Интегрируйте WPForms с Google Sheets и отправляйте записи форм напрямую в вашу "
+"таблицу автоматически. Отслеживайте лиды, управляйте данными клиентов и упрощайте "
+"отчетность с помощью бесшовной интеграции Google Sheets и синхронизации в реальном "
+"времени."
+
+msgid "Gravity Forms Google Sheet Connector"
+msgstr "Gravity Forms Google Sheet Connector"
+
+msgid ""
+"Connect Gravity Forms to Google Sheets and automatically push form submissions to "
+"your spreadsheet. Simplify data management, improve workflow automation, and keep "
+"all entries organized in one secure location."
+msgstr ""
+"Подключите Gravity Forms к Google Sheets и автоматически отправляйте отправки форм "
+"в вашу таблицу. Упростите управление данными, улучшите автоматизацию рабочего "
+"процесса и держите все записи организованными в одном безопасном месте."
+
+msgid "Ninja Forms Google Sheet Connector"
+msgstr "Ninja Forms Google Sheet Connector"
+
+msgid ""
+"Automatically sync Ninja Forms submissions to Google Sheets with one-click "
+"integration. Capture leads, monitor responses, and manage data efficiently with "
+"instant spreadsheet updates and easy reporting."
+msgstr ""
+"Автоматически синхронизируйте отправки Ninja Forms с Google Sheets с помощью "
+"интеграции в один клик. Захватывайте лиды, отслеживайте ответы и эффективно "
+"управляйте данными с мгновенными обновлениями таблицы и легкой отчетностью."
+
+msgid "Forminator Forms Google Sheet Connector"
+msgstr "Forminator Forms Google Sheet Connector"
+
+msgid ""
+"Integrate Forminator Forms with Google Sheets to automatically store form entries "
+"in your spreadsheet. Eliminate manual data entry and ensure accurate, real-time "
+"syncing for better data tracking and analysis."
+msgstr ""
+"Интегрируйте Forminator Forms с Google Sheets, чтобы автоматически сохранять "
+"записи форм в вашей таблице. Исключите ручной ввод данных и обеспечьте точную "
+"синхронизацию в реальном времени для лучшего отслеживания и анализа данных."
+
+msgid "Free"
+msgstr "Бесплатно"
+
+msgid "Formidable Forms Google Sheet Connector"
+msgstr "Formidable Forms Google Sheet Connector"
+
+msgid ""
+"Automatically sync Formidable Forms entries to Google Sheets. Manage leads, track "
+"submissions, and simplify data reporting with real-time integration."
+msgstr ""
+"Автоматически синхронизируйте записи Formidable Forms с Google Sheets. Управляйте "
+"лидами, отслеживайте отправки и упрощайте отчетность с помощью интеграции в "
+"реальном времени."
+
+msgid "Fluent Forms Google Sheet Connector"
+msgstr "Подключение Google Sheets для Fluent Forms"
+
+msgid ""
+"Automatically sync Fluent Forms submissions to Google Sheets in real-time. Every "
+"form entry is instantly added to your selected spreadsheet, helping you manage "
+"leads, customer inquiries, and business data without manual export. Streamline "
+"your workflow, improve reporting accuracy, and keep all submissions organized with "
+"seamless Google Sheets integration."
+msgstr ""
+"Автоматически синхронизируйте отправки Fluent Forms с Google Sheets в реальном "
+"времени. Каждая запись формы мгновенно добавляется в вашу выбранную таблицу, "
+"помогая вам управлять лидами, запросами клиентов и бизнес-данными без ручного "
+"экспорта. Упростите свой рабочий процесс, улучшите точность отчетности и держите "
+"все отправки организованными с помощью бесшовной интеграции Google Sheets."
+
+msgid "Elementor Forms Google Sheet Connector"
+msgstr "Подключение Google Sheets для Elementor Forms"
+
+msgid ""
+"Sync Elementor Forms with Google Sheets instantly. Automatically add new form "
+"submissions to your spreadsheet, manage leads efficiently, and simplify reporting "
+"with real-time data synchronization."
+msgstr ""
+"Синхронизируйте Elementor Forms с Google Sheets мгновенно. Автоматически "
+"добавляйте новые отправки форм в вашу таблицу, эффективно управляйте лидами и "
+"упрощайте отчетность с помощью синхронизации данных в реальном времени."
+
+msgid "Avada Forms Google Sheet Connector"
+msgstr "Подключение Google Sheets для Avada Forms"
+
+msgid ""
+"Connect Avada Forms to Google Sheets and automatically transfer form entries to "
+"your spreadsheet. Streamline lead management, automate data collection, and "
+"improve business reporting with seamless integration."
+msgstr ""
+"Подключите Avada Forms к Google Sheets и автоматически передавайте записи форм в "
+"вашу таблицу. Упростите управление лидами, автоматизируйте сбор данных и улучшите "
+"бизнес-отчетность с помощью бесшовной интеграции."
+
+msgid "Available PRO Version"
+msgstr "Доступная PRO версия"
+
+msgid "Divi Forms Google Sheet Connector"
+msgstr "Подключение Google Sheets для Divi Forms"
+
+msgid ""
+"Integrate Divi Forms with Google Sheets and automatically sync submissions in real-"
+"time. Store customer data securely, track inquiries efficiently, and eliminate "
+"manual spreadsheet updates."
+msgstr ""
+"Интегрируйте формы Divi с Google Sheets и автоматически синхронизируйте отправки в "
+"реальном времени. Безопасно храните данные клиентов, эффективно отслеживайте "
+"запросы и исключите ручные обновления таблиц."
+
+msgid "WP Core Google Sheet Connector"
+msgstr "Подключение Google Sheets для WP Core"
+
+msgid ""
+"Automatically send WordPress core data (like comments or custom submissions) to "
+"Google Sheets. Simplify website data tracking, automate record keeping, and "
+"centralize important information in one organized spreadsheet."
+msgstr ""
+"Автоматически отправляйте данные ядра WordPress (например, комментарии или "
+"пользовательские отправки) в Google Sheets. Упростите отслеживание данных сайта, "
+"автоматизируйте ведение записей и централизуйте важную информацию в одной "
+"организованной таблице."
+
+msgid "WooCommerce Google Sheet Connector"
+msgstr "Подключение Google Sheets для WooCommerce"
+
+msgid ""
+"Sync WooCommerce orders with Google Sheets automatically. Store order details, "
+"customer information, and transaction data in real-time for easy reporting, "
+"accounting, and business analysis."
+msgstr ""
+"Автоматически синхронизируйте заказы WooCommerce с Google Sheets. Храните детали "
+"заказов, информацию о клиентах и данные транзакций в реальном времени для удобного "
+"отчетности, бухгалтерии и бизнес-анализа."
+
+msgid "Easy Digital Downloads Google Sheet Connector"
+msgstr "Подключение Google Sheets для Easy Digital Downloads"
+
+msgid ""
+"Automatically send Easy Digital Downloads (EDD) order details to Google Sheets. "
+"Track digital product sales, monitor transactions, and manage customer data "
+"effortlessly with real-time spreadsheet integration."
+msgstr ""
+"Автоматически отправляйте детали заказов Easy Digital Downloads (EDD) в Google "
+"Sheets. Отслеживайте продажи цифровых продуктов, контролируйте транзакции и "
+"управляйте данными клиентов без усилий с интеграцией таблиц в реальном времени."
+
+msgid "Jetform Google Sheet Connector"
+msgstr "Jetform Google Sheet Connector"
+
+msgid ""
+"Automatically send JetFormBuilder form submissions to Google Sheets. Sync form "
+"entries, manage submitted data, and organize your form responses with smooth "
+"Google Sheets integration."
+msgstr ""
+"Автоматически отправляйте отправленные формы JetFormBuilder в Google Sheets. "
+"Синхронизируйте записи форм, управляйте отправленными данными и организуйте ответы "
+"на ваши формы с плавной интеграцией Google Sheets."
+
+msgid "Installed & Active Plugins"
+msgstr "Установленные и активные плагины"
+
+msgid ""
+"View and manage all currently installed and active connectors on your site. You "
+"can activate, deactivate, or upgrade plugins from here."
+msgstr ""
+"Просмотрите и управляйте всеми установленными и активными коннекторами на вашем "
+"сайте. Вы можете активировать, деактивировать или обновить плагины отсюда."
+
+msgid "Pro"
+msgstr "Pro"
+
+msgid "View Docs"
+msgstr "Просмотреть документацию"
+
+msgid "Recommended Plugins"
+msgstr "Рекомендуемые плагины"
+
+msgid ""
+"Discover recommended plugins that enhance your workflow and help you get more "
+"value from your Google Sheets integration."
+msgstr ""
+"Откройте для себя рекомендуемые плагины, которые улучшают ваш рабочий процесс и "
+"помогают вам получить больше от интеграции с Google Sheets."
+
+msgid "Pro Active"
+msgstr "Активный"
+
+msgid "Already Active"
+msgstr "Уже активен"
+
+msgid "Activate"
+msgstr "Активировать"
+
+msgid "Get Pro"
+msgstr "Получить Pro"
+
+msgid "Explore More Plugins"
+msgstr "Изучите больше плагинов"
+
+msgid "Discover the right connector for your workflow and automate data syncing."
+msgstr ""
+"Найдите подходящий коннектор для вашего рабочего процесса и автоматизируйте "
+"синхронизацию данных."
+
+msgid "All"
+msgstr "Все"
+
+msgid "Forms"
+msgstr "Формы"
+
+msgid "Page Builders"
+msgstr "Конструкторы страниц"
+
+msgid "eCommerce"
+msgstr "Электронная коммерция"
+
+msgid "View Demo"
+msgstr "Посмотреть демонстрацию"
+
+msgid "Deactivate plugin"
+msgstr "Деактивировать плагин"
+
+msgid " Are you sure you want to deactivate this plugin?"
+msgstr "Вы уверены, что хотите деактивировать этот плагин?"
+
+msgid "Unlock Beta Version Control"
+msgstr "Разблокировать управление бета-версией"
+
+msgid "Test upcoming features before official release"
+msgstr "Тестируйте предстоящие функции до официального релиза"
+
+msgid "Early Access"
+msgstr "Ранний доступ"
+
+msgid "Get updates before public release"
+msgstr "Получайте обновления до публичного релиза"
+
+msgid "Test new features in advance"
+msgstr "Тестируйте новые функции заранее"
+
+msgid "Try improvements early"
+msgstr "Пробуйте улучшения заранее"
+
+msgid "Stay ahead with new changes"
+msgstr "Будьте на шаг впереди с новыми изменениями"
+
+msgid "Testing Purpose"
+msgstr "Цель тестирования"
+
+msgid "Features may still be under testing"
+msgstr "Функции могут все еще находиться на стадии тестирования"
+
+msgid "Some options may change later"
+msgstr "Некоторые параметры могут измениться позже"
+
+msgid "Minor issues may occur"
+msgstr "Могут возникнуть незначительные проблемы"
+
+msgid "Used for feedback and improvements"
+msgstr "Используется для обратной связи и улучшений"
+
+msgid "Safety Notice"
+msgstr "Уведомление о безопасности"
+
+msgid "Recommended for staging sites"
+msgstr "Рекомендуется для тестовых сайтов"
+
+msgid "Avoid enabling on live websites"
+msgstr "Избегайте включения на живых сайтах"
+
+msgid "Take backup before testing"
+msgstr "Сделайте резервную копию перед тестированием"
+
+msgid "Disable anytime if needed"
+msgstr "Отключайте в любое время, если необходимо"
+
+msgid "Update Control"
+msgstr "Контроль обновлений"
+
+msgid "Receive beta notifications"
+msgstr "Получайте уведомления о бета-версии"
+
+msgid "Updates are not installed automatically"
+msgstr "Обновления не устанавливаются автоматически"
+
+msgid "You control when to update"
+msgstr "Вы контролируете, когда обновлять"
+
+msgid "Switch on/off anytime"
+msgstr "Включайте/выключайте в любое время"
+
+msgid "Beta Program Access"
+msgstr "Доступ к бета-программе"
+
+msgid ""
+"Get early access to upcoming features and improvements before they are officially "
+"released. Beta versions may include experimental updates and should be used for "
+"testing purposes only."
+msgstr ""
+"Получите ранний доступ к предстоящим функциям и улучшениям до их официального "
+"релиза. Бета-версии могут включать экспериментальные обновления и должны "
+"использоваться только в целях тестирования."
+
+msgid "Enable Beta Updates"
+msgstr "Включить бета-обновления"
+
+msgid ""
+"Receive notifications and access to beta releases. Updates will not be installed "
+"automatically."
+msgstr ""
+"Получайте уведомления и доступ к бета-релизам. Обновления не будут устанавливаться "
+"автоматически."
+
+msgid "Beta Usage Notice"
+msgstr "Уведомление о бета-версии"
+
+msgid "Beta versions may include unfinished or experimental features"
+msgstr "Бета-версии могут содержать незавершенные или экспериментальные функции"
+
+msgid "Some features may change or be removed in future updates"
+msgstr "Некоторые функции могут измениться или быть удалены в будущих обновлениях"
+
+msgid "Minor bugs or performance issues may occur"
+msgstr "Могут возникать незначительные ошибки или проблемы с производительностью"
+
+msgid "We recommend enabling beta only on test or staging sites"
+msgstr "Рекомендуем включать бета-версии только на тестовых или промежуточных сайтах"
+
+msgid ""
+"Beta versions are intended for testing purposes. Do not enable on live production "
+"websites without proper backups."
+msgstr ""
+"Бета-версии предназначены для тестирования. Не включайте на живых производственных "
+"сайтах без надлежащих резервных копий."
+
+msgid "Welcome To GSheetConnector"
+msgstr "Добро пожаловать в GSheetConnector"
+
+msgid ""
+"GSheetConnector is a powerful automation plugin that syncs WordPress data with "
+"Google Sheets in real time. It supports WooCommerce, Easy Digital Downloads, and "
+"popular form plugins such as WPForms, Contact Form 7, Elementor Forms, along with "
+"10+ additional WordPress integrations for efficient data management."
+msgstr ""
+"GSheetConnector — это мощный плагин для автоматизации, который синхронизирует "
+"данные WordPress с Google Sheets в реальном времени. Он поддерживает WooCommerce, "
+"Easy Digital Downloads и популярные плагины для форм, такие как WPForms, Contact "
+"Form 7, Elementor Forms, а также более 10 дополнительных интеграций WordPress для "
+"эффективного управления данными."
+
+msgid "Connected Email Account"
+msgstr "Подключенный аккаунт электронной почты"
+
+msgid "Form Name"
+msgstr "Название формы"
+
+msgid "Feed Name"
+msgstr "Название ленты"
+
+msgid "Sheet Name"
+msgstr "Имя Таблицы"
+
+msgid "Not connected"
+msgstr "Не подключено"
+
+msgid "No Form Feeds Created Yet"
+msgstr "Пока не создано ни одного Form Feed"
+
+msgid ""
+"Connect your form to Google Sheets to automatically sync submissions in real time. "
+"Create a feed to start sending data to your spreadsheet."
+msgstr ""
+"Подключите вашу форму к Google Sheets, чтобы автоматически синхронизировать "
+"отправки в реальном времени. Создайте feed, чтобы начать отправку данных в вашу "
+"таблицу."
+
+msgid "Create Feed"
+msgstr "Создать Feed"
+
+msgid "Let's Connect"
+msgstr "Давайте подключимся"
+
+msgid "Setup Guide & Troubleshooting"
+msgstr "Руководство по настройке и устранению неполадок"
+
+msgid ""
+"Sync WPForms data with Google Sheets in real-time effortlessly and accurately."
+msgstr ""
+"Легко и точно синхронизируйте данные WPForms с Google Sheets в реальном времени."
+
+msgid "Getting Started"
+msgstr "Начало работы"
+
+msgid "Installation Process"
+msgstr "Процесс установки"
+
+msgid "Integration with Google (Existing Method)"
+msgstr "Интеграция с Google (существующий метод)"
+
+msgid "Integration with Google (Service Method)"
+msgstr "Интеграция с Google (метод службы)"
+
+msgid "Integration of WP Forms with Google Sheet"
+msgstr "Интеграция WP Forms с Google Sheet"
+
+msgid "Docs & Troubleshooting"
+msgstr "Документы и устранение неполадок"
+
+msgid "How to Enable Debugging in WordPress"
+msgstr "Как включить отладку в WordPress"
+
+msgid "Invalid OAuth2 token"
+msgstr "Недействительный токен OAuth2"
+
+msgid "Change Date/Time Format and Time Zone in Google Sheets"
+msgstr "Изменение формата даты/времени и часового пояса в Google Sheets"
+
+msgid "Additional Resources"
+msgstr "Дополнительные ресурсы"
+
+msgid "Integration with Google (Manual Method)"
+msgstr "Интеграция с Google (ручной метод)"
+
+msgid "Automatic Select Spreadsheet"
+msgstr "Автоматический выбор таблицы"
+
+msgid "Role Settings"
+msgstr "Настройки ролей"
+
+msgid "Plugins by Category"
+msgstr "Плагины по категориям"
+
+msgid "Find the perfect connector for your WordPress workflow."
+msgstr "Найдите идеальный коннектор для вашего рабочего процесса WordPress."
+
+msgid "Contact Form Connectors"
+msgstr "Коннекторы форм обратной связи"
+
+msgid "6 plugins available"
+msgstr "Доступно 6 плагинов"
+
+msgid "eCommerce Connectors"
+msgstr "Коннекторы электронной коммерции"
+
+msgid "2 plugins available"
+msgstr "Доступно 2 плагина"
+
+msgid "Page Builder Forms"
+msgstr "Формы конструктора страниц"
+
+msgid "3 plugins available"
+msgstr "Доступно 3 плагина"
+
+msgid "WP Core Connector"
+msgstr "Коннектор WP Core"
+
+msgid "1 plugin available"
+msgstr "Доступен 1 плагин"
+
+msgid "Free Plugins"
+msgstr "Бесплатные Плагины"
+
+msgid "12 plugin available"
+msgstr "Доступен 12 плагинов"
+
+msgid "Need more support? We're here to help."
+msgstr "Нужна дополнительная поддержка? Мы здесь, чтобы помочь."
+
+msgid "Submit a Support Ticket"
+msgstr "Отправить заявку на поддержку"
+
+msgid "Our fast and friendly support team is always happy to help!"
+msgstr "Наша быстрая и дружелюбная команда поддержки всегда рада помочь!"
+
+msgid "Amazing Key Features"
+msgstr "Удивительные ключевые функции"
+
+msgid "Everything You Need to Sync Data"
+msgstr "Все, что вам нужно для синхронизации данных"
+
+msgid ""
+"Common features shared across every GSheetConnector Pro add-on built for "
+"reliability, flexibility, and scale."
+msgstr ""
+"Общие функции, доступные во всех дополнениях GSheetConnector Pro, созданных для "
+"надежности, гибкости и масштабируемости."
+
+msgid "Google Sheets API v4"
+msgstr "Google Sheets API v4"
+
+msgid "One-Click Authentication"
+msgstr "Аутентификация в один клик"
+
+msgid "Click & Fetch Automation"
+msgstr "Автоматизация Click & Fetch"
+
+msgid "Create New Spreadsheet"
+msgstr "Создать новую таблицу"
+
+msgid "Manual Sheet / Tab Name"
+msgstr "Ручное имя листа / вкладки"
+
+msgid "Freeze & Color Headers"
+msgstr "Заморозить и раскрасить заголовки"
+
+msgid "Automated Sheet & Tab"
+msgstr "Автоматизированный лист и вкладка"
+
+msgid "Multiple Feeds to Sheets"
+msgstr "Несколько лент в таблицы"
+
+msgid "Send Missed Entries to GSheet"
+msgstr "Отправить пропущенные записи в GSheet"
+
+msgid " Smart Tags"
+msgstr "Умные теги"
+
+msgid "Drag-and-Drop Column Order"
+msgstr "Перетаскивание порядка столбцов"
+
+msgid "Headers On / Off + Rename"
+msgstr "Заголовки Включить / Выключить + Переименовать"
+
+msgid "Sync Past Entries"
+msgstr "Синхронизировать прошлые записи"
+
+msgid "Role Management"
+msgstr "Управление ролями"
+
+msgid "Quick Configuration"
+msgstr "Быстрая настройка"
+
+msgid "Multi-Language Support"
+msgstr "Поддержка нескольких языков"
+
+msgid "Multi-Site Support"
+msgstr "Поддержка нескольких сайтов"
+
+msgid "Latest WP & PHP Support"
+msgstr "Последняя поддержка WP и PHP"
+
+msgid "Upgrade to Pro"
+msgstr "Обновить до Pro"
+
+msgid "View Full Features"
+msgstr "Посмотреть все функции"
+
+msgid "Processing"
+msgstr "Обработка"
+
+msgid "Sheet"
+msgstr "Лист"
+
+msgid "Instant"
+msgstr "Мгновенно"
+
+msgid "Real-time updates"
+msgstr "Обновления в реальном времени"
+
+msgid "100%"
+msgstr "100%"
+
+msgid "Accuracy"
+msgstr "Точность"
+
+msgid "Flexible"
+msgstr "Гибкий"
+
+msgid "Custom mapping"
+msgstr "Пользовательское сопоставление"
+
+msgid "Video Tutorials"
+msgstr "Видеоуроки"
+
+msgid "Back to List"
+msgstr "Назад к списку"
+
+msgid "This form has no fields to send."
+msgstr "У этой формы нет полей для отправки."
+
+msgid "Form Field"
+msgstr "Поле формы"
+
+msgid "Webhook Key"
+msgstr "Ключ вебхука"
+
+msgid "Something went wrong. Please reload the page and try again."
+msgstr "Что-то пошло не так. Пожалуйста, перезагрузите страницу и попробуйте снова."
+
+msgid "Edit Webhook Feed"
+msgstr "Редактировать вебхук фид"
+
+msgid "Choose a form and set where its entries are sent."
+msgstr "Выберите форму и укажите, куда будут отправляться её записи."
+
+msgid "Documentation"
+msgstr "Документация"
+
+msgid "Enable Webhook Feed"
+msgstr "Включить вебхук фид"
+
+msgid "Turn on to send form data to the webhook URL."
+msgstr "Включите, чтобы отправить данные формы на URL вебхука."
+
+msgid "Webhook Name"
+msgstr "Имя вебхука"
+
+msgid "Please fill out this field"
+msgstr "Пожалуйста, заполните это поле"
+
+msgid "Webhook URL"
+msgstr "URL вебхука"
+
+msgid "Method"
+msgstr "Метод"
+
+msgid "POST"
+msgstr "POST"
+
+msgid "Select WPForms Form"
+msgstr "Выберите форму WPForms"
+
+msgid "Form Field Mapping"
+msgstr "Сопоставление полей формы"
+
+msgid "Every field of the selected form is sent, using its label as the webhook key."
+msgstr ""
+"Каждое поле выбранной формы отправляется, используя его ярлык в качестве ключа "
+"вебхука."
+
+msgid "Add Field"
+msgstr "Добавить поле"
+
+msgid "Format"
+msgstr "Формат"
+
+msgid "JSON"
+msgstr "JSON"
+
+msgid "WordWrap"
+msgstr "Перенос слов"
+
+msgid "Webhook Notes"
+msgstr "Заметки о вебхуке"
+
+msgid "Send WPForms data to external services with webhooks."
+msgstr "Отправляйте данные WPForms во внешние сервисы с помощью вебхуков."
+
+msgid "Keep your webhook URL private."
+msgstr "Держите ваш URL вебхука в секрете."
+
+msgid "The webhook URL must start with https://"
+msgstr "URL вебхука должен начинаться с https://"
+
+msgid "Repeater fields are sent as a list of rows, with field labels as keys."
+msgstr ""
+"Поля повторителя отправляются как список строк, с метками полей в качестве ключей."
+
+msgid ""
+"Turn on Enable Webhook, or entries will not be sent. Make sure the Webhook URL is "
+"not blank, otherwise you can not turn it on."
+msgstr ""
+"Включите опцию \"Включить вебхук\", иначе записи не будут отправлены. Убедитесь, "
+"что URL вебхука не пустой, в противном случае вы не сможете активировать его."
+
+msgid "JSON:"
+msgstr "JSON:"
+
+msgid ""
+"Sends the entry as structured data in JSON format. Use it for automation tools and "
+"CRM platforms. Do not use WordWrap with these, because the data will be sent blank."
+msgstr ""
+"Отправляет запись как структурированные данные в формате JSON. Используйте это для "
+"инструментов автоматизации и CRM платформ. Не используйте WordWrap с этими, потому "
+"что данные будут отправлены пустыми."
+
+msgid "WordWrap:"
+msgstr "Перенос слов:"
+
+msgid ""
+"Breaks long text into shorter lines, so it is easier to read. Use it for text "
+"messages in messaging platforms."
+msgstr ""
+"Разбивает длинные тексты на более короткие строки, чтобы их было легче читать. "
+"Используйте это для текстовых сообщений в мессенджерах."
+
+msgid "Webhook"
+msgstr "Webhook"
+
+msgid "Paste a URL from"
+msgstr "Вставьте URL из"
+
+msgid "webhook.site"
+msgstr "webhook.site"
+
+msgid ", then submit the form."
+msgstr ", затем отправьте форму."
+
+msgid "Sending..."
+msgstr "Отправка..."
+
+msgid "Send Test Data"
+msgstr "Отправить тестовые данные"
+
+msgid "Saving..."
+msgstr "Сохранение..."
+
+msgid " Save Settings"
+msgstr " Сохранить настройки"
+
+msgid "Plugin Preferences"
+msgstr "Настройки плагина"
+
+msgid ""
+"Manage how plugin settings and data are handled when the plugin is uninstalled."
+msgstr ""
+"Управляйте тем, как обрабатываются настройки и данные плагина при его удалении."
+
+msgid "Delete Plugin Data on Uninstall"
+msgstr "Удалить данные плагина при деинсталляции"
+
+msgid "Removes all plugin data (options, metadata) when the plugin is deleted."
+msgstr "Удаляет все данные плагина (настройки, метаданные) при его удалении."
+
+msgid "Uninstall Data Notice"
+msgstr "Уведомление о данных при деинсталляции"
+
+msgid "Enable this option only if you want a complete cleanup"
+msgstr "Включите эту опцию только если хотите полную очистку"
+
+msgid "All plugin settings and data will be permanently removed"
+msgstr "Все настройки и данные плагина будут удалены навсегда"
+
+msgid "Incorrect settings can delete all sensitive form and user data"
+msgstr ""
+"Неправильные настройки могут удалить все чувствительные данные форм и пользователей"
+
+msgid "Confirm Data Deletion"
+msgstr "Подтвердите удаление данных"
+
+msgid ""
+"Enabling this option will permanently delete all plugin data, including settings "
+"and integrations, when the plugin is uninstalled."
+msgstr ""
+"Включение этой опции навсегда удалит все данные плагина, включая настройки и "
+"интеграции, при его удалении."
+
+msgid ""
+"If you plan to upgrade from Free to Pro, you may lose your existing configuration "
+"data."
+msgstr ""
+"Если вы планируете обновиться с бесплатной версии на Pro, вы можете потерять "
+"существующие данные конфигурации."
+
+msgid "Proceed only if you want a complete cleanup. This action cannot be undone."
+msgstr ""
+"Продолжайте только если хотите полностью очистить. Это действие нельзя отменить."
+
+msgid "Enable Deletion"
+msgstr "Включить удаление"
+
+msgid "GSheetConnector"
+msgstr "GSheetConnector"
+
+msgid "Your connection has expired or hasn’t been set up yet."
+msgstr "Ваше соединение истекло или еще не настроено."
+
+msgid ""
+"Your Google connection for <strong>GSheetConnector for WPForms</strong> is missing "
+"or expired. Please authenticate to continue syncing data without interruptions."
+msgstr ""
+"Ваше подключение к Google для <strong>GSheetConnector для WPForms</strong> "
+"отсутствует или истекло. Пожалуйста, пройдите аутентификацию, чтобы продолжить "
+"синхронизацию данных без прерываний."
+
+msgid "Authenticate Now"
+msgstr "Авторизоваться сейчас"
+
+msgid "Learn How"
+msgstr "Узнать как"
+
+msgid "GDPR & Privacy Policy"
+msgstr "GDPR и Политика конфиденциальности"
+
+msgid ""
+"Manage the notices displayed on your connected forms and your website’s Privacy "
+"Policy page. Customize the messages to explain how submitted information may be "
+"used and stored."
+msgstr ""
+"Управляйте уведомлениями, отображаемыми на ваших подключенных формах и на странице "
+"Политики конфиденциальности вашего сайта. Настройте сообщения, чтобы объяснить, "
+"как может использоваться и храниться отправленная информация."
+
+msgid "Enable GDPR Notice"
+msgstr "Включить уведомление GDPR"
+
+msgid ""
+"Display a notice below WPForms forms connected to Google Sheets through "
+"GSheetConnector."
+msgstr ""
+"Отображать уведомление под формами WPForms, подключенными к Google Sheets через "
+"GSheetConnector."
+
+msgid ""
+"You can customize this message using the text editor above. The notice is "
+"displayed only when this setting is enabled."
+msgstr ""
+"Вы можете настроить это сообщение с помощью текстового редактора выше. Уведомление "
+"отображается только тогда, когда эта настройка включена."
+
+msgid "Enable “Powered by GSheetConnector” credit"
+msgstr "Включить кредит «С поддержкой GSheetConnector»"
+
+msgid "Show a small credit link below your WPForms forms."
+msgstr "Показать небольшую ссылку с кредитом под вашими формами WPForms."
+
+msgid "Preview of the branding credit"
+msgstr "Предпросмотр брендингового кредита"
+
+msgid "Display"
+msgstr "Отображать"
+
+msgid "Visible beneath the form notice"
+msgstr "Видимо под уведомлением формы"
+
+msgid "Hidden"
+msgstr "Скрыто"
+
+msgid "Add rel=\"nofollow\" to the branding link"
+msgstr "Добавить rel=\"nofollow\" к брендированной ссылке"
+
+msgid "Enable Privacy Policy Notice"
+msgstr "Включить уведомление о Политике конфиденциальности"
+
+msgid "Display a privacy notice on your website’s designated Privacy Policy page."
+msgstr ""
+"Отобразить уведомление о конфиденциальности на странице вашей политики "
+"конфиденциальности."
+
+msgid "Display On"
+msgstr "Отображать на"
+
+msgid "Shown on your website’s designated Privacy Policy page."
+msgstr "Отображается на странице Политики конфиденциальности вашего сайта."
+
+msgid "View Privacy Policy Page"
+msgstr "Просмотр страницы Политики конфиденциальности"
+
+msgid "No Privacy Policy page has been selected. Please configure one in %s."
+msgstr ""
+"Страница Политики конфиденциальности не выбрана. Пожалуйста, настройте одну в %s."
+
+msgid "Settings → Privacy"
+msgstr "Настройки → Конфиденциальность"
+
+msgid ""
+"Customize this message to match your website’s data practices. It is displayed "
+"only on the Privacy Policy page, when this setting is enabled."
+msgstr ""
+"Настройте это сообщение, чтобы оно соответствовало практике обработки данных "
+"вашего сайта. Оно отображается только на странице Политики конфиденциальности, "
+"когда эта настройка включена."
+
+msgid "GDPR Notices"
+msgstr "Уведомления GDPR"
+
+msgid "Form Preview"
+msgstr "Предпросмотр формы"
+
+msgid "Form #%d"
+msgstr "Форма #%d"
+
+msgid "No forms found"
+msgstr "Формы не найдены"
+
+msgid "Permission Not Allowed"
+msgstr "Разрешение не разрешено"
+
+msgid "Unlock Role-Based Access Control"
+msgstr "Разблокировать управление доступом на основе ролей"
+
+msgid "Advanced options are available in PRO"
+msgstr "Расширенные опции доступны в PRO"
+
+msgid "Role Permissions"
+msgstr "Разрешения ролей"
+
+msgid "Allow specific WordPress roles"
+msgstr "Разрешить конкретные роли WordPress"
+
+msgid "Enable/disable integration access"
+msgstr "Включить/выключить доступ к интеграции"
+
+msgid "Control form feed visibility"
+msgstr "Контролировать видимость формы"
+
+msgid "Restrict settings management"
+msgstr "Ограничить управление настройками"
+
+msgid "Security Control"
+msgstr "Контроль безопасности"
+
+msgid "Prevent unauthorized changes"
+msgstr "Предотвратить несанкционированные изменения"
+
+msgid "Secure Google Sheet credentials"
+msgstr "Защитить учетные данные Google Sheet"
+
+msgid "Role-based configuration control"
+msgstr "Контроль конфигурации на основе ролей"
+
+msgid "Protect integration settings"
+msgstr "Защитить настройки интеграции"
+
+msgid "Management Benefits"
+msgstr "Преимущества управления"
+
+msgid "Grant access to trusted editors"
+msgstr "Предоставить доступ доверенным редакторам"
+
+msgid "Hide settings from subscribers"
+msgstr "Скрыть настройки от подписчиков"
+
+msgid "Team-based permission structure"
+msgstr "Структура разрешений на основе команды"
+
+msgid "Improved dashboard security"
+msgstr "Улучшенная безопасность панели управления"
+
+msgid "Audit & Monitoring"
+msgstr "Аудит и мониторинг"
+
+msgid "Track role-based changes"
+msgstr "Отслеживать изменения на основе ролей"
+
+msgid "Monitor integration access"
+msgstr "Мониторинг доступа к интеграции"
+
+msgid "Review permission updates"
+msgstr "Просмотреть обновления разрешений"
+
+msgid "Maintain admin accountability"
+msgstr "Поддерживать ответственность администраторов"
+
+msgid "Access Management"
+msgstr "Управление доступом"
+
+msgid ""
+"Control which user roles are allowed to access and manage the Google Sheets "
+"integration for your forms."
+msgstr ""
+"Контролируйте, какие роли пользователей могут получать доступ и управлять "
+"интеграцией Google Sheets для ваших форм."
+
+msgid "Plugin Access Control"
+msgstr "Контроль доступа к плагину"
+
+msgid "Control who can access and manage the GSheetConnector plugin settings."
+msgstr ""
+"Контролируйте, кто может получить доступ и управлять настройками плагина "
+"GSheetConnector."
+
+msgid "Administrator"
+msgstr "Администратор"
+
+msgid "Permission Guidelines"
+msgstr "Руководство по разрешениям"
+
+msgid "Control which user roles can access the GSheetConnector plugin"
+msgstr ""
+"Контролируйте, какие роли пользователей могут получить доступ к плагину "
+"GSheetConnector"
+
+msgid "Allow selected users to manage Google Sheets integration settings"
+msgstr ""
+"Разрешите выбранным пользователям управлять настройками интеграции с Google Sheets"
+
+msgid "Restrict access to sensitive features like feeds, logs, and configurations"
+msgstr ""
+"Ограничьте доступ к чувствительным функциям, таким как ленты, журналы и "
+"конфигурации"
+
+msgid "Only enabled roles will see the plugin menu in the admin panel"
+msgstr "Только включенные роли увидят меню плагина в административной панели"
+
+msgid "Recommended: Allow only Administrators and trusted Editors"
+msgstr "Рекомендуется: разрешить только администраторам и доверенным редакторам"
+
+msgid "General Settings"
+msgstr "Общие настройки"
+
+msgid "Version Control"
+msgstr "Контроль версий"
+
+msgid "Webhooks"
+msgstr "Вебхуки"
+
+msgid "Webhooks Integrations"
+msgstr "Интеграции вебхуков"
+
+msgid "Configure webhook feeds to send your WPForms submissions"
+msgstr "Настройте вебхук фиды для отправки ваших отправлений WPForms"
+
+msgid "Add Webhook Feed"
+msgstr "Добавить вебхук фид"
+
+msgid "Close"
+msgstr "Закрыть"
+
+msgid ""
+"Create a webhook by entering a webhook name and selecting the WPForms you want to "
+"connect."
+msgstr ""
+"Создайте вебхук, введя название вебхука и выбрав WPForms, с которыми хотите "
+"соединить."
+
+msgid "Please select this field"
+msgstr "Пожалуйста, выберите это поле"
+
+msgid "WPForms Form"
+msgstr "Форма WPForms"
+
+msgid "Status"
+msgstr "Статус"
+
+msgid "Actions"
+msgstr "Действия"
+
+msgid "No webhook Feeds found."
+msgstr "Вебхуки фидов не найдены."
+
+msgid "URL not set"
+msgstr "URL не установлен"
+
+msgid "Set the webhook URL to enable this webhook."
+msgstr "Установите URL вебхука, чтобы активировать этот вебхук."
+
+msgid "Enable or disable this webhook"
+msgstr "Включить или отключить этот вебхук"
+
+msgid "Edit"
+msgstr "Редактировать"
+
+msgid "%d webhook"
+msgstr "%d вебхук"
+
+msgid "Unlock multiple webhook feeds"
+msgstr "Разблокировать несколько вебхуков фидов"
+
+msgid ""
+"The free version includes one webhook feed. Upgrade to Pro to connect more forms "
+"and send entries to multiple integrations services."
+msgstr ""
+"Бесплатная версия включает один вебхук фид. Обновите до Pro, чтобы соединить "
+"больше форм и отправлять записи в несколько интеграционных сервисов."
+
+msgid "Delete Webhook Feed"
+msgstr "Удалить вебхук фид"
+
+msgid "Are you sure you want to delete this webhook Feed?"
+msgstr "Вы уверены, что хотите удалить этот вебхук фид?"
+
+msgid "WPForms Connected with Google Sheets."
+msgstr "WPForms подключены к Google Sheets."
+
+msgid "Not Connected"
+msgstr "Не подключено"
+
+msgid "No WPForms are Connected with Google Sheets."
+msgstr "Нет WPForms, подключённых к Google Sheets."
+
+msgid "Google Sheets Integration"
+msgstr "Интеграция с Google Sheets"
+
+msgid ""
+"Connect WPForms to Google Sheets using a secure service account. Upload your JSON "
+"credentials and share your spreadsheet with the service account email to enable "
+"syncing."
+msgstr ""
+"Подключите WPForms к Google Sheets с помощью безопасного сервисного аккаунта. "
+"Загрузите свои JSON-учётные данные и предоставьте доступ к таблице, указав адрес "
+"электронной почты сервисного аккаунта, чтобы включить синхронизацию."
+
+msgid "Upload or paste your JSON credentials"
+msgstr "Загрузите или вставьте ваши учетные данные JSON"
+
+msgid "Service Account JSON File"
+msgstr "Файл JSON учетной записи службы"
+
+msgid "Paste your service account JSON credentials here..."
+msgstr "Вставьте ваши JSON-учетные данные сервисного аккаунта здесь..."
+
+msgid "This JSON file is used for authentication and is stored securely."
+msgstr ""
+"Этот файл JSON используется для аутентификации и хранится в безопасном месте."
+
+msgid ""
+"Choose your service account JSON file. Its contents will be auto-filled above."
+msgstr ""
+"Выберите файл JSON вашей учетной записи службы. Его содержимое будет автоматически "
+"заполнено выше."
+
+msgid ""
+"To enable syncing, share your Google Sheet with the service account email "
+"connected to this plugin and grant Editor access."
+msgstr ""
+"Чтобы включить синхронизацию, поделитесь своей таблицей Google с электронной "
+"почтой учетной записи службы, связанной с этим плагином, и предоставьте доступ "
+"редактора."
+
+msgid "Service Account Email"
+msgstr "Электронная почта учетной записи службы"
+
+msgid ""
+"Your Google Sheet must be shared with this service account email and granted "
+"Editor access to enable data synchronization."
+msgstr ""
+"Ваша таблица Google должна быть поделена с этой электронной почтой сервисного "
+"аккаунта и предоставлена доступ редактора для включения синхронизации данных."
+
+msgid "Share sheet for sync"
+msgstr "Поделиться таблицей для синхронизации"
+
+msgid ""
+"Follow these step-by-step instructions to create and configure your Google service "
+"account and securely connect it with WPForms."
+msgstr ""
+"Следуйте этим пошаговым инструкциям, чтобы создать и настроить вашу Google service "
+"account и безопасно подключить её к WPForms."
+
+msgid "Step-1 Open Google Cloud > Service Accounts"
+msgstr "Шаг-1 Откройте Google Cloud > Учетные записи службы"
+
+msgid ""
+"Open your Google Cloud project and go to IAM & Admin > Service Accounts to manage "
+"service identities."
+msgstr ""
+"Откройте свой проект Google Cloud и перейдите в IAM & Admin > Сервисные аккаунты "
+"для управления сервисными идентификаторами."
+
+msgid "Navigate to Service Accounts"
+msgstr "Перейдите к Сервисным аккаунтам"
+
+msgid "Step-2 Create a New Service Account"
+msgstr "Шаг-2 Создайте новый сервисный аккаунт"
+
+msgid ""
+"Click Create Service Account and enter a meaningful name like ex. WPForms GSheet."
+msgstr ""
+"Нажмите Create Service Account и укажите понятное имя, например WPForms GSheet."
+
+msgid "Create a Service Account"
+msgstr "Создать сервисный аккаунт"
+
+msgid "Step-3 Fill Service Account Details"
+msgstr "Шаг-3 Заполните данные сервисного аккаунта"
+
+msgid "Add Service Account Name & ID"
+msgstr "Добавьте имя и ID сервисного аккаунта"
+
+msgid "Google Console"
+msgstr "Google Console"
+
+msgid "Step-4 Open Service Account Keys Section"
+msgstr "Шаг-4 Откройте раздел Ключи сервисного аккаунта"
+
+msgid ""
+"Open the created service account and switch to the Keys tab to generate "
+"credentials."
+msgstr ""
+"Откройте созданный сервисный аккаунт и перейдите на вкладку Ключи, чтобы "
+"сгенерировать учетные данные."
+
+msgid "Go to Service Account → Keys"
+msgstr "Перейдите в Сервисный аккаунт → Ключи"
+
+msgid "Step-5 Download JSON Key File"
+msgstr "Шаг-5 Скачайте файл ключа JSON"
+
+msgid "Select JSON format and download the key file securely to your computer."
+msgstr "Выберите формат JSON и безопасно скачайте файл ключа на свой компьютер."
+
+msgid "Download JSON Key File"
+msgstr "Скачать файл ключа JSON"
+
+msgid "Step-6 Upload JSON Key in WPForms"
+msgstr "Шаг 6. Загрузите JSON-ключ в WPForms"
+
+msgid ""
+"Upload or paste the downloaded JSON key into the field on the left to complete "
+"setup."
+msgstr ""
+"Загрузите или вставьте скачанный JSON-ключ в поле слева, чтобы завершить настройку."
+
+msgid "Check our detailed guideline"
+msgstr "Проверьте наше подробное руководство"
+
+msgid "How to Connect Google Sheets"
+msgstr "Как подключить Google Sheets"
+
+msgid ""
+"This guide shows how to share your Google Sheet with the connected service account "
+"and grant editor access for seamless synchronization."
+msgstr ""
+"Этот гид показывает, как поделиться вашей таблицей Google с подключенным сервисным "
+"аккаунтом и предоставить доступ редактора для бесшовной синхронизации."
+
+msgid "Share sheet with service account"
+msgstr "Поделиться листом через учетную запись службы"
+
+msgid ""
+"Currently connected as %s. Note this account, you will need to sign in with it "
+"again."
+msgstr ""
+"В данный момент подключено как %s. Запомните эту учетную запись, вам нужно будет "
+"снова войти с ней."
+
+msgid "Dashboard"
+msgstr "Панель управления"
+
+msgid "Integration"
+msgstr "Интеграция"
+
+msgid "Form Settings"
+msgstr "Настройки формы"
+
+msgid "Extensions"
+msgstr "Расширения"
+
+msgid "WPForms Database"
+msgstr "База данных WPForms"
+
+msgid "System Status"
+msgstr "Статус Системы"
+
+msgid "Existing"
+msgstr "Существующий"
+
+msgid "Service"
+msgstr "Сервис"
+
+msgid "Auth Required"
+msgstr "Требуется авторизация"
+
+msgid ""
+"You`re using GSheetConnector for WPForms Lite. To unlock more features consider "
+msgstr ""
+"Вы используете GSheetConnector for WPForms Lite. Чтобы разблокировать больше "
+"функций, рассмотрите "
+
+msgid "upgrading to Pro"
+msgstr "обновления до Pro"
+
+msgid ""
+"Please reauthenticate with your google account to continue syncing data without "
+"interruptions."
+msgstr ""
+"Пожалуйста, повторно авторизуйтесь с вашим аккаунтом Google, чтобы продолжить "
+"синхронизацию данных без перерывов."
+
+msgid "Enjoying the Plugin?"
+msgstr "Нравится плагин?"
+
+msgid ""
+"If you are enjoying the plugin, please consider leaving a 5-star review. Your "
+"support helps us improve and grow."
+msgstr ""
+"Если вам нравится плагин, пожалуйста, оставьте отзыв на 5 звезд. Ваша поддержка "
+"помогает нам улучшаться и развиваться."
+
+msgid "Ok, you deserve it!"
+msgstr "Хорошо, вы это заслужили!"
+
+msgid "I already did"
+msgstr "Я уже сделал"
+
+msgid "I need help"
+msgstr "Мне нужна помощь"
+
+msgid "Maybe Later"
+msgstr "Может быть позже"
+
+msgid " Enhance Your Setup"
+msgstr " Улучшите вашу настройку"
+
+msgid "Extend your workflow with our add-ons."
+msgstr "Расширьте ваш рабочий процесс с нашими дополнениями."
+
+msgid "Discover tools that integrate seamlessly and help you get more done."
+msgstr ""
+"Откройте для себя инструменты, которые интегрируются без проблем и помогают вам "
+"делать больше."
+
+msgid "View Details"
+msgstr "Посмотреть детали"
+
+msgid "Unlock Advance Features of WPForms Pro version 🚀"
+msgstr "Разблокируйте расширенные функции версии WPForms Pro 🚀"
+
+msgid ""
+"Use advanced features like Manual Authentication and automatic field mapping, no "
+"need to create columns in Google Sheets manually."
+msgstr ""
+"Используйте расширенные функции, такие как ручная аутентификация и автоматическое "
+"сопоставление полей, без необходимости вручную создавать столбцы в Google Sheets."
+
+msgid ""
+"Choose only the fields you need with simple toggles, use advanced tags, sync past "
+"form entries, and get priority support."
+msgstr ""
+"Выбирайте только необходимые поля с помощью простых переключателей, используйте "
+"расширенные теги, синхронизируйте прошлые записи форм и получайте приоритетную "
+"поддержку."
+
+msgid "View License Types"
+msgstr "Посмотреть типы лицензий"
+
+msgid "Compare Features"
+msgstr "Сравнить функции"
+
+msgid "v"
+msgstr "v"
+
+msgid "Google Sheet"
+msgstr "Google Таблица"
+
+msgid "Advanced Tools for Easy Spreadsheet Control"
+msgstr "Расширенные инструменты для легкого управления таблицами"
+
+msgid ""
+"Improve your sheet management with smart automation and flexible customization "
+"features."
+msgstr ""
+"Улучшите управление вашими таблицами с помощью умной автоматизации и гибких "
+"функций настройки."
+
+msgid "You do not have permission to access this page."
+msgstr "У вас нет разрешения на доступ к этой странице."
+
+msgid "System Information"
+msgstr "Информация о системе"
+
+msgid ""
+"View detailed information about your plugin, server, and WordPress setup for "
+"troubleshooting and support."
+msgstr ""
+"Просмотрите подробную информацию о вашем плагине, сервере и настройках WordPress "
+"для устранения неполадок и поддержки."
+
+msgid "Copy System Info"
+msgstr "Скопировать информацию о системе"
+
+msgid "Authenticated Using Existing Method"
+msgstr "Аутентифицировано с использованием существующего метода"
+
+msgid "Google Sheet Permission"
+msgstr "Разрешение Google Sheet"
+
+msgid "Active Plugins"
+msgstr "Активные плагины"
+
+msgid "No inactive plugins"
+msgstr "Нет неактивных плагинов"
+
+msgid "Debug Log"
+msgstr "Журнал отладки"
+
+msgid "copied successfully"
+msgstr "успешно скопировано"
+
+msgid "Enter Column Name Upgrade To Pro &hellip;"
+msgstr "Введите название столбца Обновить до Pro &hellip;"
+
+msgid "Field #%s"
+msgstr "Поле #%s"
+
+msgid "The webhook URL returned HTTP status %d."
+msgstr "URL вебхука вернул HTTP статус %d."
+
+msgid "Publishing processing stopped by conditional logic."
+msgstr "Обработка публикации остановлена из-за условной логики."
+
+msgid "GSheetConnector Feed Settings"
+msgstr "Настройки GSheetConnector фида"
+
+msgid "Google Sheets Setup Required"
+msgstr "Требуется настройка Google Sheets"
+
+msgid "Your selected method is: "
+msgstr "Выбранный вами метод: "
+
+msgid ""
+"To start sending form entries to Google Sheets, please connect your Google account "
+"first."
+msgstr ""
+"Чтобы начать отправку записей форм в Google Sheets, сначала подключите свою "
+"учетную запись Google."
+
+msgid "✔ Click on the Sign in with Google button"
+msgstr "✔ Нажмите кнопку Войти с помощью Google"
+
+msgid "✔ Log in using your Google account"
+msgstr "✔ Войдите, используя свою учетную запись Google"
+
+msgid "✔ Select the Google account where your Sheets are stored"
+msgstr "✔ Выберите учетную запись Google, в которой хранятся ваши таблицы"
+
+msgid "✔ Grant access to: Google Drive & Google Sheets"
+msgstr "✔ Предоставьте доступ к: Google Drive и Google Sheets"
+
+msgid "✔ Save the authentication code if prompted"
+msgstr "✔ Сохраните код аутентификации, если будет предложено"
+
+msgid "Go to Integration Setup"
+msgstr "Перейти к настройке интеграции"
+
+msgid "To connect Google Sheets using Service Account:"
+msgstr "Чтобы подключить Google Sheets с помощью служебной учетной записи:"
+
+msgid "✔ Go to Google Cloud Console"
+msgstr "✔ Перейдите в Google Cloud Console"
+
+msgid "✔ Create or select a project"
+msgstr "✔ Создайте или выберите проект"
+
+msgid "✔ Enable Google Sheets & Drive APIs"
+msgstr "✔ Включите API Google Sheets и Drive"
+
+msgid "✔ Create a Service Account"
+msgstr "✔ Создайте служебную учетную запись"
+
+msgid "✔ Generate and download the JSON key"
+msgstr "✔ Сгенерируйте и загрузите JSON-ключ"
+
+msgid "✔ Upload the JSON file here"
+msgstr "✔ Загрузите JSON-файл здесь"
+
+msgid "✔ Share your Google Sheet with the Service Account email"
+msgstr ""
+"✔ Поделитесь вашим Google Sheet с электронной почтой служебной учетной записи"
+
+msgid "Enable Settings"
+msgstr "Включить настройки"
+
+msgid "On"
+msgstr "Вкл"
+
+msgid "Off"
+msgstr "Выкл"
+
+msgid " Connected"
+msgstr " Подключено"
+
+msgid "Integration Mode"
+msgstr "Режим интеграции"
+
+msgid "Manual Google Sheets Configuration"
+msgstr "Ручная настройка Google Sheets"
+
+msgid "Automatic Google Sheets Configuration (Upgrade To Pro)"
+msgstr "Автоматическая настройка Google Sheets (обновитесь до Pro)"
+
+msgid "Selection of chosing google sheet for data submission."
+msgstr "Выбор Google таблицы для отправки данных."
+
+msgid "Spreadsheet Name"
+msgstr "Название таблицы"
+
+msgid "Enter the exact name of your Google Spreadsheet (as shown in Google Sheets)."
+msgstr "Введите точное название вашей таблицы Google (как показано в Google Sheets)."
+
+msgid "Spreadsheet ID"
+msgstr "ID таблицы"
+
+msgid "Spreadsheet ID "
+msgstr "ID таблицы "
+
+msgid "Enter the Spreadsheet ID from your Google Sheet URL. (Example: %s)"
+msgstr "Введите ID таблицы из URL вашей таблицы Google Sheet. (Пример: %s)"
+
+msgid "Tab Name"
+msgstr "Имя Вкладки"
+
+msgid ""
+"Enter the exact sheet tab name (e.g., Sheet1) from the bottom of your Google "
+"Spreadsheet."
+msgstr ""
+"Введите точное название вкладки таблицы (например, Sheet1) внизу вашей таблицы "
+"Google."
+
+msgid "Tab ID"
+msgstr "ID Вкладки"
+
+msgid "Get the Tab ID from your sheet URL after gid="
+msgstr "Получите ID вкладки из URL вашей таблицы после gid="
+
+msgid "View SpreadSheets"
+msgstr "Просмотреть таблицы"
+
+msgid "Download CSV (PRO)"
+msgstr "Скачать CSV (PRO)"
+
+msgid ""
+"Your Google Spreadsheet is securely connected and ready to receive form "
+"submissions in real time."
+msgstr ""
+"Ваша Google Таблица надежно подключена и готова принимать отправки форм в реальном "
+"времени."
+
+msgid ""
+"Please share your Google Spreadsheet with the following service account to enable "
+"automatic syncing."
+msgstr ""
+"Пожалуйста, поделитесь своей Google Таблицей с следующим сервисным аккаунтом, "
+"чтобы включить автоматическую синхронизацию."
+
+msgid " Green email means the spreadsheet  is shared correctly."
+msgstr ""
+" Зелёный адрес электронной почты означает, что таблица  корректно открыта для "
+"общего доступа."
+
+msgid " Red email means the spreadsheet is not yet shared — please grant access."
+msgstr ""
+" Красный адрес электронной почты означает, что таблица ещё не открыта для общего "
+"доступа — пожалуйста, предоставьте доступ."
+
+msgid "Unlock Advanced Features with Form Feeds"
+msgstr "Разблокируйте расширенные функции с помощью фидов форм"
+
+msgid "Get Advanced Features"
+msgstr "Получить расширенные функции"
+
+msgid "Automatic Google Sheets Configuration"
+msgstr "Автоматическая настройка Google Sheets"
+
+msgid "Auto fetch Google Sheets list"
+msgstr "Авто получение списка Google Sheets"
+
+msgid "Auto detect sheet tabs"
+msgstr "Авто определение вкладок таблицы"
+
+msgid "One-click configuration"
+msgstr "Конфигурация в один клик"
+
+msgid "Real-time entry sync"
+msgstr "Синхронизация записей в реальном времени"
+
+msgid "Select Fields to Sync"
+msgstr "Выберите поля для синхронизации"
+
+msgid "Drag & drop field reordering"
+msgstr "Перетаскивание и изменение порядка полей"
+
+msgid "Rename column headers"
+msgstr "Переименовать заголовки столбцов"
+
+msgid "Select specific fields to sync"
+msgstr "Выберите конкретные поля для синхронизации"
+
+msgid "Conditional Logic"
+msgstr "Условная логика"
+
+msgid "Apply rules based on form values"
+msgstr "Применять правила на основе значений формы"
+
+msgid "Sync data only when conditions match"
+msgstr "Синхронизировать данные только при совпадении условий"
+
+msgid "Filter unwanted or incomplete entries"
+msgstr "Фильтровать нежелательные или неполные записи"
+
+msgid "Create dynamic workflows automatically"
+msgstr "Автоматически создавать динамические рабочие процессы"
+
+msgid "Map data conditionally to sheet columns"
+msgstr "Условно сопоставлять данные со столбцами таблицы"
+
+msgid "Support multiple conditions"
+msgstr "Поддержка нескольких условий"
+
+msgid "Improve accuracy and reduce extra data"
+msgstr "Повысить точность и уменьшить объём лишних данных"
+
+msgid "Header Settings"
+msgstr "Настройки заголовка"
+
+msgid "Freeze header row"
+msgstr "Закрепить строку заголовка"
+
+msgid "Custom font styling"
+msgstr "Настройка шрифта"
+
+msgid "Header & row color control"
+msgstr "Управление цветом заголовка и строки"
+
+msgid "Sort by any column"
+msgstr "Сортировать по любому столбцу"
+
+msgid "Download spreadsheet as file"
+msgstr "Скачать таблицу как файл"
+
+msgid "Show Features ▼"
+msgstr "Показать функции ▼"
+
+msgid "Hide Features ▲"
+msgstr "Скрыть функции ▲"
+
+msgid ""
+"Automatic configure your Google Sheet and start syncing form submissions in real "
+"time."
+msgstr ""
+"Автоматически настройте свой Google Sheet и начните синхронизацию отправок формы в "
+"реальном времени."
+
+msgid "Select google spreadsheet from your google account."
+msgstr "Выберите таблицу Google из своего аккаунта Google."
+
+msgid "Select tab from above chosen google sheet Tab."
+msgstr "Выберите вкладку в указанной выше таблице Google."
+
+msgid "Enable the fields and rename columns if needed."
+msgstr "Включите поля и переименуйте столбцы, если нужно."
+
+msgid " Check All "
+msgstr " Выбрать всё "
+
+msgid "Can't find the field you added recently?"
+msgstr "Не можете найти недавно добавленное поле?"
+
+msgid "Click here to save and reload"
+msgstr "Нажмите здесь, чтобы сохранить и перезагрузить"
+
+msgid "Save and reload the form to view new fields."
+msgstr "Сохраните и перезагрузите форму, чтобы увидеть новые поля."
+
+msgid "Smart Tags"
+msgstr "Smart Tags"
+
+msgid "Insert dynamic values from your forms"
+msgstr "Вставляйте динамические значения из ваших форм"
+
+msgid "Column Behavior"
+msgstr "Поведение столбца"
+
+msgid "Freeze Column "
+msgstr "Закрепить столбец "
+
+msgid ""
+"Enable this option to freeze the first column in your connected Google Sheet so it "
+"stays visible while scrolling horizontally."
+msgstr ""
+"Включите эту опцию, чтобы закрепить первый столбец в связанном Google Sheet, чтобы "
+"он оставался видимым при горизонтальном прокрутке."
+
+msgid ""
+"Customize the appearance and behavior of your sheet headers and rows for better "
+"readability and organization."
+msgstr ""
+"Настройте внешний вид и поведение заголовков и строк вашей таблицы для лучшей "
+"читаемости и организации."
+
+msgid "Header Behavior"
+msgstr "Поведение заголовка"
+
+msgid "Freeze Header "
+msgstr "Закрепить заголовок "
+
+msgid "if you want to freeze first row considered as header."
+msgstr "если вы хотите закрепить первую строку, считающуюся заголовком."
+
+msgid "Header and Rows Style"
+msgstr "Стиль заголовка и строк"
+
+msgid "Alternate Colors "
+msgstr "Чередующиеся цвета "
+
+msgid ""
+"Control background colors of odd even rows as well as background color of header "
+"row."
+msgstr ""
+"Управляйте цветами фона нечетных и четных строк, а также цветом фона заголовка."
+
+msgid "Header Color"
+msgstr "Цвет заголовка"
+
+msgid "Odd Color"
+msgstr "Цвет нечетных"
+
+msgid "Even Color"
+msgstr "Цвет четных"
+
+msgid "Header Appearance"
+msgstr "Внешний вид заголовка"
+
+msgid "Header - Font Settings "
+msgstr "Заголовок - настройки шрифта "
+
+msgid "Control Header setting"
+msgstr "Управление настройками заголовка"
+
+msgid "Font Size"
+msgstr "Размер шрифта"
+
+msgid "Font Style"
+msgstr "Стиль шрифта"
+
+msgid "Bold"
+msgstr "Жирный"
+
+msgid "Italic"
+msgstr "Курсив"
+
+msgid "Normal"
+msgstr "Обычный"
+
+msgid "Font Color"
+msgstr "Цвет шрифта"
+
+msgid "Row Appearance"
+msgstr "Внешний вид строки"
+
+msgid "Row - Font Settings "
+msgstr "Строка - настройки шрифта "
+
+msgid "Control row setting"
+msgstr "Управление настройками строки"
+
+msgid "Sort Sheet "
+msgstr "Сортировать таблицу "
+
+msgid ""
+"Set up this field if you want data to be sorted automatically upon the submission "
+"based on column."
+msgstr ""
+"Настройте это поле, если хотите, чтобы данные сортировались автоматически при "
+"отправке на основе столбца."
+
+msgid "Enable Conditional Logic "
+msgstr "Включить условную логику "
+
+msgid "Enable Conditional Logic"
+msgstr "Включить условную логику"
+
+msgid ""
+"Click here to sync all the entries to the above selected Google Sheet. Make sure "
+"it will add all the form entries filled till now. If find duplicate then remove it "
+"manually or select the new spreadsheet or a new tab in same sheet."
+msgstr ""
+"Нажмите здесь, чтобы синхронизировать все записи с выбранным выше Google Sheet. "
+"Убедитесь, что будут добавлены все заполненные на данный момент записи формы. Если "
+"найдены дубликаты, удалите их вручную или выберите новую таблицу либо новую "
+"вкладку в той же таблице."
+
+msgid "Google Sheets Data Sync"
+msgstr "Синхронизация данных Google Sheets"
+
+msgid ""
+"Easily sync past form submissions to your connected Google Sheet. Choose a date "
+"range and ensure your spreadsheet stays complete and up to date."
+msgstr ""
+"Легко синхронизируйте предыдущие отправки форм с вашей подключенной таблицей "
+"Google. Выберите диапазон дат и убедитесь, что ваша таблица остается полной и "
+"актуальной."
+
+msgid "Sync to Google Sheet"
+msgstr "Синхронизировать с Google Sheet"
+
+msgid "Click Here"
+msgstr "Нажмите здесь"
+
+msgid "From Date"
+msgstr "С даты"
+
+msgid "To Date"
+msgstr "По дату"
+
+msgid "Sync All Entries with this feed"
+msgstr "Синхронизировать все записи с этим потоком"
+
+msgid "Entries available to sync: %d"
+msgstr "Доступные для синхронизации записи: %d"
+
+msgid "Add missing entries only"
+msgstr "Добавить только недостающие записи"
+
+msgid "Clear this sheet tab and sync all again (keeps the header row)"
+msgstr ""
+"Очистить эту вкладку таблицы и синхронизировать все снова (сохраняет строку "
+"заголовка)"
+
+msgid "Cron Schedule"
+msgstr "Расписание Cron"
+
+msgid ""
+"Automatically send entries that are missing from your connected Google Sheet in "
+"the background, so you do not have to click Sync manually."
+msgstr ""
+"Автоматически отправлять записи, которых не хватает в вашей подключенной таблице "
+"Google, в фоновом режиме, чтобы вам не приходилось вручную нажимать "
+"«Синхронизировать»."
+
+msgid "Enable Cron Schedule"
+msgstr "Включить расписание Cron"
+
+msgid ""
+"Enable automatic background sync to insert any entries that failed to reach your "
+"connected Google Sheet, without clicking Sync manually."
+msgstr ""
+"Включите автоматическую синхронизацию в фоновом режиме, чтобы вставить любые "
+"записи, которые не смогли достичь вашей связанной таблицы Google, без "
+"необходимости нажимать Синхронизировать вручную."
+
+msgid "Automatic Scheduling"
+msgstr "Автоматическое планирование"
+
+msgid "Not Scheduled"
+msgstr "Не запланировано"
+
+msgid "Schedule Recurrence"
+msgstr "Периодичность расписания"
+
+msgid "Every week on…"
+msgstr "Каждую неделю в…"
+
+msgid "One time run at…"
+msgstr "Одноразовый запуск в…"
+
+msgid "Once Daily"
+msgstr "Раз в день"
+
+msgid "GSheetConnector (%s)"
+msgstr "GSheetConnector (%s)"
+
+msgid "Enter a Feed Name"
+msgstr "Введите название ленты"
+
+msgid "You must provide a googlesheet name"
+msgstr "Необходимо указать название googlesheet"
+
+msgid "To disable all wpgs_spreadsheets use the \"Webhooks\" dropdown setting."
+msgstr ""
+"Чтобы отключить все wpgs_spreadsheets, используйте настройку выпадающего списка "
+"\"Webhooks\"."
+
+msgid "Are you sure that you want to delete this googlesheet?"
+msgstr "Вы уверены, что хотите удалить этот googlesheet?"
+
+msgid "Unnamed Googlesheet"
+msgstr "Безымянный Googlesheet"
+
+msgid ""
+"Your form contains required Googlesheet settings that have not been configured. "
+"Please double-check and configure these settings to complete the connection setup."
+msgstr ""
+"В вашей форме есть обязательные настройки Googlesheet, которые не были настроены. "
+"Пожалуйста, еще раз проверьте и настройте эти параметры, чтобы завершить "
+"подключение."
+
+msgid "display"
+msgstr "отображение"
+
+msgid "https://www.gsheetconnector.com/wpforms-google-sheet-connector-pro"
+msgstr "https://www.gsheetconnector.com/wpforms-google-sheet-connector-pro"
+
+msgid "Send your WPForms data to your Google Sheets spreadsheet."
+msgstr "Отправляйте данные WPForms в вашу таблицу Google Sheets."
+
+msgid "https://www.gsheetconnector.com/"
+msgstr "https://www.gsheetconnector.com/"

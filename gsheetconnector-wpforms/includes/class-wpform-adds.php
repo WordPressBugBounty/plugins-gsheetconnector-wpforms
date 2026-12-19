@@ -27,6 +27,11 @@ class Wpform_gs_Connector_Adds {
    }
    
    public function wpform_gs_display_auth_expired_adds_block() {
+      /* Only administrators see this notice (and the nonce it prints). */
+      if ( ! current_user_can( 'manage_options' ) ) {
+         return;
+      }
+
       $get_display_interval = get_option( 'wpform_gs_auth_expired_display_add_interval' );
       $close_add_interval = get_option( 'wpform_gs_auth_expired_close_add_interval' );
       
@@ -51,6 +56,9 @@ class Wpform_gs_Connector_Adds {
   public function wpform_gs_set_auth_expired_adds_interval() {
       // check nonce
       check_ajax_referer( 'wpform_gs_auth_expired_adds_ajax_nonce', 'security' );
+      if ( ! current_user_can( 'manage_options' ) ) {
+         wp_send_json_error( null, 403 );
+      }
       $time_interval = gmdate( 'Y-m-d', strtotime( '+30 day' ) );
       update_option( 'wpform_gs_auth_expired_display_add_interval', $time_interval );
       wp_send_json_success();
@@ -59,6 +67,9 @@ class Wpform_gs_Connector_Adds {
    public function wpform_gs_close_auth_expired_adds_interval() {
       // check nonce
       check_ajax_referer( 'wpform_gs_auth_expired_adds_ajax_nonce', 'security' );
+      if ( ! current_user_can( 'manage_options' ) ) {
+         wp_send_json_error( null, 403 );
+      }
       update_option( 'wpform_gs_auth_expired_close_add_interval', 'off' );
       wp_send_json_success();
    }

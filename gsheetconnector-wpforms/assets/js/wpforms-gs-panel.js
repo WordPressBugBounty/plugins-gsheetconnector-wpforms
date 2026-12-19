@@ -150,7 +150,7 @@ var WPFormsBuilderGooglesheets = window.WPFormsBuilderGooglesheets || ( function
 		googlesheetsToggle: function() {
 
 			app.$holder
-				.find( '.wpforms-builder-settings-block-googlesheet, .wpforms-webooks-add' )
+				.find( '.wpforms-builder-settings-block-googlesheet, .wpforms-webooks-add, .gscwpff-import-feed' )
 				.toggleClass( 'hidden', '0' === $( this ).val() );
 		},
 
